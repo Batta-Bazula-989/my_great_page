@@ -214,7 +214,7 @@ export const basicsPages: TranslatedPage[] = [
       },
     ],
     related: ["ticket-routing-automation", "ai-chatbot-for-customer-support", "customer-support-metrics"],
-    updated: "2026-11-12",
+    updated: "2026-10-19",
   },
   {
     key: "chatbot-to-human-handoff",
@@ -418,7 +418,7 @@ export const basicsPages: TranslatedPage[] = [
       },
     ],
     related: ["ai-chatbot-for-customer-support", "facebook-messenger-bot-customer-service", "website-chatbot-for-support"],
-    updated: "2026-11-12",
+    updated: "2026-10-19",
   },
   {
     key: "customer-support-metrics",
@@ -633,7 +633,7 @@ export const basicsPages: TranslatedPage[] = [
       },
     ],
     related: ["automated-support-reporting", "sla-policies-explained", "zendesk-automation"],
-    updated: "2026-11-12",
+    updated: "2026-10-19",
   },
   {
     key: "sla-policies-explained",
@@ -841,7 +841,7 @@ export const basicsPages: TranslatedPage[] = [
       },
     ],
     related: ["customer-support-metrics", "zendesk-automation", "jira-service-management-automation"],
-    updated: "2026-11-12",
+    updated: "2026-10-19",
   },
   {
     key: "ticket-deflection",
@@ -1071,7 +1071,7 @@ export const basicsPages: TranslatedPage[] = [
       },
     ],
     related: ["ai-chatbot-for-customer-support", "chatbot-to-human-handoff", "ai-knowledge-base-for-customer-support"],
-    updated: "2026-11-12",
+    updated: "2026-10-19",
   },
   {
     key: "omnichannel-customer-support",
@@ -1272,6 +1272,6 @@ export const basicsPages: TranslatedPage[] = [
       },
     ],
     related: ["whatsapp-customer-support-bot", "ticket-routing-automation", "zendesk-automation"],
-    updated: "2026-11-12",
+    updated: "2026-10-19",
   },
 ];

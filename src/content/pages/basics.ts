@@ -220,7 +220,7 @@ export const basicsPages: SeoPageContent[] = [
       },
     ],
     related: ["ticket-routing-automation", "ai-chatbot-for-customer-support", "customer-support-metrics"],
-    updated: "2026-11-12",
+    updated: "2026-10-19",
     published: "2026-10-19",
   },
 
@@ -430,7 +430,7 @@ export const basicsPages: SeoPageContent[] = [
       },
     ],
     related: ["ai-chatbot-for-customer-support", "facebook-messenger-bot-customer-service", "website-chatbot-for-support"],
-    updated: "2026-11-12",
+    updated: "2026-10-19",
     published: "2026-10-19",
   },
 
@@ -651,7 +651,7 @@ export const basicsPages: SeoPageContent[] = [
       },
     ],
     related: ["automated-support-reporting", "sla-policies-explained", "zendesk-automation"],
-    updated: "2026-11-12",
+    updated: "2026-10-19",
     published: "2026-10-19",
   },
 
@@ -865,7 +865,7 @@ export const basicsPages: SeoPageContent[] = [
       },
     ],
     related: ["customer-support-metrics", "zendesk-automation", "jira-service-management-automation"],
-    updated: "2026-11-12",
+    updated: "2026-10-19",
     published: "2026-10-19",
   },
 
@@ -1101,7 +1101,7 @@ export const basicsPages: SeoPageContent[] = [
       },
     ],
     related: ["ai-chatbot-for-customer-support", "chatbot-to-human-handoff", "ai-knowledge-base-for-customer-support"],
-    updated: "2026-11-12",
+    updated: "2026-10-19",
     published: "2026-10-19",
   },
 
@@ -1308,7 +1308,7 @@ export const basicsPages: SeoPageContent[] = [
       },
     ],
     related: ["whatsapp-customer-support-bot", "ticket-routing-automation", "zendesk-automation"],
-    updated: "2026-11-12",
+    updated: "2026-10-19",
     published: "2026-10-19",
   },
 ];

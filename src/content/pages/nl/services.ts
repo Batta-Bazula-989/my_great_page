@@ -250,7 +250,7 @@ export const servicesPages: TranslatedPage[] = [
       },
     ],
     related: ["chatbot-to-human-handoff", "website-chatbot-for-support", "eu-ai-act-chatbot-rules"],
-    updated: "2026-11-12",
+    updated: "2026-10-19",
   },
 
   // ───────────────────────────────────────────────────────────────────────────
@@ -465,7 +465,7 @@ export const servicesPages: TranslatedPage[] = [
       },
     ],
     related: ["ai-chatbot-for-customer-support", "chatbot-to-human-handoff", "eu-ai-act-chatbot-rules"],
-    updated: "2026-11-12",
+    updated: "2026-10-19",
   },
 
   // ───────────────────────────────────────────────────────────────────────────
@@ -684,7 +684,7 @@ export const servicesPages: TranslatedPage[] = [
       },
     ],
     related: ["zendesk-automation", "freshdesk-automation", "sla-policies-explained"],
-    updated: "2026-11-12",
+    updated: "2026-10-19",
   },
 
   // ───────────────────────────────────────────────────────────────────────────
@@ -927,7 +927,7 @@ export const servicesPages: TranslatedPage[] = [
       },
     ],
     related: ["customer-support-metrics", "slack-support-automation", "n8n-vs-make-vs-zapier"],
-    updated: "2026-11-12",
+    updated: "2026-10-19",
   },
 
   // ───────────────────────────────────────────────────────────────────────────
@@ -1139,7 +1139,7 @@ export const servicesPages: TranslatedPage[] = [
       },
     ],
     related: ["ticket-routing-automation", "ai-knowledge-base-for-customer-support", "zendesk-automation"],
-    updated: "2026-11-12",
+    updated: "2026-10-19",
   },
 
   // ───────────────────────────────────────────────────────────────────────────
@@ -1378,6 +1378,6 @@ export const servicesPages: TranslatedPage[] = [
       },
     ],
     related: ["ai-chatbot-for-customer-support", "ticket-deflection", "customer-support-email-automation"],
-    updated: "2026-11-12",
+    updated: "2026-10-19",
   },
 ];

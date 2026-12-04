@@ -215,7 +215,7 @@ export const helpdeskPages: TranslatedPage[] = [
       },
     ],
     related: ["ticket-routing-automation", "slack-support-automation", "sla-policies-explained"],
-    updated: "2026-11-12",
+    updated: "2026-10-19",
   },
   {
     key: "freshdesk-automation",
@@ -419,7 +419,7 @@ export const helpdeskPages: TranslatedPage[] = [
       },
     ],
     related: ["ticket-routing-automation", "zendesk-automation", "n8n-vs-make-vs-zapier"],
-    updated: "2026-11-12",
+    updated: "2026-10-19",
   },
   {
     key: "jira-service-management-automation",
@@ -612,7 +612,7 @@ export const helpdeskPages: TranslatedPage[] = [
       },
     ],
     related: ["sla-policies-explained", "ticket-routing-automation", "slack-support-automation"],
-    updated: "2026-11-12",
+    updated: "2026-10-19",
   },
   {
     key: "slack-support-automation",
@@ -797,7 +797,7 @@ export const helpdeskPages: TranslatedPage[] = [
       },
     ],
     related: ["automated-support-reporting", "zendesk-automation", "chatbot-to-human-handoff"],
-    updated: "2026-11-12",
+    updated: "2026-10-19",
   },
   {
     key: "intercom-automation",
@@ -1007,7 +1007,7 @@ export const helpdeskPages: TranslatedPage[] = [
       },
     ],
     related: ["chatbot-to-human-handoff", "ticket-routing-automation", "slack-support-automation"],
-    updated: "2026-11-12",
+    updated: "2026-10-19",
   },
   {
     key: "hubspot-service-hub-automation",
@@ -1236,6 +1236,6 @@ export const helpdeskPages: TranslatedPage[] = [
       },
     ],
     related: ["sla-policies-explained", "ticket-routing-automation", "website-chatbot-for-support"],
-    updated: "2026-11-12",
+    updated: "2026-10-19",
   },
 ];

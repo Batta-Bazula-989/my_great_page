@@ -414,7 +414,7 @@ export const guidePages: SeoPageContent[] = [
       { label: "European Commission — AI Omnibus enters into force", url: "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force" },
     ],
     related: ["ai-chatbot-for-customer-support", "gdpr-customer-support-automation", "chatbot-to-human-handoff"],
-    updated: "2026-11-12",
+    updated: "2026-10-19",
     published: "2026-10-19",
   },
   {
@@ -779,7 +779,7 @@ export const guidePages: SeoPageContent[] = [
       { label: "EUR-Lex — Commission Implementing Decision (EU) 2021/1339", url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32021D1339" },
     ],
     related: ["website-chatbot-for-support", "eu-ai-act-chatbot-rules", "chatbot-to-human-handoff"],
-    updated: "2026-11-12",
+    updated: "2026-10-19",
     published: "2026-10-19",
   },
   {
@@ -972,7 +972,7 @@ export const guidePages: SeoPageContent[] = [
       { label: "Zendesk Developer Docs — Migrating from API tokens to OAuth access tokens", url: "https://developer.zendesk.com/documentation/authentication/oauth-migration/" },
     ],
     related: ["zendesk-automation", "ticket-routing-automation", "n8n-vs-make-vs-zapier"],
-    updated: "2026-11-12",
+    updated: "2026-11-03",
     published: "2026-10-19",
   },
 ];

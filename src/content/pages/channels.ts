@@ -399,7 +399,7 @@ export const channelPages: SeoPageContent[] = [
       "slack-support-automation",
       "n8n-vs-make-vs-zapier",
     ],
-    updated: "2026-11-12",
+    updated: "2026-10-19",
     published: "2026-10-19",
   },
 
@@ -598,7 +598,7 @@ export const channelPages: SeoPageContent[] = [
       "chatbot-to-human-handoff",
       "zendesk-automation",
     ],
-    updated: "2026-11-12",
+    updated: "2026-10-19",
     published: "2026-10-19",
   },
 
@@ -776,7 +776,7 @@ export const channelPages: SeoPageContent[] = [
       "chatbot-to-human-handoff",
       "ai-chatbot-for-customer-support",
     ],
-    updated: "2026-11-12",
+    updated: "2026-10-19",
     published: "2026-10-19",
   },
 
@@ -961,7 +961,7 @@ export const channelPages: SeoPageContent[] = [
       "chatbot-to-human-handoff",
       "freshdesk-automation",
     ],
-    updated: "2026-11-12",
+    updated: "2026-10-19",
     published: "2026-10-19",
   },
 
@@ -1157,7 +1157,7 @@ export const channelPages: SeoPageContent[] = [
       "zendesk-automation",
       "omnichannel-customer-support",
     ],
-    updated: "2026-11-12",
+    updated: "2026-10-19",
     published: "2026-10-19",
   },
 
@@ -1351,7 +1351,7 @@ export const channelPages: SeoPageContent[] = [
       "telegram-support-bot",
       "chatbot-to-human-handoff",
     ],
-    updated: "2026-11-12",
+    updated: "2026-10-19",
     published: "2026-10-19",
   },
 ];
