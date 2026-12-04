@@ -3,7 +3,7 @@ import { useLocation } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { dictionary } from "@/i18n";
 import { localeFromPath } from "@/i18n/config";
-import { CONSENT_EVENT, CONSENT_STORAGE_KEY } from "@/lib/consent";
+import { CONSENT_EVENT, CONSENT_OPEN_EVENT, CONSENT_STORAGE_KEY } from "@/lib/consent";
 
 declare global {
   interface Window {
@@ -36,6 +36,10 @@ const CookieConsent = () => {
     } else if (stored === "granted") {
       updateConsent(true);
     }
+    // Withdrawing consent must be as easy as giving it: the privacy page can open the bar again.
+    const reopen = () => setVisible(true);
+    window.addEventListener(CONSENT_OPEN_EVENT, reopen);
+    return () => window.removeEventListener(CONSENT_OPEN_EVENT, reopen);
   }, []);
 
   const decide = (granted: boolean) => {
