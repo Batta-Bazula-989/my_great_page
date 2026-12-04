@@ -44,7 +44,7 @@ const WhyMeSection = () => {
                   <Icon className="h-5 w-5 text-primary" aria-hidden />
                 </span>
                 <div>
-                  <h3 className="font-display text-lg font-bold">{item.title}</h3>
+                  <p role="heading" aria-level={3} className="font-display text-lg font-bold">{item.title}</p>
                   <p className="mt-1 text-muted-foreground leading-relaxed text-pretty">{item.description}</p>
                 </div>
               </li>

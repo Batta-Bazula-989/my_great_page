@@ -21,7 +21,7 @@ const ProcessSection = () => {
                 {i + 1}
               </span>
               <div className="pt-1 lg:pt-2">
-                <h3 className="font-display text-lg font-bold leading-snug">{step.title}</h3>
+                <p role="heading" aria-level={3} className="font-display text-lg font-bold leading-snug">{step.title}</p>
                 <p className="mt-1.5 text-muted-foreground leading-relaxed text-pretty lg:max-w-[15rem]">
                   {step.description}
                 </p>
