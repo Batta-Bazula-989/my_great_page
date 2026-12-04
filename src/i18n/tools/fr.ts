@@ -12,6 +12,10 @@ const tools: ToolsDict = {
     title: "Outils gratuits pour les équipes commerciales et support",
     intro: "Des calculateurs rapides, fondés sur des prix publiés et des calculs simples. Gratuits, sans inscription.",
     open: "Ouvrir l'outil",
+    about: [
+      "Chaque calculateur répond à une question qui se pose avant un projet d'automatisation : comment construire un lead score pour HubSpot ou Attio, ce que coûte un agent IA de support à votre volume par rapport à un développement à paiement unique, ce que la tarification par message de Meta change à votre facture WhatsApp, et quand un SLA en heures ouvrées arrive à échéance.",
+      "Ils s'appuient sur les prix et les règles publiés par les éditeurs, indiqués avec leurs sources et la date de leur dernière vérification. Tout est calculé dans votre navigateur, et rien de ce que vous saisissez n'est enregistré. Pour des chiffres adaptés à votre propre configuration, le Health Check gratuit se conclut par un rapport écrit et un prix fixe.",
+    ],
   },
   common: {
     freeTool: "Outil gratuit · sans inscription",
@@ -84,11 +88,20 @@ const tools: ToolsDict = {
       copyFailed: "Impossible de copier. Sélectionnez les critères et copiez-les à la main.",
       tableHeads: { score: "Score", criterion: "Critère", points: "Points", limit: "Limite", high: "High", medium: "Medium" },
     },
+    answer: {
+      heading: "Comment calculer un lead score ?",
+      text: "Un lead score additionne des points pour les critères que remplit un lead : des critères de fit pour qui est le lead, des critères d'engagement pour ce qu'il fait. Chaque score est plafonné à une limite, et des seuils transforment le nombre en une bande High, Medium ou Low.",
+      steps: [
+        "Listez vos critères de fit, comme le secteur, la taille de l'entreprise ou la fonction, et vos critères d'engagement, comme les réponses, les visites ou les ouvertures.",
+        "Attribuez des points à chaque critère : positifs pour les signaux que vous recherchez, négatifs pour ceux que vous ne voulez pas.",
+        "Additionnez les points qui s'appliquent à un lead, séparément pour le fit et pour l'engagement.",
+        "Plafonnez chaque score à sa limite, comme le fait l'outil de lead scoring de HubSpot.",
+        "Utilisez des seuils pour transformer chaque score en High, Medium ou Low.",
+        "Combinez les deux bandes en un seul libellé, comme le fait HubSpot : la lettre correspond à la bande de fit (A élevé, C faible) et le chiffre à la bande d'engagement (1 élevé, 3 faible) ; un lead peu adapté mais très engagé est donc C1.",
+      ],
+      table: null,
+    },
     sections: [
-      {
-        heading: "Comment le score est calculé",
-        text: "Chaque critère ajoute ou retire des points lorsqu'il s'applique à un lead. Les critères de fit décrivent qui est le lead, comme le secteur, la taille de l'entreprise ou la fonction ; les critères d'engagement décrivent ce que fait le lead, comme les réponses, les visites ou les ouvertures. Chaque score s'arrête à sa limite, comme dans l'outil de lead scoring de HubSpot, et les seuils transforment le nombre en High, Medium ou Low. Le libellé combiné suit la convention de HubSpot : la lettre correspond à la bande de fit (A élevé, C faible) et le chiffre à la bande d'engagement (1 élevé, 3 faible) ; un lead peu adapté mais très engagé est donc C1.",
-      },
       {
         heading: "La mise en place dans HubSpot",
         text: "L'outil de lead scoring de HubSpot exige Marketing Hub ou Sales Hub Professional ou Enterprise. Les limites de score vont de -100 à 100 jusqu'à -10 000 à 10 000, avec 100 comme maximum par défaut. Dans un score, vous pouvez ajouter des groupes dotés de leurs propres limites, et toutes les limites de groupe comptent dans la limite du score. Pour l'engagement, la décroissance du score peut réduire les points tous les 1, 3, 6 ou 12 mois, chaque mois comptant 30 jours.",
@@ -248,6 +261,21 @@ const tools: ToolsDict = {
     },
     notIncluded:
       "Non inclus : les remises par paliers de volume sur les messages utilitaires et d'authentification, les messages Meta Business Agent, les frais de votre fournisseur WhatsApp et les taxes. Les messages envoyés dans une fenêtre de point d'entrée gratuite ne sont pas facturés.",
+    answer: {
+      heading: "Combien coûte l'API WhatsApp Business ?",
+      text: "Meta facture chaque message délivré, à un tarif qui dépend de la catégorie du message et du pays du destinataire. Depuis le 1er octobre 2026, chaque numéro de téléphone professionnel bénéficie de 1 000 messages de service gratuits par mois ; au-delà, les messages de service sont facturés au tarif utilitaire du marché. Les modèles sont facturés à chaque message délivré.",
+      steps: [],
+      table: {
+        head: ["Type de message", "Ce que Meta facture"],
+        rows: [
+          ["Messages de service (réponses libres dans la fenêtre de 24 heures)", "1 000 gratuits par numéro professionnel et par mois, puis le tarif utilitaire du marché"],
+          ["Modèles utilitaires", "À chaque message délivré, au tarif utilitaire, y compris dans la fenêtre de service client"],
+          ["Modèles marketing", "À chaque message délivré, au tarif marketing"],
+          ["Modèles d'authentification", "À chaque message délivré, au tarif d'authentification"],
+          ["Messages Meta Business Agent", "Au token : 2,00 $ par million de tokens"],
+        ],
+      },
+    },
     sections: [
       {
         heading: "Ce qui a changé le 1er octobre 2026",
@@ -318,6 +346,18 @@ const tools: ToolsDict = {
       invalid: "Vérifiez les heures et les horaires d'ouverture.",
       duration: "{h} h {m} min",
       days: "{d} j {h} h {m} min",
+    },
+    answer: {
+      heading: "Comment calculer un SLA en heures ouvrées ?",
+      text: "Ne comptez que le temps compris dans vos horaires d'ouverture, les jours ouvrés. Pour un ticket arrivé en dehors de ces horaires, le chronomètre démarre à l'ouverture du jour ouvré suivant, et le SLA arrive à échéance dès que le temps compté atteint l'objectif.",
+      steps: [
+        "Notez l'heure d'arrivée du ticket et l'objectif de SLA, par exemple 4 heures ouvrées.",
+        "Si le ticket est arrivé en dehors des heures ouvrées, un jour non ouvré ou un jour férié, démarrez le chronomètre à l'ouverture du jour ouvré suivant.",
+        "Ne comptez que le temps compris dans les heures ouvrées, en sautant les soirées, les jours non ouvrés et les jours fériés.",
+        "Le moment où le temps compté atteint l'objectif est l'échéance.",
+        "Pour vérifier une première réponse, comptez le temps ouvré entre l'arrivée du ticket et la réponse, puis comparez-le à l'objectif.",
+      ],
+      table: null,
     },
     sections: [
       {

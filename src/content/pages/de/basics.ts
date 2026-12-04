@@ -509,11 +509,11 @@ export const basicsPages: TranslatedPage[] = [
         ],
       },
       {
-        heading: "Geschwindigkeit: Zeit bis zur ersten Antwort und Lösungszeit",
+        heading: "Wie berechnet man die Zeit bis zur ersten Antwort und die Lösungszeit?",
         blocks: [
           {
             type: "p",
-            text: "Die Zeit bis zur ersten Antwort ist die Spanne zwischen der Erstellung eines Tickets und der ersten Antwort eines Agenten – so misst es die Kennzahl First reply time von Zendesk. Es ist die erste Wartezeit, die ein Kunde erlebt, und meist das erste Ziel, das Teams in eine SLA-Richtlinie aufnehmen.",
+            text: "Die Zeit bis zur ersten Antwort ist die Spanne zwischen der Erstellung eines Tickets und der ersten Antwort eines Agenten: der Zeitpunkt der ersten Antwort minus der Zeitpunkt, zu dem das Ticket erstellt wurde. So misst es die Kennzahl First reply time von Zendesk. Es ist die erste Wartezeit, die ein Kunde erlebt, und meist das erste Ziel, das Teams in eine SLA-Richtlinie aufnehmen.",
           },
           {
             type: "p",
@@ -656,7 +656,7 @@ export const basicsPages: TranslatedPage[] = [
     category: "basics",
     navLabel: "SLA-Richtlinien erklärt",
     primaryKeyword: "SLA-Richtlinien im Kundensupport",
-    title: "SLA-Richtlinien im Kundensupport einfach erklärt",
+    title: "SLA-Richtlinien im Kundensupport: Ziele, SLA-Uhr, Verstöße",
     description:
       "SLA-Richtlinien im Kundensupport: Ziele für erste und nächste Antwort und Lösung, Geschäfts- vs. Kalenderstunden, Pausen, Warnungen und Setup im Helpdesk.",
     h1: "SLA-Richtlinien im Kundensupport, einfach erklärt",
@@ -928,7 +928,7 @@ export const basicsPages: TranslatedPage[] = [
         ],
       },
       {
-        heading: "Wie Anbieter Deflection definieren und messen",
+        heading: "Wie wird Ticket Deflection gemessen?",
         blocks: [
           {
             type: "p",

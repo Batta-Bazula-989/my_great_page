@@ -13,6 +13,10 @@ const tools = {
     title: "Free tools for sales and support teams",
     intro: "Quick calculators built on published prices and plain maths. Free, no sign-up.",
     open: "Open tool",
+    about: [
+      "Each calculator answers one question that comes up before an automation project: how to build a lead score for HubSpot or Attio, what an AI support agent costs at your volume compared with a one-time build, what Meta's per-message pricing means for your WhatsApp bill, and when a business-hours SLA falls due.",
+      "They use published vendor prices and rules, listed with their sources and the date they were last checked. Everything is calculated in your browser, and nothing you type is stored. For numbers that fit your own setup, the free Health Check ends with a written report and a fixed price.",
+    ],
   },
   common: {
     freeTool: "Free tool · no sign-up",
@@ -85,11 +89,21 @@ const tools = {
       copyFailed: "Couldn't copy. Select the criteria and copy them by hand.",
       tableHeads: { score: "Score", criterion: "Criterion", points: "Points", limit: "Limit", high: "High", medium: "Medium" },
     },
+    // Answers the search question directly, as a numbered list (shown above "How it works").
+    answer: {
+      heading: "How to calculate a lead score",
+      text: "A lead score adds up points for the criteria a lead meets: fit criteria for who the lead is, engagement criteria for what the lead does. Each score is capped at a limit, and thresholds turn the number into a High, Medium or Low band.",
+      steps: [
+        "List your fit criteria, such as industry, company size or role, and your engagement criteria, such as replies, visits or opens.",
+        "Give each criterion points: positive for signals you want, negative for signals you don't.",
+        "Add up the points that apply to a lead, separately for fit and for engagement.",
+        "Cap each score at its limit, as HubSpot's lead scoring tool does.",
+        "Use thresholds to turn each score into High, Medium or Low.",
+        "Combine the two bands into one label, as HubSpot does: the letter is the fit band (A high, C low) and the number the engagement band (1 high, 3 low), so a low-fit but highly engaged lead is C1.",
+      ],
+      table: null,
+    },
     sections: [
-      {
-        heading: "How the score is calculated",
-        text: "Each criterion adds or subtracts points when it applies to a lead. Fit criteria describe who the lead is, such as industry, company size or role; engagement criteria describe what the lead does, such as replies, visits or opens. Each score stops at its limit, as HubSpot's lead scoring tool does, and the thresholds turn the number into High, Medium or Low. The combined label follows HubSpot's convention: the letter is the fit band (A high, C low) and the number the engagement band (1 high, 3 low), so a low-fit but highly engaged lead is C1.",
-      },
       {
         heading: "Setting it up in HubSpot",
         text: "HubSpot's lead scoring tool needs Marketing Hub or Sales Hub Professional or Enterprise. Score limits run from -100 to 100 up to -10,000 to 10,000, with 100 as the default maximum. Inside a score you can add groups with their own limits, and all group limits count toward the score limit. For engagement, score decay can lower points every 1, 3, 6 or 12 months, each month counted as 30 days.",
@@ -249,6 +263,21 @@ const tools = {
     },
     notIncluded:
       "Not included: volume-tier discounts on utility and authentication messages, Meta Business Agent messages, your WhatsApp provider's fees, and taxes. Messages in a free entry point window are not charged.",
+    answer: {
+      heading: "How much does the WhatsApp Business API cost?",
+      text: "Meta charges per delivered message, at a rate set by the message category and the recipient's country. Since 1 October 2026, each business phone number gets 1,000 free service messages a month; after that, service messages cost the market's utility rate. Templates are charged per delivered message.",
+      steps: [],
+      table: {
+        head: ["Message type", "What Meta charges"],
+        rows: [
+          ["Service messages (free-form replies in the 24-hour window)", "1,000 free per business number each month, then the market's utility rate"],
+          ["Utility templates", "Per delivered message at the utility rate, including inside the customer service window"],
+          ["Marketing templates", "Per delivered message at the marketing rate"],
+          ["Authentication templates", "Per delivered message at the authentication rate"],
+          ["Meta Business Agent messages", "Per token: $2.00 per million tokens"],
+        ],
+      },
+    },
     sections: [
       {
         heading: "What changed on 1 October 2026",
@@ -319,6 +348,18 @@ const tools = {
       invalid: "Check the times and business hours.",
       duration: "{h} h {m} min",
       days: "{d} d {h} h {m} min",
+    },
+    answer: {
+      heading: "How to calculate an SLA in business hours",
+      text: "Count only the time inside your business hours on working days. A ticket that arrives outside those hours starts the clock when the next working day opens, and the SLA is due once the counted time reaches the target.",
+      steps: [
+        "Note when the ticket arrived and the SLA target, for example 4 business hours.",
+        "If it arrived outside business hours, on a non-working day or on a holiday, start the clock when the next working day opens.",
+        "Count only the time inside business hours, skipping evenings, non-working days and holidays.",
+        "The moment the counted time reaches the target is the due time.",
+        "To check a first reply, count the business time between the ticket arriving and the reply, and compare it with the target.",
+      ],
+      table: null,
     },
     sections: [
       {

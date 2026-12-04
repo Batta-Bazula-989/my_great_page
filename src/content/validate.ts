@@ -6,6 +6,11 @@ import type { Block, Locale, TranslatedPage } from "./types";
 import { PACKAGES } from "@/lib/pricing";
 import { dictionaries } from "@/i18n/all";
 import { TOOL_IDS } from "@/tools/ids";
+import { sitePagesByLocale } from "./site/all";
+import { RECENT_WORK_GUIDES, SERVICE_CONFIG } from "./site/config";
+import { SITE_PAGE_IDS, SITE_SLUGS } from "./site/slugs";
+import { SERVICE_IDS, type SiteSection } from "./site/types";
+import { BLOG_PATH } from "@/i18n/config";
 
 const priceTokens = (p: TranslatedPage) => (JSON.stringify(p).match(/\{\{price:\w+\}\}/g) ?? []).sort();
 
@@ -100,11 +105,57 @@ const toolProblems = (locale: Locale): string[] => {
   return problems;
 };
 
-export const contentProblems = (only?: Locale): string[] => {
+// About and service pages: snippet-sized titles and descriptions, URL-safe slugs that don't clash with
+// articles, and translations that mirror the English structure (sections, block types, FAQs, prices).
+const sectionShape = (sections: SiteSection[]) => sections.map((s) => s.blocks.map(blockShape).join(" ")).join(" | ");
+const sitePageProblems = (locale: Locale): string[] => {
   const problems: string[] = [];
+  const pages = sitePagesByLocale[locale];
+  const en = sitePagesByLocale.en;
+  const articleSlugs = new Set(pagesByLocale[locale].map((p) => p.slug));
+  const seen = new Set<string>();
+  for (const id of SITE_PAGE_IDS) {
+    const where = `[${locale}/${SITE_SLUGS[locale][id]}]`;
+    const slug = SITE_SLUGS[locale][id];
+    if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug)) problems.push(`${where} slug must be lowercase ASCII kebab-case`);
+    if (seen.has(slug) || articleSlugs.has(slug) || slug === BLOG_PATH || slug === dictionaries[locale].tools.hub.slug)
+      problems.push(`${where} slug clashes with another page`);
+    seen.add(slug);
+    const page = id === "about" ? pages.about : pages.services[id];
+    const english = id === "about" ? en.about : en.services[id];
+    if (page.title.length > 60) problems.push(`${where} title is ${page.title.length} chars (max 60)`);
+    if (page.description.length < 120 || page.description.length > 160)
+      problems.push(`${where} description is ${page.description.length} chars (want 120–160)`);
+    if (page.navLabel.length > 34) problems.push(`${where} navLabel is ${page.navLabel.length} chars (max 34)`);
+    const tokens = (x: unknown) => (JSON.stringify(x).match(/\{\{price:\w+\}\}/g) ?? []).sort().join();
+    for (const token of JSON.stringify(page).match(/\{\{price:\w+\}\}/g) ?? [])
+      if (!PACKAGES.some((pkg) => token === `{{price:${pkg.id}}}`)) problems.push(`${where} unknown price token ${token}`);
+    if (locale === "en") continue;
+    if (tokens(page) !== tokens(english)) problems.push(`${where} price tokens must match English`);
+    if (sectionShape(page.sections) !== sectionShape(english.sections))
+      problems.push(
+        `${where} sections differ from English.\n      got:  ${sectionShape(page.sections)}\n      want: ${sectionShape(english.sections)}`,
+      );
+    const faqCount = (x: object) => ("faqs" in x && Array.isArray(x.faqs) ? x.faqs.length : 0);
+    if (faqCount(page) !== faqCount(english))
+      problems.push(`${where} faqs: ${faqCount(page)}, English has ${faqCount(english)}`);
+  }
+  return problems;
+};
+
+// Links in the service page config must point at English article slugs or calculators.
+const configProblems = (): string[] => {
+  const ok = (link: string) => (link.startsWith("tool:") ? (TOOL_IDS as string[]).includes(link.slice(5)) : !!englishPage(link));
+  const links = [...SERVICE_IDS.flatMap((id) => [...SERVICE_CONFIG[id].guides, ...SERVICE_CONFIG[id].homeGuides]), ...RECENT_WORK_GUIDES];
+  return links.filter((link) => !ok(link)).map((link) => `[site config] unknown guide link: ${link}`);
+};
+
+export const contentProblems = (only?: Locale): string[] => {
+  const problems: string[] = only ? [] : configProblems();
   for (const locale of Object.keys(pagesByLocale) as Locale[]) {
     if (only && locale !== only) continue;
     problems.push(...toolProblems(locale));
+    problems.push(...sitePageProblems(locale));
     const meta = dictionaries[locale].meta;
     if (meta.homeTitle.length > 60) problems.push(`[${locale}/home] title is ${meta.homeTitle.length} chars (max 60)`);
     if (meta.homeDescription.length < 120 || meta.homeDescription.length > 160)

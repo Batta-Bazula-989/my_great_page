@@ -40,6 +40,7 @@ const nl: Dictionary = {
     situationLabel: "Situatie",
     changeLabel: "Wat er veranderde",
     resultLabel: "Resultaat",
+    guide: "Lees de gids",
     cases: [
       {
         title: "Outreach-reacties verwerken",
@@ -66,6 +67,8 @@ const nl: Dictionary = {
   services: {
     eyebrow: "Wat ik doe",
     title: "Diensten voor lead-, CRM- en supportautomatisering",
+    details: "Wat erbij zit en wat het kost",
+    guides: "Gidsen",
     items: [
       {
         title: "Leadautomatisering",
@@ -80,7 +83,7 @@ const nl: Dictionary = {
       {
         title: "Supportautomatisering",
         description:
-          "Chat- en voicebots, ticketroutering en -categorisering, geautomatiseerde rapporten — allemaal gekoppeld aan je helpdesk (Zendesk, Freshdesk, Jira).",
+          "Klantenservice-automatisering voor je helpdesk (Zendesk, Freshdesk, Jira): chat- en voicebots, ticketroutering en -categorisering, en geautomatiseerde rapporten.",
       },
     ],
   },
@@ -134,6 +137,7 @@ const nl: Dictionary = {
     eyebrow: "Waarom met mij werken",
     title: "Gebouwd en ondersteund door één persoon",
     role: "Specialist in AI-automatisering",
+    more: "Meer over mij",
     items: [
       {
         title: "Ik heb het handwerk zelf gedaan",
@@ -378,6 +382,15 @@ const nl: Dictionary = {
     upworkReviews: "Reviews op Upwork",
     privacy: "Privacybeleid",
     terms: "Servicevoorwaarden",
+    services: "Diensten",
+    about: "Over mij",
+  },
+  // About page and service pages (their text is in src/content/site/)
+  site: {
+    packagesTitle: "Pakket en prijs",
+    guidesTitle: "Gidsen over dit werk",
+    otherServices: "Andere diensten",
+    servicesTitle: "Diensten en prijzen",
   },
   categories: {
     services: { label: "Diensten", blurb: "Wat er gebouwd wordt: bots, routering en rapportages." },

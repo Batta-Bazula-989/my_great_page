@@ -13,6 +13,10 @@ const tools: ToolsDict = {
     title: "Kostenlose Tools für Vertriebs- und Support-Teams",
     intro: "Schnelle Rechner auf Basis veröffentlichter Preise und einfacher Mathematik. Kostenlos, ohne Anmeldung.",
     open: "Tool öffnen",
+    about: [
+      "Jeder Rechner beantwortet eine Frage, die vor einem Automatisierungsprojekt aufkommt: wie Sie einen Lead-Score für HubSpot oder Attio aufbauen, was ein KI-Support-Agent bei Ihrem Volumen im Vergleich zu einer einmaligen Entwicklung kostet, was Metas Preise pro Nachricht für Ihre WhatsApp-Rechnung bedeuten und wann ein SLA in Geschäftszeiten fällig wird.",
+      "Die Rechner nutzen veröffentlichte Preise und Regeln der Anbieter, jeweils mit Quelle und dem Datum der letzten Prüfung. Alles wird in Ihrem Browser berechnet, und nichts, was Sie eingeben, wird gespeichert. Für Zahlen, die zu Ihrem eigenen Setup passen, endet der kostenlose Health Check mit einem schriftlichen Bericht und einem Festpreis.",
+    ],
   },
   common: {
     freeTool: "Kostenloses Tool · ohne Anmeldung",
@@ -86,11 +90,20 @@ const tools: ToolsDict = {
       copyFailed: "Kopieren nicht möglich. Markieren Sie die Kriterien und kopieren Sie sie von Hand.",
       tableHeads: { score: "Score", criterion: "Kriterium", points: "Punkte", limit: "Limit", high: "High", medium: "Medium" },
     },
+    answer: {
+      heading: "Wie berechnet man einen Lead-Score?",
+      text: "Ein Lead-Score addiert Punkte für die Kriterien, die ein Lead erfüllt: Fit-Kriterien dafür, wer der Lead ist, Engagement-Kriterien dafür, was der Lead tut. Jeder Score ist auf ein Limit begrenzt, und Schwellenwerte ordnen die Zahl in High, Medium oder Low ein.",
+      steps: [
+        "Listen Sie Ihre Fit-Kriterien auf, etwa Branche, Unternehmensgröße oder Rolle, und Ihre Engagement-Kriterien, etwa Antworten, Besuche oder Öffnungen.",
+        "Vergeben Sie für jedes Kriterium Punkte: positive für Signale, die Sie sich wünschen, negative für Signale, die Sie nicht wollen.",
+        "Addieren Sie die Punkte, die auf einen Lead zutreffen, getrennt für Fit und für Engagement.",
+        "Begrenzen Sie jeden Score auf sein Limit, wie es HubSpots Lead-Scoring-Tool tut.",
+        "Ordnen Sie jeden Score mit Schwellenwerten in High, Medium oder Low ein.",
+        "Kombinieren Sie die beiden Bänder zu einem Label, wie HubSpot es tut: Der Buchstabe ist das Fit-Band (A hoch, C niedrig) und die Zahl das Engagement-Band (1 hoch, 3 niedrig); ein Lead mit niedrigem Fit, aber hohem Engagement ist also C1.",
+      ],
+      table: null,
+    },
     sections: [
-      {
-        heading: "So wird der Score berechnet",
-        text: "Jedes Kriterium addiert oder subtrahiert Punkte, wenn es auf einen Lead zutrifft. Fit-Kriterien beschreiben, wer der Lead ist, etwa Branche, Unternehmensgröße oder Rolle; Engagement-Kriterien beschreiben, was der Lead tut, etwa Antworten, Besuche oder Öffnungen. Jeder Score endet an seinem Limit, wie in HubSpots Lead-Scoring-Tool, und die Schwellenwerte machen aus der Zahl High, Medium oder Low. Das kombinierte Label folgt HubSpots Konvention: Der Buchstabe ist das Fit-Band (A hoch, C niedrig) und die Zahl das Engagement-Band (1 hoch, 3 niedrig), ein Lead mit niedrigem Fit, aber hohem Engagement ist also C1.",
-      },
       {
         heading: "Einrichtung in HubSpot",
         text: "HubSpots Lead-Scoring-Tool setzt Marketing Hub oder Sales Hub Professional oder Enterprise voraus. Die Score-Limits reichen von -100 bis 100 bis hin zu -10.000 bis 10.000, mit 100 als Standardmaximum. Innerhalb eines Scores können Sie Gruppen mit eigenen Limits anlegen, und alle Gruppenlimits werden auf das Score-Limit angerechnet. Für Engagement kann Score-Verfall die Punkte alle 1, 3, 6 oder 12 Monate senken, wobei jeder Monat mit 30 Tagen zählt.",
@@ -251,6 +264,21 @@ const tools: ToolsDict = {
     },
     notIncluded:
       "Nicht enthalten: Mengenrabatte für Utility- und Authentifizierungsnachrichten, Nachrichten des Meta Business Agent, die Gebühren Ihres WhatsApp-Anbieters und Steuern. Nachrichten in einem kostenlosen Entry-Point-Fenster werden nicht berechnet.",
+    answer: {
+      heading: "Was kostet die WhatsApp Business API?",
+      text: "Meta berechnet pro zugestellter Nachricht, zu einem Preis, der von der Nachrichtenkategorie und dem Land des Empfängers abhängt. Seit dem 1. Oktober 2026 erhält jede Business-Telefonnummer 1.000 kostenlose Service-Nachrichten pro Monat; danach kosten Service-Nachrichten den Utility-Preis des jeweiligen Marktes. Templates werden pro zugestellter Nachricht berechnet.",
+      steps: [],
+      table: {
+        head: ["Nachrichtentyp", "Was Meta berechnet"],
+        rows: [
+          ["Service-Nachrichten (frei formulierte Antworten im 24-Stunden-Fenster)", "1.000 kostenlos pro Business-Nummer und Monat, danach der Utility-Preis des jeweiligen Marktes"],
+          ["Utility-Templates", "Pro zugestellter Nachricht zum Utility-Preis, auch innerhalb des Kundenservice-Fensters"],
+          ["Marketing-Templates", "Pro zugestellter Nachricht zum Marketing-Preis"],
+          ["Authentifizierungs-Templates", "Pro zugestellter Nachricht zum Authentifizierungs-Preis"],
+          ["Nachrichten des Meta Business Agent", "Pro Token: 2,00 $ pro Million Tokens"],
+        ],
+      },
+    },
     sections: [
       {
         heading: "Was sich am 1. Oktober 2026 geändert hat",
@@ -321,6 +349,18 @@ const tools: ToolsDict = {
       invalid: "Prüfen Sie die Zeiten und die Geschäftszeiten.",
       duration: "{h} Std. {m} Min.",
       days: "{d} Tg. {h} Std. {m} Min.",
+    },
+    answer: {
+      heading: "Wie berechnet man SLA-Fristen in Geschäftszeiten?",
+      text: "Zählen Sie nur die Zeit innerhalb Ihrer Geschäftszeiten an Arbeitstagen. Bei einem Ticket, das außerhalb dieser Zeiten eingeht, startet die Uhr, wenn der nächste Arbeitstag beginnt, und das SLA ist fällig, sobald die gezählte Zeit das Ziel erreicht.",
+      steps: [
+        "Notieren Sie, wann das Ticket eingegangen ist, und das SLA-Ziel, zum Beispiel 4 Geschäftsstunden.",
+        "Ist es außerhalb der Geschäftszeiten, an einem arbeitsfreien Tag oder an einem Feiertag eingegangen, starten Sie die Uhr, wenn der nächste Arbeitstag beginnt.",
+        "Zählen Sie nur die Zeit innerhalb der Geschäftszeiten und überspringen Sie Abende, arbeitsfreie Tage und Feiertage.",
+        "Der Moment, in dem die gezählte Zeit das Ziel erreicht, ist der Fälligkeitszeitpunkt.",
+        "Um eine Erstantwort zu prüfen, zählen Sie die Geschäftszeit zwischen dem Eingang des Tickets und der Antwort und vergleichen sie mit dem Ziel.",
+      ],
+      table: null,
     },
     sections: [
       {

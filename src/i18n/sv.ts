@@ -40,6 +40,7 @@ const sv: Dictionary = {
     situationLabel: "Utgångsläge",
     changeLabel: "Vad som ändrades",
     resultLabel: "Resultat",
+    guide: "Läs guiden",
     cases: [
       {
         title: "Hantering av outreach-svar",
@@ -66,6 +67,8 @@ const sv: Dictionary = {
   services: {
     eyebrow: "Vad jag gör",
     title: "Tjänster för lead-, CRM- och supportautomatisering",
+    details: "Vad som ingår och vad det kostar",
+    guides: "Guider",
     items: [
       {
         title: "Lead-automatisering",
@@ -80,7 +83,7 @@ const sv: Dictionary = {
       {
         title: "Supportautomatisering",
         description:
-          "Chatt- och röstbotar, ärenderoutning och kategorisering, automatiska rapporter – allt kopplat till din helpdesk (Zendesk, Freshdesk, Jira).",
+          "Automatisering av kundtjänst för din helpdesk (Zendesk, Freshdesk, Jira): chatt- och röstbotar, ärenderoutning och kategorisering samt automatiska rapporter.",
       },
     ],
   },
@@ -134,6 +137,7 @@ const sv: Dictionary = {
     eyebrow: "Varför jobba med mig",
     title: "Byggt och supportat av en enda person",
     role: "Specialist på AI-automatisering",
+    more: "Mer om mig",
     items: [
       {
         title: "Jag har gjort jobbet för hand",
@@ -378,6 +382,15 @@ const sv: Dictionary = {
     upworkReviews: "Omdömen på Upwork",
     privacy: "Integritetspolicy",
     terms: "Användarvillkor",
+    services: "Tjänster",
+    about: "Om mig",
+  },
+  // About page and service pages (their text is in src/content/site/)
+  site: {
+    packagesTitle: "Paket och pris",
+    guidesTitle: "Guider om det här arbetet",
+    otherServices: "Andra tjänster",
+    servicesTitle: "Tjänster och priser",
   },
   categories: {
     services: { label: "Tjänster", blurb: "Det som byggs: bottar, routning och rapportering." },

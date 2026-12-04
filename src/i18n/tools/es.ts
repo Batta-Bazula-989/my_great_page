@@ -13,6 +13,10 @@ const tools: ToolsDict = {
     title: "Herramientas gratis para equipos de ventas y soporte",
     intro: "Calculadoras rápidas basadas en precios publicados y cuentas sencillas. Gratis y sin registro.",
     open: "Abrir herramienta",
+    about: [
+      "Cada calculadora responde a una pregunta que surge antes de un proyecto de automatización: cómo crear un lead score para HubSpot o Attio, cuánto cuesta un agente de IA de soporte con tu volumen frente a un desarrollo de pago único, qué supone el precio por mensaje de Meta para tu factura de WhatsApp y cuándo vence un SLA en horario laboral.",
+      "Usan precios y normas publicados por los proveedores, con sus fuentes y la fecha en que se comprobaron por última vez. Todo se calcula en tu navegador y no se guarda nada de lo que escribes. Si quieres cifras ajustadas a tu propia configuración, el Health Check gratuito termina con un informe por escrito y un precio fijo.",
+    ],
   },
   common: {
     freeTool: "Herramienta gratis · sin registro",
@@ -85,11 +89,21 @@ const tools: ToolsDict = {
       copyFailed: "No se ha podido copiar. Selecciona los criterios y cópialos a mano.",
       tableHeads: { score: "Puntuación", criterion: "Criterio", points: "Puntos", limit: "Límite", high: "High", medium: "Medium" },
     },
+    // Answers the search question directly, as a numbered list (shown above "How it works").
+    answer: {
+      heading: "¿Cómo se calcula el lead scoring?",
+      text: "Un lead score suma los puntos de los criterios que cumple un lead: criterios de encaje para quién es el lead y criterios de engagement para lo que hace. Cada puntuación tiene un tope en su límite, y los umbrales convierten el número en una banda High, Medium o Low.",
+      steps: [
+        "Enumera tus criterios de encaje, como el sector, el tamaño de la empresa o el cargo, y tus criterios de engagement, como respuestas, visitas o aperturas.",
+        "Asigna puntos a cada criterio: positivos para las señales que buscas y negativos para las que no.",
+        "Suma los puntos que se aplican a un lead, por separado para el encaje y para el engagement.",
+        "Pon un tope a cada puntuación en su límite, como hace la herramienta de lead scoring de HubSpot.",
+        "Usa umbrales para convertir cada puntuación en High, Medium o Low.",
+        "Combina las dos bandas en una sola etiqueta, como hace HubSpot: la letra es la banda de encaje (A alta, C baja) y el número, la banda de engagement (1 alta, 3 baja), así que un lead con poco encaje pero mucho engagement es C1.",
+      ],
+      table: null,
+    },
     sections: [
-      {
-        heading: "Cómo se calcula la puntuación",
-        text: "Cada criterio suma o resta puntos cuando se aplica a un lead. Los criterios de encaje describen quién es el lead, como el sector, el tamaño de la empresa o el cargo; los criterios de engagement describen lo que hace, como respuestas, visitas o aperturas. Cada puntuación se detiene en su límite, igual que en la herramienta de lead scoring de HubSpot, y los umbrales convierten el número en High, Medium o Low. La etiqueta combinada sigue la convención de HubSpot: la letra es la banda de encaje (A alta, C baja) y el número, la banda de engagement (1 alta, 3 baja), así que un lead con poco encaje pero mucho engagement es C1.",
-      },
       {
         heading: "Configurarlo en HubSpot",
         text: "La herramienta de lead scoring de HubSpot requiere Marketing Hub o Sales Hub Professional o Enterprise. Los límites de puntuación van de -100 a 100 hasta de -10.000 a 10.000, con 100 como máximo por defecto. Dentro de una puntuación puedes añadir grupos con sus propios límites, y todos los límites de grupo cuentan para el límite de la puntuación. Para el engagement, el decaimiento de la puntuación puede reducir los puntos cada 1, 3, 6 o 12 meses, contando cada mes como 30 días.",
@@ -130,7 +144,7 @@ const tools: ToolsDict = {
     slug: "calculadora-coste-agente-ia-soporte",
     navLabel: "Coste de agentes de IA de soporte",
     short: "Compara agentes de IA que cobran por resolución con un desarrollo de pago único a tu volumen.",
-    metaTitle: "Calculadora de coste de agentes de IA de soporte | TascaLab",
+    metaTitle: "Coste de un agente de IA de soporte: calculadora | TascaLab",
     metaDescription:
       "Compara el coste mensual de Fin, Zendesk AI, Freddy, HubSpot, Tidio Lyro y Agentforce a tu volumen con un agente de IA de soporte a medida de pago único.",
     h1: "Calculadora de coste de agentes de IA de soporte",
@@ -249,6 +263,21 @@ const tools: ToolsDict = {
     },
     notIncluded:
       "No incluye: los descuentos por tramos de volumen en los mensajes de utilidad y autenticación, los mensajes de Meta Business Agent, las comisiones de tu proveedor de WhatsApp ni los impuestos. Los mensajes dentro de una ventana gratuita de punto de entrada no se cobran.",
+    answer: {
+      heading: "¿Cuánto cuesta la API de WhatsApp Business?",
+      text: "Meta cobra por mensaje entregado, a una tarifa que depende de la categoría del mensaje y del país del destinatario. Desde el 1 de octubre de 2026, cada número de teléfono de empresa tiene 1.000 mensajes de servicio gratis al mes; a partir de ahí, los mensajes de servicio cuestan la tarifa de utilidad del mercado. Las plantillas se cobran por mensaje entregado.",
+      steps: [],
+      table: {
+        head: ["Tipo de mensaje", "Qué cobra Meta"],
+        rows: [
+          ["Mensajes de servicio (respuestas de formato libre dentro de la ventana de 24 horas)", "1.000 gratis por número de empresa al mes; después, la tarifa de utilidad del mercado"],
+          ["Plantillas de utilidad", "Por mensaje entregado a la tarifa de utilidad, también dentro de la ventana de atención al cliente"],
+          ["Plantillas de marketing", "Por mensaje entregado a la tarifa de marketing"],
+          ["Plantillas de autenticación", "Por mensaje entregado a la tarifa de autenticación"],
+          ["Mensajes de Meta Business Agent", "Por token: 2,00 $ por millón de tokens"],
+        ],
+      },
+    },
     sections: [
       {
         heading: "Qué cambió el 1 de octubre de 2026",
@@ -319,6 +348,18 @@ const tools: ToolsDict = {
       invalid: "Revisa las horas y el horario laboral.",
       duration: "{h} h {m} min",
       days: "{d} d {h} h {m} min",
+    },
+    answer: {
+      heading: "¿Cómo se calcula un SLA en horario laboral?",
+      text: "Cuenta solo el tiempo que cae dentro de tu horario laboral en días laborables. Si un ticket llega fuera de ese horario, el reloj empieza a correr cuando abre el siguiente día laborable, y el SLA vence cuando el tiempo contado alcanza el objetivo.",
+      steps: [
+        "Anota cuándo llegó el ticket y el objetivo de SLA, por ejemplo 4 horas laborables.",
+        "Si llegó fuera del horario laboral, en un día no laborable o en un festivo, empieza a contar cuando abra el siguiente día laborable.",
+        "Cuenta solo el tiempo dentro del horario laboral, sin contar las noches, los días no laborables ni los festivos.",
+        "El momento en que el tiempo contado alcanza el objetivo es la hora de vencimiento.",
+        "Para comprobar una primera respuesta, cuenta el tiempo laborable entre la llegada del ticket y la respuesta, y compáralo con el objetivo.",
+      ],
+      table: null,
     },
     sections: [
       {

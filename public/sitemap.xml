@@ -15,6 +15,62 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://www.tascalab.com/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/about" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/ueber-mich" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/a-propos" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/sobre-mi" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/chi-sono" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/over-mij" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/o-mnie" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/om-mig" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/about" />
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.tascalab.com/lead-automation</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/lead-automation" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/lead-automatisierung" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/automatisation-leads" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/automatizacion-leads" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/automazione-lead" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/leadautomatisering" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-leadow" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/leadautomatisering" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/lead-automation" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.tascalab.com/crm-automation</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/crm-automation" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/crm-automatisierung" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/automatisation-crm" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/automatizacion-crm" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/automazione-crm" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/crm-automatisering" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-crm" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/crm-automatisering" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/crm-automation" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.tascalab.com/support-automation</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/support-automation" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/support-automatisierung" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/automatisation-support-client" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/automatizacion-atencion-cliente" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/automazione-assistenza-clienti" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/klantenservice-automatisering" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-obslugi-klienta" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/kundtjanst-automatisering" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/support-automation" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://www.tascalab.com/blog</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/blog" />
     <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/blog" />
@@ -25,7 +81,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/blog" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/blog" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/blog" />
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -115,7 +171,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/chatbot-ai-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/ai-chattbot-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/ai-chatbot-for-customer-support" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -130,7 +186,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/voicebot-ai-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/ai-rostbot-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/ai-voice-bot-for-customer-service" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -145,7 +201,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyczny-routing-zgloszen" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/automatisk-arendefordelning" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/ticket-routing-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -160,7 +216,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyczne-raportowanie-obslugi-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/automatiserad-supportrapportering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/automated-support-reporting" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -175,7 +231,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-e-maili-obslugi-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/e-postautomatisering-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/customer-support-email-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -190,7 +246,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/baza-wiedzy-ai-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/ai-kunskapsbas-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/ai-knowledge-base-for-customer-support" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -205,7 +261,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-zendesk" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/zendesk-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/zendesk-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -220,7 +276,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-freshdesk" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/freshdesk-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/freshdesk-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -235,7 +291,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-jira-service-management" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/jira-service-management-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/jira-service-management-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -250,7 +306,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-obslugi-klienta-slack" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/slack-automatisering-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/slack-support-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -265,7 +321,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-intercom" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/intercom-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/intercom-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -280,7 +336,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-hubspot-service-hub" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/hubspot-service-hub-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/hubspot-service-hub-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -310,7 +366,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/bot-telegram-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/telegram-supportbot" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/telegram-support-bot" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -325,7 +381,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/bot-facebook-messenger-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/facebook-messenger-bot-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/facebook-messenger-bot-customer-service" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -340,7 +396,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-dm-instagram" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/instagram-dm-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/instagram-dm-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -355,7 +411,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/chatbot-na-strone-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/chattbot-webbplats-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/website-chatbot-for-support" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -370,7 +426,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-obslugi-klienta-sms" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/sms-automatisering-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/sms-customer-support-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -385,7 +441,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/chatbot-viber-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/viber-chattbot-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/viber-chatbot-for-customer-support" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -400,7 +456,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/czym-jest-automatyzacja-obslugi-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/vad-ar-automatisering-av-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/what-is-customer-support-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -415,7 +471,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/przekazanie-rozmowy-z-chatbota-do-konsultanta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/overlamning-fran-chattbot-till-manniska" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/chatbot-to-human-handoff" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -430,7 +486,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/wskazniki-obslugi-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/nyckeltal-for-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/customer-support-metrics" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -445,7 +501,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/polityki-sla-w-obsludze-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/sla-policyer-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/sla-policies-explained" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -460,7 +516,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/ticket-deflection-definicja-i-pomiar" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/arendeavledning" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/ticket-deflection" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -475,7 +531,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/obsluga-klienta-omnichannel" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/omnikanal-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/omnichannel-customer-support" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -490,7 +546,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/n8n-vs-make-vs-zapier-porownanie" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/n8n-vs-make-vs-zapier-jamforelse" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/n8n-vs-make-vs-zapier" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -505,7 +561,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/ai-act-chatboty-obowiazki" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/ai-forordningen-chattbottar-artikel-50" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/eu-ai-act-chatbot-rules" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -535,7 +591,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/europejski-akt-o-dostepnosci-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/tillganglighetsdirektivet-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/european-accessibility-act-customer-service" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -550,7 +606,22 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/integracja-n8n-zendesk" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/n8n-zendesk-integration-guide" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/n8n-zendesk-integration" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.tascalab.com/migrate-zapier-make-to-n8n</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/migrate-zapier-make-to-n8n" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/zapier-make-zu-n8n-migrieren" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/migrer-zapier-make-vers-n8n" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/migrar-zapier-make-a-n8n" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/migrazione-zapier-make-n8n" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/zapier-make-naar-n8n-migreren" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/migracja-zapier-make-do-n8n" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/migrera-zapier-make-till-n8n" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/migrate-zapier-make-to-n8n" />
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -630,6 +701,21 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.tascalab.com/lemlist-hubspot-attio-reply-sync</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/lemlist-hubspot-attio-reply-sync" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/lemlist-hubspot-attio-integration" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/integration-lemlist-hubspot-attio" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/integracion-lemlist-hubspot-attio" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/integrazione-lemlist-hubspot-attio" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/lemlist-hubspot-attio-koppeling" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/integracja-lemlist-hubspot-attio" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/lemlist-hubspot-integration-attio-svar" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/lemlist-hubspot-attio-reply-sync" />
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.tascalab.com/de/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/" />
@@ -644,6 +730,62 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://www.tascalab.com/de/ueber-mich</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/about" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/ueber-mich" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/a-propos" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/sobre-mi" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/chi-sono" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/over-mij" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/o-mnie" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/om-mig" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/about" />
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.tascalab.com/de/lead-automatisierung</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/lead-automation" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/lead-automatisierung" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/automatisation-leads" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/automatizacion-leads" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/automazione-lead" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/leadautomatisering" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-leadow" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/leadautomatisering" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/lead-automation" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.tascalab.com/de/crm-automatisierung</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/crm-automation" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/crm-automatisierung" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/automatisation-crm" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/automatizacion-crm" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/automazione-crm" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/crm-automatisering" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-crm" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/crm-automatisering" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/crm-automation" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.tascalab.com/de/support-automatisierung</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/support-automation" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/support-automatisierung" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/automatisation-support-client" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/automatizacion-atencion-cliente" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/automazione-assistenza-clienti" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/klantenservice-automatisering" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-obslugi-klienta" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/kundtjanst-automatisering" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/support-automation" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://www.tascalab.com/de/blog</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/blog" />
     <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/blog" />
@@ -654,7 +796,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/blog" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/blog" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/blog" />
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -744,7 +886,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/chatbot-ai-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/ai-chattbot-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/ai-chatbot-for-customer-support" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -759,7 +901,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/voicebot-ai-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/ai-rostbot-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/ai-voice-bot-for-customer-service" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -774,7 +916,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyczny-routing-zgloszen" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/automatisk-arendefordelning" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/ticket-routing-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -789,7 +931,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyczne-raportowanie-obslugi-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/automatiserad-supportrapportering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/automated-support-reporting" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -804,7 +946,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-e-maili-obslugi-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/e-postautomatisering-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/customer-support-email-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -819,7 +961,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/baza-wiedzy-ai-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/ai-kunskapsbas-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/ai-knowledge-base-for-customer-support" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -834,7 +976,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-zendesk" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/zendesk-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/zendesk-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -849,7 +991,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-freshdesk" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/freshdesk-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/freshdesk-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -864,7 +1006,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-jira-service-management" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/jira-service-management-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/jira-service-management-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -879,7 +1021,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-obslugi-klienta-slack" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/slack-automatisering-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/slack-support-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -894,7 +1036,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-intercom" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/intercom-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/intercom-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -909,7 +1051,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-hubspot-service-hub" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/hubspot-service-hub-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/hubspot-service-hub-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -939,7 +1081,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/bot-telegram-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/telegram-supportbot" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/telegram-support-bot" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -954,7 +1096,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/bot-facebook-messenger-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/facebook-messenger-bot-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/facebook-messenger-bot-customer-service" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -969,7 +1111,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-dm-instagram" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/instagram-dm-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/instagram-dm-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -984,7 +1126,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/chatbot-na-strone-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/chattbot-webbplats-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/website-chatbot-for-support" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -999,7 +1141,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-obslugi-klienta-sms" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/sms-automatisering-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/sms-customer-support-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1014,7 +1156,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/chatbot-viber-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/viber-chattbot-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/viber-chatbot-for-customer-support" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1029,7 +1171,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/czym-jest-automatyzacja-obslugi-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/vad-ar-automatisering-av-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/what-is-customer-support-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1044,7 +1186,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/przekazanie-rozmowy-z-chatbota-do-konsultanta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/overlamning-fran-chattbot-till-manniska" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/chatbot-to-human-handoff" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1059,7 +1201,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/wskazniki-obslugi-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/nyckeltal-for-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/customer-support-metrics" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1074,7 +1216,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/polityki-sla-w-obsludze-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/sla-policyer-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/sla-policies-explained" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1089,7 +1231,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/ticket-deflection-definicja-i-pomiar" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/arendeavledning" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/ticket-deflection" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1104,7 +1246,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/obsluga-klienta-omnichannel" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/omnikanal-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/omnichannel-customer-support" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1119,7 +1261,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/n8n-vs-make-vs-zapier-porownanie" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/n8n-vs-make-vs-zapier-jamforelse" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/n8n-vs-make-vs-zapier" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1134,7 +1276,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/ai-act-chatboty-obowiazki" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/ai-forordningen-chattbottar-artikel-50" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/eu-ai-act-chatbot-rules" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1164,7 +1306,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/europejski-akt-o-dostepnosci-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/tillganglighetsdirektivet-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/european-accessibility-act-customer-service" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1179,7 +1321,22 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/integracja-n8n-zendesk" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/n8n-zendesk-integration-guide" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/n8n-zendesk-integration" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.tascalab.com/de/zapier-make-zu-n8n-migrieren</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/migrate-zapier-make-to-n8n" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/zapier-make-zu-n8n-migrieren" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/migrer-zapier-make-vers-n8n" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/migrar-zapier-make-a-n8n" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/migrazione-zapier-make-n8n" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/zapier-make-naar-n8n-migreren" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/migracja-zapier-make-do-n8n" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/migrera-zapier-make-till-n8n" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/migrate-zapier-make-to-n8n" />
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1259,6 +1416,21 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.tascalab.com/de/lemlist-hubspot-attio-integration</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/lemlist-hubspot-attio-reply-sync" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/lemlist-hubspot-attio-integration" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/integration-lemlist-hubspot-attio" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/integracion-lemlist-hubspot-attio" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/integrazione-lemlist-hubspot-attio" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/lemlist-hubspot-attio-koppeling" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/integracja-lemlist-hubspot-attio" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/lemlist-hubspot-integration-attio-svar" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/lemlist-hubspot-attio-reply-sync" />
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.tascalab.com/fr/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/" />
@@ -1273,6 +1445,62 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://www.tascalab.com/fr/a-propos</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/about" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/ueber-mich" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/a-propos" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/sobre-mi" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/chi-sono" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/over-mij" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/o-mnie" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/om-mig" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/about" />
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.tascalab.com/fr/automatisation-leads</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/lead-automation" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/lead-automatisierung" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/automatisation-leads" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/automatizacion-leads" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/automazione-lead" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/leadautomatisering" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-leadow" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/leadautomatisering" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/lead-automation" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.tascalab.com/fr/automatisation-crm</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/crm-automation" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/crm-automatisierung" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/automatisation-crm" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/automatizacion-crm" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/automazione-crm" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/crm-automatisering" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-crm" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/crm-automatisering" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/crm-automation" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.tascalab.com/fr/automatisation-support-client</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/support-automation" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/support-automatisierung" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/automatisation-support-client" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/automatizacion-atencion-cliente" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/automazione-assistenza-clienti" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/klantenservice-automatisering" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-obslugi-klienta" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/kundtjanst-automatisering" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/support-automation" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://www.tascalab.com/fr/blog</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/blog" />
     <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/blog" />
@@ -1283,7 +1511,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/blog" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/blog" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/blog" />
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1373,7 +1601,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/chatbot-ai-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/ai-chattbot-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/ai-chatbot-for-customer-support" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1388,7 +1616,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/voicebot-ai-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/ai-rostbot-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/ai-voice-bot-for-customer-service" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1403,7 +1631,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyczny-routing-zgloszen" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/automatisk-arendefordelning" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/ticket-routing-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1418,7 +1646,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyczne-raportowanie-obslugi-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/automatiserad-supportrapportering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/automated-support-reporting" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1433,7 +1661,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-e-maili-obslugi-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/e-postautomatisering-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/customer-support-email-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1448,7 +1676,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/baza-wiedzy-ai-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/ai-kunskapsbas-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/ai-knowledge-base-for-customer-support" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1463,7 +1691,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-zendesk" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/zendesk-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/zendesk-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1478,7 +1706,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-freshdesk" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/freshdesk-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/freshdesk-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1493,7 +1721,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-jira-service-management" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/jira-service-management-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/jira-service-management-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1508,7 +1736,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-obslugi-klienta-slack" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/slack-automatisering-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/slack-support-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1523,7 +1751,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-intercom" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/intercom-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/intercom-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1538,7 +1766,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-hubspot-service-hub" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/hubspot-service-hub-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/hubspot-service-hub-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1568,7 +1796,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/bot-telegram-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/telegram-supportbot" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/telegram-support-bot" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1583,7 +1811,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/bot-facebook-messenger-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/facebook-messenger-bot-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/facebook-messenger-bot-customer-service" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1598,7 +1826,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-dm-instagram" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/instagram-dm-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/instagram-dm-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1613,7 +1841,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/chatbot-na-strone-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/chattbot-webbplats-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/website-chatbot-for-support" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1628,7 +1856,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-obslugi-klienta-sms" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/sms-automatisering-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/sms-customer-support-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1643,7 +1871,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/chatbot-viber-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/viber-chattbot-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/viber-chatbot-for-customer-support" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1658,7 +1886,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/czym-jest-automatyzacja-obslugi-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/vad-ar-automatisering-av-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/what-is-customer-support-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1673,7 +1901,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/przekazanie-rozmowy-z-chatbota-do-konsultanta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/overlamning-fran-chattbot-till-manniska" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/chatbot-to-human-handoff" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1688,7 +1916,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/wskazniki-obslugi-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/nyckeltal-for-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/customer-support-metrics" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1703,7 +1931,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/polityki-sla-w-obsludze-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/sla-policyer-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/sla-policies-explained" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1718,7 +1946,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/ticket-deflection-definicja-i-pomiar" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/arendeavledning" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/ticket-deflection" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1733,7 +1961,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/obsluga-klienta-omnichannel" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/omnikanal-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/omnichannel-customer-support" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1748,7 +1976,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/n8n-vs-make-vs-zapier-porownanie" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/n8n-vs-make-vs-zapier-jamforelse" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/n8n-vs-make-vs-zapier" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1763,7 +1991,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/ai-act-chatboty-obowiazki" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/ai-forordningen-chattbottar-artikel-50" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/eu-ai-act-chatbot-rules" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1793,7 +2021,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/europejski-akt-o-dostepnosci-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/tillganglighetsdirektivet-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/european-accessibility-act-customer-service" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1808,7 +2036,22 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/integracja-n8n-zendesk" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/n8n-zendesk-integration-guide" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/n8n-zendesk-integration" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.tascalab.com/fr/migrer-zapier-make-vers-n8n</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/migrate-zapier-make-to-n8n" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/zapier-make-zu-n8n-migrieren" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/migrer-zapier-make-vers-n8n" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/migrar-zapier-make-a-n8n" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/migrazione-zapier-make-n8n" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/zapier-make-naar-n8n-migreren" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/migracja-zapier-make-do-n8n" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/migrera-zapier-make-till-n8n" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/migrate-zapier-make-to-n8n" />
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1888,6 +2131,21 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.tascalab.com/fr/integration-lemlist-hubspot-attio</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/lemlist-hubspot-attio-reply-sync" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/lemlist-hubspot-attio-integration" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/integration-lemlist-hubspot-attio" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/integracion-lemlist-hubspot-attio" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/integrazione-lemlist-hubspot-attio" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/lemlist-hubspot-attio-koppeling" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/integracja-lemlist-hubspot-attio" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/lemlist-hubspot-integration-attio-svar" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/lemlist-hubspot-attio-reply-sync" />
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.tascalab.com/es/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/" />
@@ -1902,6 +2160,62 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://www.tascalab.com/es/sobre-mi</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/about" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/ueber-mich" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/a-propos" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/sobre-mi" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/chi-sono" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/over-mij" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/o-mnie" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/om-mig" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/about" />
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.tascalab.com/es/automatizacion-leads</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/lead-automation" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/lead-automatisierung" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/automatisation-leads" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/automatizacion-leads" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/automazione-lead" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/leadautomatisering" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-leadow" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/leadautomatisering" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/lead-automation" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.tascalab.com/es/automatizacion-crm</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/crm-automation" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/crm-automatisierung" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/automatisation-crm" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/automatizacion-crm" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/automazione-crm" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/crm-automatisering" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-crm" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/crm-automatisering" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/crm-automation" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.tascalab.com/es/automatizacion-atencion-cliente</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/support-automation" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/support-automatisierung" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/automatisation-support-client" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/automatizacion-atencion-cliente" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/automazione-assistenza-clienti" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/klantenservice-automatisering" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-obslugi-klienta" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/kundtjanst-automatisering" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/support-automation" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://www.tascalab.com/es/blog</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/blog" />
     <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/blog" />
@@ -1912,7 +2226,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/blog" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/blog" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/blog" />
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2002,7 +2316,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/chatbot-ai-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/ai-chattbot-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/ai-chatbot-for-customer-support" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2017,7 +2331,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/voicebot-ai-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/ai-rostbot-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/ai-voice-bot-for-customer-service" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2032,7 +2346,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyczny-routing-zgloszen" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/automatisk-arendefordelning" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/ticket-routing-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2047,7 +2361,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyczne-raportowanie-obslugi-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/automatiserad-supportrapportering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/automated-support-reporting" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2062,7 +2376,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-e-maili-obslugi-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/e-postautomatisering-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/customer-support-email-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2077,7 +2391,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/baza-wiedzy-ai-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/ai-kunskapsbas-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/ai-knowledge-base-for-customer-support" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2092,7 +2406,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-zendesk" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/zendesk-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/zendesk-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2107,7 +2421,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-freshdesk" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/freshdesk-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/freshdesk-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2122,7 +2436,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-jira-service-management" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/jira-service-management-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/jira-service-management-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2137,7 +2451,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-obslugi-klienta-slack" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/slack-automatisering-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/slack-support-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2152,7 +2466,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-intercom" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/intercom-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/intercom-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2167,7 +2481,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-hubspot-service-hub" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/hubspot-service-hub-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/hubspot-service-hub-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2197,7 +2511,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/bot-telegram-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/telegram-supportbot" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/telegram-support-bot" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2212,7 +2526,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/bot-facebook-messenger-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/facebook-messenger-bot-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/facebook-messenger-bot-customer-service" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2227,7 +2541,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-dm-instagram" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/instagram-dm-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/instagram-dm-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2242,7 +2556,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/chatbot-na-strone-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/chattbot-webbplats-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/website-chatbot-for-support" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2257,7 +2571,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-obslugi-klienta-sms" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/sms-automatisering-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/sms-customer-support-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2272,7 +2586,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/chatbot-viber-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/viber-chattbot-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/viber-chatbot-for-customer-support" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2287,7 +2601,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/czym-jest-automatyzacja-obslugi-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/vad-ar-automatisering-av-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/what-is-customer-support-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2302,7 +2616,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/przekazanie-rozmowy-z-chatbota-do-konsultanta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/overlamning-fran-chattbot-till-manniska" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/chatbot-to-human-handoff" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2317,7 +2631,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/wskazniki-obslugi-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/nyckeltal-for-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/customer-support-metrics" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2332,7 +2646,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/polityki-sla-w-obsludze-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/sla-policyer-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/sla-policies-explained" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2347,7 +2661,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/ticket-deflection-definicja-i-pomiar" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/arendeavledning" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/ticket-deflection" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2362,7 +2676,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/obsluga-klienta-omnichannel" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/omnikanal-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/omnichannel-customer-support" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2377,7 +2691,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/n8n-vs-make-vs-zapier-porownanie" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/n8n-vs-make-vs-zapier-jamforelse" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/n8n-vs-make-vs-zapier" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2392,7 +2706,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/ai-act-chatboty-obowiazki" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/ai-forordningen-chattbottar-artikel-50" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/eu-ai-act-chatbot-rules" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2422,7 +2736,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/europejski-akt-o-dostepnosci-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/tillganglighetsdirektivet-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/european-accessibility-act-customer-service" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2437,7 +2751,22 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/integracja-n8n-zendesk" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/n8n-zendesk-integration-guide" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/n8n-zendesk-integration" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.tascalab.com/es/migrar-zapier-make-a-n8n</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/migrate-zapier-make-to-n8n" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/zapier-make-zu-n8n-migrieren" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/migrer-zapier-make-vers-n8n" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/migrar-zapier-make-a-n8n" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/migrazione-zapier-make-n8n" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/zapier-make-naar-n8n-migreren" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/migracja-zapier-make-do-n8n" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/migrera-zapier-make-till-n8n" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/migrate-zapier-make-to-n8n" />
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2517,6 +2846,21 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.tascalab.com/es/integracion-lemlist-hubspot-attio</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/lemlist-hubspot-attio-reply-sync" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/lemlist-hubspot-attio-integration" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/integration-lemlist-hubspot-attio" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/integracion-lemlist-hubspot-attio" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/integrazione-lemlist-hubspot-attio" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/lemlist-hubspot-attio-koppeling" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/integracja-lemlist-hubspot-attio" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/lemlist-hubspot-integration-attio-svar" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/lemlist-hubspot-attio-reply-sync" />
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.tascalab.com/it/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/" />
@@ -2531,6 +2875,62 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://www.tascalab.com/it/chi-sono</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/about" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/ueber-mich" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/a-propos" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/sobre-mi" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/chi-sono" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/over-mij" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/o-mnie" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/om-mig" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/about" />
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.tascalab.com/it/automazione-lead</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/lead-automation" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/lead-automatisierung" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/automatisation-leads" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/automatizacion-leads" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/automazione-lead" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/leadautomatisering" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-leadow" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/leadautomatisering" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/lead-automation" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.tascalab.com/it/automazione-crm</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/crm-automation" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/crm-automatisierung" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/automatisation-crm" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/automatizacion-crm" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/automazione-crm" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/crm-automatisering" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-crm" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/crm-automatisering" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/crm-automation" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.tascalab.com/it/automazione-assistenza-clienti</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/support-automation" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/support-automatisierung" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/automatisation-support-client" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/automatizacion-atencion-cliente" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/automazione-assistenza-clienti" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/klantenservice-automatisering" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-obslugi-klienta" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/kundtjanst-automatisering" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/support-automation" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://www.tascalab.com/it/blog</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/blog" />
     <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/blog" />
@@ -2541,7 +2941,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/blog" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/blog" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/blog" />
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2631,7 +3031,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/chatbot-ai-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/ai-chattbot-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/ai-chatbot-for-customer-support" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2646,7 +3046,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/voicebot-ai-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/ai-rostbot-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/ai-voice-bot-for-customer-service" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2661,7 +3061,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyczny-routing-zgloszen" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/automatisk-arendefordelning" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/ticket-routing-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2676,7 +3076,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyczne-raportowanie-obslugi-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/automatiserad-supportrapportering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/automated-support-reporting" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2691,7 +3091,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-e-maili-obslugi-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/e-postautomatisering-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/customer-support-email-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2706,7 +3106,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/baza-wiedzy-ai-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/ai-kunskapsbas-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/ai-knowledge-base-for-customer-support" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2721,7 +3121,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-zendesk" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/zendesk-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/zendesk-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2736,7 +3136,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-freshdesk" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/freshdesk-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/freshdesk-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2751,7 +3151,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-jira-service-management" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/jira-service-management-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/jira-service-management-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2766,7 +3166,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-obslugi-klienta-slack" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/slack-automatisering-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/slack-support-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2781,7 +3181,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-intercom" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/intercom-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/intercom-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2796,7 +3196,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-hubspot-service-hub" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/hubspot-service-hub-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/hubspot-service-hub-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2826,7 +3226,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/bot-telegram-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/telegram-supportbot" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/telegram-support-bot" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2841,7 +3241,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/bot-facebook-messenger-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/facebook-messenger-bot-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/facebook-messenger-bot-customer-service" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2856,7 +3256,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-dm-instagram" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/instagram-dm-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/instagram-dm-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2871,7 +3271,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/chatbot-na-strone-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/chattbot-webbplats-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/website-chatbot-for-support" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2886,7 +3286,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-obslugi-klienta-sms" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/sms-automatisering-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/sms-customer-support-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2901,7 +3301,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/chatbot-viber-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/viber-chattbot-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/viber-chatbot-for-customer-support" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2916,7 +3316,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/czym-jest-automatyzacja-obslugi-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/vad-ar-automatisering-av-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/what-is-customer-support-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2931,7 +3331,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/przekazanie-rozmowy-z-chatbota-do-konsultanta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/overlamning-fran-chattbot-till-manniska" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/chatbot-to-human-handoff" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2946,7 +3346,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/wskazniki-obslugi-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/nyckeltal-for-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/customer-support-metrics" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2961,7 +3361,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/polityki-sla-w-obsludze-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/sla-policyer-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/sla-policies-explained" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2976,7 +3376,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/ticket-deflection-definicja-i-pomiar" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/arendeavledning" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/ticket-deflection" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2991,7 +3391,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/obsluga-klienta-omnichannel" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/omnikanal-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/omnichannel-customer-support" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3006,7 +3406,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/n8n-vs-make-vs-zapier-porownanie" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/n8n-vs-make-vs-zapier-jamforelse" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/n8n-vs-make-vs-zapier" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3021,7 +3421,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/ai-act-chatboty-obowiazki" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/ai-forordningen-chattbottar-artikel-50" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/eu-ai-act-chatbot-rules" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3051,7 +3451,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/europejski-akt-o-dostepnosci-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/tillganglighetsdirektivet-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/european-accessibility-act-customer-service" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3066,7 +3466,22 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/integracja-n8n-zendesk" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/n8n-zendesk-integration-guide" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/n8n-zendesk-integration" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.tascalab.com/it/migrazione-zapier-make-n8n</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/migrate-zapier-make-to-n8n" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/zapier-make-zu-n8n-migrieren" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/migrer-zapier-make-vers-n8n" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/migrar-zapier-make-a-n8n" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/migrazione-zapier-make-n8n" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/zapier-make-naar-n8n-migreren" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/migracja-zapier-make-do-n8n" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/migrera-zapier-make-till-n8n" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/migrate-zapier-make-to-n8n" />
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3146,6 +3561,21 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.tascalab.com/it/integrazione-lemlist-hubspot-attio</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/lemlist-hubspot-attio-reply-sync" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/lemlist-hubspot-attio-integration" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/integration-lemlist-hubspot-attio" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/integracion-lemlist-hubspot-attio" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/integrazione-lemlist-hubspot-attio" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/lemlist-hubspot-attio-koppeling" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/integracja-lemlist-hubspot-attio" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/lemlist-hubspot-integration-attio-svar" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/lemlist-hubspot-attio-reply-sync" />
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.tascalab.com/nl/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/" />
@@ -3160,6 +3590,62 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://www.tascalab.com/nl/over-mij</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/about" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/ueber-mich" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/a-propos" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/sobre-mi" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/chi-sono" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/over-mij" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/o-mnie" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/om-mig" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/about" />
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.tascalab.com/nl/leadautomatisering</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/lead-automation" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/lead-automatisierung" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/automatisation-leads" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/automatizacion-leads" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/automazione-lead" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/leadautomatisering" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-leadow" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/leadautomatisering" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/lead-automation" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.tascalab.com/nl/crm-automatisering</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/crm-automation" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/crm-automatisierung" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/automatisation-crm" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/automatizacion-crm" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/automazione-crm" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/crm-automatisering" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-crm" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/crm-automatisering" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/crm-automation" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.tascalab.com/nl/klantenservice-automatisering</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/support-automation" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/support-automatisierung" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/automatisation-support-client" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/automatizacion-atencion-cliente" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/automazione-assistenza-clienti" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/klantenservice-automatisering" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-obslugi-klienta" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/kundtjanst-automatisering" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/support-automation" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://www.tascalab.com/nl/blog</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/blog" />
     <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/blog" />
@@ -3170,7 +3656,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/blog" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/blog" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/blog" />
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -3260,7 +3746,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/chatbot-ai-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/ai-chattbot-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/ai-chatbot-for-customer-support" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3275,7 +3761,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/voicebot-ai-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/ai-rostbot-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/ai-voice-bot-for-customer-service" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3290,7 +3776,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyczny-routing-zgloszen" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/automatisk-arendefordelning" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/ticket-routing-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3305,7 +3791,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyczne-raportowanie-obslugi-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/automatiserad-supportrapportering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/automated-support-reporting" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3320,7 +3806,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-e-maili-obslugi-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/e-postautomatisering-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/customer-support-email-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3335,7 +3821,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/baza-wiedzy-ai-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/ai-kunskapsbas-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/ai-knowledge-base-for-customer-support" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3350,7 +3836,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-zendesk" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/zendesk-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/zendesk-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3365,7 +3851,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-freshdesk" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/freshdesk-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/freshdesk-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3380,7 +3866,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-jira-service-management" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/jira-service-management-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/jira-service-management-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3395,7 +3881,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-obslugi-klienta-slack" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/slack-automatisering-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/slack-support-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3410,7 +3896,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-intercom" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/intercom-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/intercom-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3425,7 +3911,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-hubspot-service-hub" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/hubspot-service-hub-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/hubspot-service-hub-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3455,7 +3941,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/bot-telegram-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/telegram-supportbot" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/telegram-support-bot" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3470,7 +3956,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/bot-facebook-messenger-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/facebook-messenger-bot-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/facebook-messenger-bot-customer-service" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3485,7 +3971,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-dm-instagram" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/instagram-dm-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/instagram-dm-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3500,7 +3986,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/chatbot-na-strone-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/chattbot-webbplats-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/website-chatbot-for-support" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3515,7 +4001,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-obslugi-klienta-sms" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/sms-automatisering-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/sms-customer-support-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3530,7 +4016,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/chatbot-viber-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/viber-chattbot-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/viber-chatbot-for-customer-support" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3545,7 +4031,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/czym-jest-automatyzacja-obslugi-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/vad-ar-automatisering-av-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/what-is-customer-support-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3560,7 +4046,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/przekazanie-rozmowy-z-chatbota-do-konsultanta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/overlamning-fran-chattbot-till-manniska" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/chatbot-to-human-handoff" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3575,7 +4061,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/wskazniki-obslugi-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/nyckeltal-for-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/customer-support-metrics" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3590,7 +4076,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/polityki-sla-w-obsludze-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/sla-policyer-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/sla-policies-explained" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3605,7 +4091,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/ticket-deflection-definicja-i-pomiar" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/arendeavledning" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/ticket-deflection" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3620,7 +4106,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/obsluga-klienta-omnichannel" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/omnikanal-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/omnichannel-customer-support" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3635,7 +4121,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/n8n-vs-make-vs-zapier-porownanie" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/n8n-vs-make-vs-zapier-jamforelse" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/n8n-vs-make-vs-zapier" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3650,7 +4136,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/ai-act-chatboty-obowiazki" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/ai-forordningen-chattbottar-artikel-50" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/eu-ai-act-chatbot-rules" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3680,7 +4166,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/europejski-akt-o-dostepnosci-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/tillganglighetsdirektivet-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/european-accessibility-act-customer-service" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3695,7 +4181,22 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/integracja-n8n-zendesk" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/n8n-zendesk-integration-guide" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/n8n-zendesk-integration" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.tascalab.com/nl/zapier-make-naar-n8n-migreren</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/migrate-zapier-make-to-n8n" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/zapier-make-zu-n8n-migrieren" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/migrer-zapier-make-vers-n8n" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/migrar-zapier-make-a-n8n" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/migrazione-zapier-make-n8n" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/zapier-make-naar-n8n-migreren" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/migracja-zapier-make-do-n8n" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/migrera-zapier-make-till-n8n" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/migrate-zapier-make-to-n8n" />
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3775,6 +4276,21 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.tascalab.com/nl/lemlist-hubspot-attio-koppeling</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/lemlist-hubspot-attio-reply-sync" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/lemlist-hubspot-attio-integration" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/integration-lemlist-hubspot-attio" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/integracion-lemlist-hubspot-attio" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/integrazione-lemlist-hubspot-attio" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/lemlist-hubspot-attio-koppeling" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/integracja-lemlist-hubspot-attio" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/lemlist-hubspot-integration-attio-svar" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/lemlist-hubspot-attio-reply-sync" />
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.tascalab.com/pl/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/" />
@@ -3789,6 +4305,62 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://www.tascalab.com/pl/o-mnie</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/about" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/ueber-mich" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/a-propos" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/sobre-mi" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/chi-sono" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/over-mij" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/o-mnie" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/om-mig" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/about" />
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.tascalab.com/pl/automatyzacja-leadow</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/lead-automation" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/lead-automatisierung" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/automatisation-leads" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/automatizacion-leads" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/automazione-lead" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/leadautomatisering" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-leadow" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/leadautomatisering" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/lead-automation" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.tascalab.com/pl/automatyzacja-crm</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/crm-automation" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/crm-automatisierung" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/automatisation-crm" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/automatizacion-crm" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/automazione-crm" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/crm-automatisering" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-crm" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/crm-automatisering" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/crm-automation" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.tascalab.com/pl/automatyzacja-obslugi-klienta</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/support-automation" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/support-automatisierung" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/automatisation-support-client" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/automatizacion-atencion-cliente" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/automazione-assistenza-clienti" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/klantenservice-automatisering" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-obslugi-klienta" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/kundtjanst-automatisering" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/support-automation" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://www.tascalab.com/pl/blog</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/blog" />
     <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/blog" />
@@ -3799,7 +4371,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/blog" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/blog" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/blog" />
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -3889,7 +4461,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/chatbot-ai-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/ai-chattbot-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/ai-chatbot-for-customer-support" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3904,7 +4476,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/voicebot-ai-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/ai-rostbot-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/ai-voice-bot-for-customer-service" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3919,7 +4491,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyczny-routing-zgloszen" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/automatisk-arendefordelning" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/ticket-routing-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3934,7 +4506,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyczne-raportowanie-obslugi-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/automatiserad-supportrapportering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/automated-support-reporting" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3949,7 +4521,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-e-maili-obslugi-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/e-postautomatisering-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/customer-support-email-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3964,7 +4536,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/baza-wiedzy-ai-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/ai-kunskapsbas-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/ai-knowledge-base-for-customer-support" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3979,7 +4551,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-zendesk" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/zendesk-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/zendesk-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3994,7 +4566,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-freshdesk" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/freshdesk-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/freshdesk-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4009,7 +4581,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-jira-service-management" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/jira-service-management-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/jira-service-management-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4024,7 +4596,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-obslugi-klienta-slack" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/slack-automatisering-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/slack-support-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4039,7 +4611,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-intercom" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/intercom-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/intercom-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4054,7 +4626,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-hubspot-service-hub" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/hubspot-service-hub-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/hubspot-service-hub-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4084,7 +4656,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/bot-telegram-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/telegram-supportbot" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/telegram-support-bot" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4099,7 +4671,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/bot-facebook-messenger-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/facebook-messenger-bot-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/facebook-messenger-bot-customer-service" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4114,7 +4686,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-dm-instagram" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/instagram-dm-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/instagram-dm-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4129,7 +4701,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/chatbot-na-strone-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/chattbot-webbplats-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/website-chatbot-for-support" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4144,7 +4716,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-obslugi-klienta-sms" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/sms-automatisering-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/sms-customer-support-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4159,7 +4731,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/chatbot-viber-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/viber-chattbot-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/viber-chatbot-for-customer-support" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4174,7 +4746,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/czym-jest-automatyzacja-obslugi-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/vad-ar-automatisering-av-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/what-is-customer-support-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4189,7 +4761,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/przekazanie-rozmowy-z-chatbota-do-konsultanta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/overlamning-fran-chattbot-till-manniska" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/chatbot-to-human-handoff" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4204,7 +4776,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/wskazniki-obslugi-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/nyckeltal-for-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/customer-support-metrics" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4219,7 +4791,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/polityki-sla-w-obsludze-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/sla-policyer-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/sla-policies-explained" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4234,7 +4806,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/ticket-deflection-definicja-i-pomiar" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/arendeavledning" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/ticket-deflection" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4249,7 +4821,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/obsluga-klienta-omnichannel" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/omnikanal-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/omnichannel-customer-support" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4264,7 +4836,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/n8n-vs-make-vs-zapier-porownanie" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/n8n-vs-make-vs-zapier-jamforelse" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/n8n-vs-make-vs-zapier" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4279,7 +4851,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/ai-act-chatboty-obowiazki" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/ai-forordningen-chattbottar-artikel-50" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/eu-ai-act-chatbot-rules" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4309,7 +4881,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/europejski-akt-o-dostepnosci-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/tillganglighetsdirektivet-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/european-accessibility-act-customer-service" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4324,7 +4896,22 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/integracja-n8n-zendesk" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/n8n-zendesk-integration-guide" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/n8n-zendesk-integration" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.tascalab.com/pl/migracja-zapier-make-do-n8n</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/migrate-zapier-make-to-n8n" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/zapier-make-zu-n8n-migrieren" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/migrer-zapier-make-vers-n8n" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/migrar-zapier-make-a-n8n" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/migrazione-zapier-make-n8n" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/zapier-make-naar-n8n-migreren" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/migracja-zapier-make-do-n8n" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/migrera-zapier-make-till-n8n" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/migrate-zapier-make-to-n8n" />
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4404,6 +4991,21 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.tascalab.com/pl/integracja-lemlist-hubspot-attio</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/lemlist-hubspot-attio-reply-sync" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/lemlist-hubspot-attio-integration" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/integration-lemlist-hubspot-attio" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/integracion-lemlist-hubspot-attio" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/integrazione-lemlist-hubspot-attio" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/lemlist-hubspot-attio-koppeling" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/integracja-lemlist-hubspot-attio" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/lemlist-hubspot-integration-attio-svar" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/lemlist-hubspot-attio-reply-sync" />
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.tascalab.com/sv/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/" />
@@ -4418,6 +5020,62 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://www.tascalab.com/sv/om-mig</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/about" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/ueber-mich" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/a-propos" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/sobre-mi" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/chi-sono" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/over-mij" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/o-mnie" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/om-mig" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/about" />
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.tascalab.com/sv/leadautomatisering</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/lead-automation" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/lead-automatisierung" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/automatisation-leads" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/automatizacion-leads" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/automazione-lead" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/leadautomatisering" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-leadow" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/leadautomatisering" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/lead-automation" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.tascalab.com/sv/crm-automatisering</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/crm-automation" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/crm-automatisierung" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/automatisation-crm" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/automatizacion-crm" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/automazione-crm" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/crm-automatisering" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-crm" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/crm-automatisering" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/crm-automation" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.tascalab.com/sv/kundtjanst-automatisering</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/support-automation" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/support-automatisierung" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/automatisation-support-client" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/automatizacion-atencion-cliente" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/automazione-assistenza-clienti" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/klantenservice-automatisering" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-obslugi-klienta" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/kundtjanst-automatisering" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/support-automation" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://www.tascalab.com/sv/blog</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/blog" />
     <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/blog" />
@@ -4428,7 +5086,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/blog" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/blog" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/blog" />
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -4518,7 +5176,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/chatbot-ai-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/ai-chattbot-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/ai-chatbot-for-customer-support" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4533,7 +5191,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/voicebot-ai-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/ai-rostbot-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/ai-voice-bot-for-customer-service" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4548,7 +5206,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyczny-routing-zgloszen" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/automatisk-arendefordelning" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/ticket-routing-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4563,7 +5221,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyczne-raportowanie-obslugi-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/automatiserad-supportrapportering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/automated-support-reporting" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4578,7 +5236,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-e-maili-obslugi-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/e-postautomatisering-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/customer-support-email-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4593,7 +5251,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/baza-wiedzy-ai-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/ai-kunskapsbas-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/ai-knowledge-base-for-customer-support" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4608,7 +5266,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-zendesk" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/zendesk-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/zendesk-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4623,7 +5281,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-freshdesk" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/freshdesk-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/freshdesk-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4638,7 +5296,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-jira-service-management" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/jira-service-management-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/jira-service-management-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4653,7 +5311,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-obslugi-klienta-slack" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/slack-automatisering-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/slack-support-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4668,7 +5326,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-intercom" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/intercom-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/intercom-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4683,7 +5341,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-hubspot-service-hub" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/hubspot-service-hub-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/hubspot-service-hub-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4713,7 +5371,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/bot-telegram-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/telegram-supportbot" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/telegram-support-bot" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4728,7 +5386,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/bot-facebook-messenger-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/facebook-messenger-bot-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/facebook-messenger-bot-customer-service" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4743,7 +5401,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-dm-instagram" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/instagram-dm-automatisering" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/instagram-dm-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4758,7 +5416,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/chatbot-na-strone-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/chattbot-webbplats-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/website-chatbot-for-support" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4773,7 +5431,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/automatyzacja-obslugi-klienta-sms" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/sms-automatisering-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/sms-customer-support-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4788,7 +5446,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/chatbot-viber-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/viber-chattbot-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/viber-chatbot-for-customer-support" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4803,7 +5461,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/czym-jest-automatyzacja-obslugi-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/vad-ar-automatisering-av-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/what-is-customer-support-automation" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4818,7 +5476,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/przekazanie-rozmowy-z-chatbota-do-konsultanta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/overlamning-fran-chattbot-till-manniska" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/chatbot-to-human-handoff" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4833,7 +5491,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/wskazniki-obslugi-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/nyckeltal-for-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/customer-support-metrics" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4848,7 +5506,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/polityki-sla-w-obsludze-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/sla-policyer-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/sla-policies-explained" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4863,7 +5521,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/ticket-deflection-definicja-i-pomiar" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/arendeavledning" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/ticket-deflection" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4878,7 +5536,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/obsluga-klienta-omnichannel" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/omnikanal-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/omnichannel-customer-support" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4893,7 +5551,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/n8n-vs-make-vs-zapier-porownanie" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/n8n-vs-make-vs-zapier-jamforelse" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/n8n-vs-make-vs-zapier" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4908,7 +5566,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/ai-act-chatboty-obowiazki" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/ai-forordningen-chattbottar-artikel-50" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/eu-ai-act-chatbot-rules" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4938,7 +5596,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/europejski-akt-o-dostepnosci-obsluga-klienta" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/tillganglighetsdirektivet-kundtjanst" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/european-accessibility-act-customer-service" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4953,7 +5611,22 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/integracja-n8n-zendesk" />
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/n8n-zendesk-integration-guide" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/n8n-zendesk-integration" />
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.tascalab.com/sv/migrera-zapier-make-till-n8n</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/migrate-zapier-make-to-n8n" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/zapier-make-zu-n8n-migrieren" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/migrer-zapier-make-vers-n8n" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/migrar-zapier-make-a-n8n" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/migrazione-zapier-make-n8n" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/zapier-make-naar-n8n-migreren" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/migracja-zapier-make-do-n8n" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/migrera-zapier-make-till-n8n" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/migrate-zapier-make-to-n8n" />
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -5029,6 +5702,21 @@
     <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/identifiera-webbplatsbesokare" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/website-visitor-identification" />
     <lastmod>2026-11-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.tascalab.com/sv/lemlist-hubspot-integration-attio-svar</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.tascalab.com/lemlist-hubspot-attio-reply-sync" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.tascalab.com/de/lemlist-hubspot-attio-integration" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.tascalab.com/fr/integration-lemlist-hubspot-attio" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.tascalab.com/es/integracion-lemlist-hubspot-attio" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.tascalab.com/it/integrazione-lemlist-hubspot-attio" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.tascalab.com/nl/lemlist-hubspot-attio-koppeling" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.tascalab.com/pl/integracja-lemlist-hubspot-attio" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.tascalab.com/sv/lemlist-hubspot-integration-attio-svar" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tascalab.com/lemlist-hubspot-attio-reply-sync" />
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

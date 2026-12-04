@@ -509,11 +509,11 @@ export const basicsPages: TranslatedPage[] = [
         ],
       },
       {
-        heading: "Szybkość: czas pierwszej odpowiedzi i czas rozwiązania",
+        heading: "Jak oblicza się czas pierwszej odpowiedzi i czas rozwiązania?",
         blocks: [
           {
             type: "p",
-            text: "Czas pierwszej odpowiedzi to odstęp między utworzeniem zgłoszenia a pierwszą odpowiedzią agenta – tak mierzy go wskaźnik first reply time w Zendesk. To pierwsze oczekiwanie, którego doświadcza klient, i zwykle pierwszy cel, jaki zespoły wpisują do polityki SLA.",
+            text: "Czas pierwszej odpowiedzi to odstęp między utworzeniem zgłoszenia a pierwszą odpowiedzią agenta: moment pierwszej odpowiedzi minus moment utworzenia zgłoszenia. Tak mierzy go wskaźnik first reply time w Zendesk. To pierwsze oczekiwanie, którego doświadcza klient, i zwykle pierwszy cel, jaki zespoły wpisują do polityki SLA.",
           },
           {
             type: "p",
@@ -656,7 +656,7 @@ export const basicsPages: TranslatedPage[] = [
     category: "basics",
     navLabel: "Polityki SLA – wyjaśnienie",
     primaryKeyword: "polityki SLA w obsłudze klienta",
-    title: "Polityki SLA w obsłudze klienta – wyjaśnienie",
+    title: "Polityki SLA w obsłudze klienta: cele, zegary, przekroczenia",
     description:
       "Polityki SLA w obsłudze klienta: cele pierwszej i kolejnej odpowiedzi oraz rozwiązania, godziny pracy a kalendarzowe, wstrzymywanie, alerty i konfiguracja.",
     h1: "Polityki SLA w obsłudze klienta – wyjaśnienie",
@@ -928,7 +928,7 @@ export const basicsPages: TranslatedPage[] = [
         ],
       },
       {
-        heading: "Jak dostawcy definiują i mierzą deflekcję",
+        heading: "Jak mierzy się ticket deflection?",
         blocks: [
           {
             type: "p",

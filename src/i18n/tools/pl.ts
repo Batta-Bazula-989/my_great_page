@@ -13,6 +13,10 @@ const tools: ToolsDict = {
     title: "Bezpłatne narzędzia dla zespołów sprzedaży i obsługi klienta",
     intro: "Szybkie kalkulatory oparte na opublikowanych cenach i prostej matematyce. Bezpłatnie, bez rejestracji.",
     open: "Otwórz narzędzie",
+    about: [
+      "Każdy kalkulator odpowiada na jedno pytanie, które pojawia się przed projektem automatyzacji: jak zbudować scoring leadów dla HubSpot lub Attio, ile kosztuje agent AI obsługi klienta przy Twoim wolumenie w porównaniu z jednorazowym wdrożeniem, co ceny Meta za wiadomość oznaczają dla Twojego rachunku za WhatsApp i kiedy mija termin SLA liczonego w godzinach pracy.",
+      "Kalkulatory korzystają z opublikowanych cen i zasad dostawców, podanych wraz ze źródłami i datą ostatniego sprawdzenia. Wszystko jest liczone w Twojej przeglądarce, a nic, co wpiszesz, nie jest zapisywane. Jeśli potrzebujesz liczb dopasowanych do Twojej konfiguracji, bezpłatny Health Check kończy się pisemnym raportem i stałą ceną.",
+    ],
   },
   common: {
     freeTool: "Bezpłatne narzędzie · bez rejestracji",
@@ -85,11 +89,21 @@ const tools: ToolsDict = {
       copyFailed: "Nie udało się skopiować. Zaznacz kryteria i skopiuj je ręcznie.",
       tableHeads: { score: "Wynik", criterion: "Kryterium", points: "Punkty", limit: "Limit", high: "High", medium: "Medium" },
     },
+    // Answers the search question directly, as a numbered list (shown above "How it works").
+    answer: {
+      heading: "Jak obliczyć scoring leadów?",
+      text: "Scoring leada sumuje punkty za kryteria, które lead spełnia: kryteria dopasowania opisują, kim jest lead, a kryteria zaangażowania – co robi. Każdy wynik zatrzymuje się na swoim limicie, a progi zamieniają liczbę na przedział High, Medium lub Low.",
+      steps: [
+        "Wypisz kryteria dopasowania, np. branżę, wielkość firmy lub rolę, oraz kryteria zaangażowania, np. odpowiedzi, wizyty lub otwarcia.",
+        "Przypisz każdemu kryterium punkty: dodatnie za sygnały, na których Ci zależy, ujemne za te, których nie chcesz.",
+        "Zsumuj punkty za kryteria, które dotyczą leada, osobno dla dopasowania i dla zaangażowania.",
+        "Ogranicz każdy wynik do jego limitu, tak jak robi to narzędzie lead scoringu HubSpot.",
+        "Za pomocą progów zamień każdy wynik na przedział High, Medium lub Low.",
+        "Połącz oba przedziały w jedną etykietę, tak jak HubSpot: litera to przedział dopasowania (A – wysokie, C – niskie), a cyfra to przedział zaangażowania (1 – wysokie, 3 – niskie), więc lead o niskim dopasowaniu, ale wysokim zaangażowaniu to C1.",
+      ],
+      table: null,
+    },
     sections: [
-      {
-        heading: "Jak liczony jest wynik",
-        text: "Każde kryterium dodaje lub odejmuje punkty, gdy dotyczy danego leada. Kryteria dopasowania opisują, kim jest lead, np. branżę, wielkość firmy lub rolę; kryteria zaangażowania opisują, co lead robi, np. odpowiedzi, wizyty lub otwarcia. Każdy wynik zatrzymuje się na swoim limicie, tak jak w narzędziu lead scoringu HubSpot, a progi zamieniają liczbę na przedział High, Medium lub Low. Etykieta łączona działa według konwencji HubSpot: litera to przedział dopasowania (A – wysokie, C – niskie), a cyfra to przedział zaangażowania (1 – wysokie, 3 – niskie), więc lead o niskim dopasowaniu, ale wysokim zaangażowaniu to C1.",
-      },
       {
         heading: "Konfiguracja w HubSpot",
         text: "Narzędzie lead scoringu HubSpot wymaga planu Marketing Hub lub Sales Hub Professional albo Enterprise. Najmniejszy limit scoringu to zakres od -100 do 100, a największy – od -10 000 do 10 000; domyślne maksimum to 100. W ramach scoringu możesz dodawać grupy z własnymi limitami, a wszystkie limity grup wliczają się do limitu scoringu. W przypadku zaangażowania wygaszanie scoringu może obniżać punkty co 1, 3, 6 lub 12 miesięcy, przy czym każdy miesiąc liczy się jako 30 dni.",
@@ -250,6 +264,21 @@ const tools: ToolsDict = {
     },
     notIncluded:
       "Nie uwzględniono: rabatów progowych za wolumen dla wiadomości utility i uwierzytelniających, wiadomości Meta Business Agent, opłat Twojego dostawcy WhatsApp ani podatków. Wiadomości w bezpłatnym oknie punktu wejścia nie są płatne.",
+    answer: {
+      heading: "Ile kosztuje WhatsApp Business API?",
+      text: "Meta pobiera opłatę za każdą dostarczoną wiadomość, według stawki zależnej od kategorii wiadomości i kraju odbiorcy. Od 1 października 2026 r. każdy firmowy numer telefonu dostaje 1000 bezpłatnych wiadomości serwisowych miesięcznie; potem wiadomości serwisowe kosztują tyle, ile wynosi stawka utility na danym rynku. Szablony są płatne za każdą dostarczoną wiadomość.",
+      steps: [],
+      table: {
+        head: ["Typ wiadomości", "Opłata Meta"],
+        rows: [
+          ["Wiadomości serwisowe (odpowiedzi w dowolnej formie w 24-godzinnym oknie)", "1000 bezpłatnych na numer firmowy miesięcznie, potem stawka utility obowiązująca na danym rynku"],
+          ["Szablony utility", "Za każdą dostarczoną wiadomość według stawki utility, także w oknie obsługi klienta"],
+          ["Szablony marketingowe", "Za każdą dostarczoną wiadomość według stawki marketingowej"],
+          ["Szablony uwierzytelniające", "Za każdą dostarczoną wiadomość według stawki za uwierzytelnianie"],
+          ["Wiadomości Meta Business Agent", "Za tokeny: 2,00 USD za milion tokenów"],
+        ],
+      },
+    },
     sections: [
       {
         heading: "Co zmieniło się 1 października 2026 r.",
@@ -320,6 +349,18 @@ const tools: ToolsDict = {
       invalid: "Sprawdź wpisane czasy i godziny pracy.",
       duration: "{h} godz. {m} min",
       days: "{d} d {h} godz. {m} min",
+    },
+    answer: {
+      heading: "Jak obliczyć SLA w godzinach pracy?",
+      text: "Licz tylko czas w Twoich godzinach pracy w dni robocze. Zgłoszenie, które wpłynie poza tymi godzinami, uruchamia zegar w chwili otwarcia w następnym dniu roboczym, a termin SLA mija, gdy policzony czas osiągnie cel.",
+      steps: [
+        "Zanotuj, kiedy wpłynęło zgłoszenie, i cel SLA, np. 4 godziny pracy.",
+        "Jeśli zgłoszenie wpłynęło poza godzinami pracy, w dzień wolny od pracy lub w święto, uruchom zegar w chwili otwarcia w następnym dniu roboczym.",
+        "Licz tylko czas w godzinach pracy, pomijając wieczory, dni wolne od pracy i święta.",
+        "Moment, w którym policzony czas osiągnie cel, to termin SLA.",
+        "Aby sprawdzić pierwszą odpowiedź, policz czas w godzinach pracy między wpłynięciem zgłoszenia a odpowiedzią i porównaj go z celem.",
+      ],
+      table: null,
     },
     sections: [
       {

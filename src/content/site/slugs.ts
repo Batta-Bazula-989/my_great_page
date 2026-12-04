@@ -1,0 +1,27 @@
+// URL slugs of the About page and the service pages in every language. Kept apart from the page text so
+// routing and links never wait for a language's content to load. Lowercase ASCII kebab-case, unique in
+// the language and never the same as an article slug (the content checks enforce both).
+import type { Locale } from "../types";
+import type { ServiceId } from "./types";
+import { localePath } from "@/i18n/config";
+
+export type SitePageId = "about" | ServiceId;
+
+export const SITE_SLUGS: Record<Locale, Record<SitePageId, string>> = {
+  en: { about: "about", lead: "lead-automation", crm: "crm-automation", support: "support-automation" },
+  de: { about: "ueber-mich", lead: "lead-automatisierung", crm: "crm-automatisierung", support: "support-automatisierung" },
+  fr: { about: "a-propos", lead: "automatisation-leads", crm: "automatisation-crm", support: "automatisation-support-client" },
+  es: { about: "sobre-mi", lead: "automatizacion-leads", crm: "automatizacion-crm", support: "automatizacion-atencion-cliente" },
+  it: { about: "chi-sono", lead: "automazione-lead", crm: "automazione-crm", support: "automazione-assistenza-clienti" },
+  nl: { about: "over-mij", lead: "leadautomatisering", crm: "crm-automatisering", support: "klantenservice-automatisering" },
+  pl: { about: "o-mnie", lead: "automatyzacja-leadow", crm: "automatyzacja-crm", support: "automatyzacja-obslugi-klienta" },
+  sv: { about: "om-mig", lead: "leadautomatisering", crm: "crm-automatisering", support: "kundtjanst-automatisering" },
+};
+
+export const SITE_PAGE_IDS: SitePageId[] = ["about", "lead", "crm", "support"];
+
+// The page id behind a slug in a language, if it is one of these pages.
+export const sitePageBySlug = (locale: Locale, slug: string | undefined): SitePageId | undefined =>
+  SITE_PAGE_IDS.find((id) => SITE_SLUGS[locale][id] === slug);
+
+export const sitePagePath = (locale: Locale, id: SitePageId) => localePath(locale, SITE_SLUGS[locale][id]);

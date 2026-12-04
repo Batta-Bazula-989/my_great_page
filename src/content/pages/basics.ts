@@ -514,12 +514,12 @@ export const basicsPages: SeoPageContent[] = [
         ],
       },
       {
-        heading: "Speed: first response time and resolution time",
+        heading: "How are first response time and resolution time calculated?",
         links: ["sla-policies-explained", "tool:sla"],
         blocks: [
           {
             type: "p",
-            text: "First response time is the gap between a ticket being created and the first reply from an agent, which is how Zendesk's first reply time metric measures it. It's the first wait a customer experiences, and it's usually the first target teams put into an SLA policy.",
+            text: "First response time is the gap between a ticket being created and the first reply from an agent: the time of the first reply minus the time the ticket was created. That's how Zendesk's first reply time metric measures it. It's the first wait a customer experiences, and it's usually the first target teams put into an SLA policy.",
           },
           {
             type: "p",
@@ -663,7 +663,7 @@ export const basicsPages: SeoPageContent[] = [
     category: "basics",
     navLabel: "SLA policies explained",
     primaryKeyword: "SLA policies in customer support",
-    title: "SLA Policies in Customer Support, Explained",
+    title: "SLA Policies in Customer Support: Targets, Clocks, Breaches",
     description:
       "SLA policies in customer support: first reply, next reply and resolution targets, business vs calendar hours, pausing, breach alerts, and helpdesk setup.",
     h1: "SLA policies in customer support, explained",
@@ -938,7 +938,7 @@ export const basicsPages: SeoPageContent[] = [
         ],
       },
       {
-        heading: "How vendors define and measure deflection",
+        heading: "How is ticket deflection measured?",
         blocks: [
           {
             type: "p",

@@ -4,7 +4,8 @@ import BookingButton from "@/components/BookingButton";
 import { headingId } from "@/content";
 import type { Block } from "@/content/types";
 import { useDict, useLocale } from "@/i18n";
-import { localePath } from "@/i18n/config";
+import type { ServiceId } from "@/content/site/types";
+import { sitePagePath } from "@/content/site/slugs";
 import { UPWORK_PROFILE_URL } from "@/lib/links";
 import ContentBlock from "./ContentBlock";
 import { MEASURE } from "./measure";
@@ -12,11 +13,12 @@ import { MEASURE } from "./measure";
 interface HandoffPanelProps {
   heading?: string; // the article's own help-section heading; without one, seo.ctaTitle heads the panel
   blocks: Block[];
+  service: ServiceId; // the service page the "packages and prices" link leads to
 }
 
 // The article's "how TascaLab can help" section, turned into the one place to act: the section's own
 // text, then who does the work and the invitation to book the free Health Check.
-const HandoffPanel = ({ heading, blocks }: HandoffPanelProps) => {
+const HandoffPanel = ({ heading, blocks, service }: HandoffPanelProps) => {
   const t = useDict();
   const locale = useLocale();
   const title = heading ?? t.seo.ctaTitle;
@@ -49,7 +51,9 @@ const HandoffPanel = ({ heading, blocks }: HandoffPanelProps) => {
               <h3 className="font-display text-xl md:text-2xl font-bold leading-snug tracking-tight">{t.seo.ctaTitle}</h3>
             )}
             <p className={`text-sm text-muted-foreground ${heading ? "mt-1" : ""}`}>
-              <span className="font-semibold text-foreground">Roman Zakharenko</span>
+              <Link to={sitePagePath(locale, "about")} className="font-semibold text-foreground underline-offset-4 hover:text-primary hover:underline">
+                Roman Zakharenko
+              </Link>
               <span aria-hidden>{" · "}</span>
               <span>{t.whyMe.role}</span>
             </p>
@@ -79,7 +83,7 @@ const HandoffPanel = ({ heading, blocks }: HandoffPanelProps) => {
             </a>
           </div>
           <Link
-            to={`${localePath(locale)}#pricing`}
+            to={sitePagePath(locale, service)}
             className="group mt-2 inline-flex min-h-11 items-center gap-1.5 text-sm font-semibold text-primary underline-offset-4 hover:underline"
           >
             {t.seo.ctaPackages}

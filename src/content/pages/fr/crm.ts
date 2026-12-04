@@ -253,11 +253,12 @@ export const crmPages: TranslatedPage[] = [
         ],
       },
       {
-        heading: "Lequel convient à une équipe support",
+        heading: "Lequel convient à votre équipe commerciale ou support",
         blocks: [
           {
             type: "ul",
             items: [
+              "Si votre équipe commerciale enregistre les réponses d'outreach et les appels, les deux les reçoivent via l'API : HubSpot sous forme de notes, d'e-mails ou de communications associés au contact et à l'affaire, Attio sous forme de notes sur la fiche de l'affaire ou de la personne.",
               "Si votre équipe support travaille déjà dans le help desk de HubSpot, les tickets, les SLA et les workflows de tickets se trouvent dans le même compte que le CRM, et les workflows sont inclus à partir de Professional.",
               "Si vous utilisez Attio comme CRM avec un helpdesk distinct, connectez les deux via les API et les webhooks avec n8n, Make ou Zapier, qui dispose d'une app Attio officielle.",
               "Si vos automatisations appellent d'autres systèmes, prévoyez le budget de Data Hub Professional dans HubSpot, ou organisez-vous autour des blocs de requête HTTP et 'Execute code' dans Attio.",
@@ -309,6 +310,9 @@ export const crmPages: TranslatedPage[] = [
       { label: "Attio Docs — Rate limiting", url: "https://docs.attio.com/rest-api/guides/rate-limiting" },
       { label: "Attio Docs — Webhooks", url: "https://docs.attio.com/rest-api/guides/webhooks" },
       { label: "Attio Help — Zapier app", url: "https://attio.com/help/reference/apps/zapier-app" },
+      { label: "HubSpot Developers — Notes", url: "https://developers.hubspot.com/docs/api-reference/latest/crm/activities/notes/guide" },
+      { label: "HubSpot Developers — Communications", url: "https://developers.hubspot.com/docs/api-reference/latest/crm/objects/communications/guide" },
+      { label: "Attio Docs — Create a note", url: "https://docs.attio.com/rest-api/endpoint-reference/notes/create-a-note" },
     ],
     related: ["attio-workflows-automation", "hubspot-service-hub-automation", "n8n-vs-make-vs-zapier"],
     updated: "2026-11-03",
@@ -499,11 +503,11 @@ export const crmPages: TranslatedPage[] = [
     ],
     sections: [
       {
-        heading: "Ce que recouvre le lead scoring par IA",
+        heading: "Qu'est-ce que le lead scoring par IA ?",
         blocks: [
           {
             type: "p",
-            text: "Les modèles de scoring combinent en général deux types de signaux. Les signaux d'engagement mesurent ce que fait un lead : ouvertures, clics, réponses, visites de pages, rendez-vous pris. Les signaux de fit mesurent qui est le lead, comparé à votre profil client idéal : secteur, taille d'entreprise, pays, fonction, outils utilisés. Un score de fit répond à « ce lead devrait-il nous intéresser ? », un score d'engagement répond à « ce lead s'intéresse-t-il à nous ? ».",
+            text: "Le lead scoring par IA s'appuie sur un modèle, plutôt que sur une grille de points rédigée à la main, pour évaluer chaque lead : soit le score d'apprentissage automatique d'un CRM, entraîné sur vos conversions passées, soit un modèle de langage qui lit une réponse ou une fiche d'enrichissement et évalue dans quelle mesure le lead correspond à votre profil client idéal. Les modèles de scoring combinent en général deux types de signaux. Les signaux d'engagement mesurent ce que fait un lead : ouvertures, clics, réponses, visites de pages, rendez-vous pris. Les signaux de fit mesurent qui est le lead, comparé à votre profil client idéal : secteur, taille d'entreprise, pays, fonction, outils utilisés. Un score de fit répond à « ce lead devrait-il nous intéresser ? », un score d'engagement répond à « ce lead s'intéresse-t-il à nous ? ».",
           },
           {
             type: "p",
@@ -621,7 +625,7 @@ export const crmPages: TranslatedPage[] = [
     ],
     faqs: [
       {
-        q: "Qu'est-ce que le lead scoring par IA ?",
+        q: "Comment le lead scoring par IA classe-t-il les leads ?",
         a: "Classer les leads en combinant des signaux d'engagement (ce que fait un lead) et des signaux de fit (sa correspondance avec votre profil client idéal), avec une IA soit intégrée au CRM — comme les scores IA de HubSpot — soit exécutée à l'extérieur, qui classe les réponses et calcule un score de fit réécrit via l'API.",
       },
       {
@@ -682,7 +686,7 @@ export const crmPages: TranslatedPage[] = [
     ],
     sections: [
       {
-        heading: "Comment les entreprises sont identifiées",
+        heading: "Comment fonctionne l'identification des visiteurs d'un site web ?",
         blocks: [
           {
             type: "p",
@@ -798,5 +802,289 @@ export const crmPages: TranslatedPage[] = [
     ],
     related: ["ai-lead-scoring", "hubspot-zendesk-integration", "attio-workflows-automation"],
     updated: "2026-11-12",
+  },
+  {
+    key: "lemlist-hubspot-attio-reply-sync",
+    slug: "integration-lemlist-hubspot-attio",
+    category: "crm",
+    navLabel: "Réponses lemlist dans le CRM",
+    primaryKeyword: "intégration lemlist HubSpot",
+    title: "Intégration lemlist HubSpot, Attio et webhooks de réponse",
+    description:
+      "Ce qu'enregistrent les intégrations HubSpot et Attio de lemlist quand un lead répond, leurs limites, et comment classer et lier les réponses à la bonne affaire.",
+    h1: "Réponses lemlist dans HubSpot et Attio : synchronisation native et traitement sur mesure",
+    intro:
+      "L'intégration HubSpot native de lemlist enregistre les réponses par e-mail et sur LinkedIn sur le contact HubSpot dont l'e-mail correspond au lead. Dans Attio, l'activité lemlist arrive via les workflows d'Attio ou via la synchronisation bidirectionnelle propre à lemlist. Si vous voulez que chaque réponse soit étiquetée, enregistrée sur la bonne affaire et annoncée dans Slack, vous le construisez sur les webhooks de lemlist et les API des CRM.",
+    keyFacts: [
+      "L'intégration HubSpot de lemlist enregistre les e-mails de réponse comme des e-mails HubSpot, les réponses LinkedIn comme des messages LinkedIn, et les marquages intéressé ou pas intéressé comme des notes.",
+      "Les activités arrivent sur le contact HubSpot dont l'e-mail correspond au lead lemlist, dès qu'elles se produisent.",
+      "L'app lemlist d'Attio ne fait entrer l'activité que via les workflows d'Attio. La synchronisation bidirectionnelle distincte de lemlist enregistre l'activité des campagnes dans la chronologie d'Attio.",
+      "Un webhook lemlist peut porter un secret, que lemlist renvoie dans le corps JSON de chaque appel.",
+      "HubSpot utilise l'adresse e-mail comme identifiant unique des contacts. L'endpoint d'upsert d'Attio rejette une valeur de correspondance qui s'applique à plus d'une fiche.",
+    ],
+    sections: [
+      {
+        heading: "lemlist synchronise-t-il les réponses avec HubSpot ?",
+        blocks: [
+          {
+            type: "p",
+            text: "Oui, sous forme d'activités sur le contact. L'intégration HubSpot native de lemlist synchronise les contacts, les entreprises et les champs mappés dans les deux sens, et enregistre l'activité des campagnes dans HubSpot. Dans ses paramètres d'activités (Activities), vous activez ou désactivez l'enregistrement par type d'activité et choisissez pour chacun le type d'activité HubSpot. L'article de mapping de lemlist liste ces valeurs par défaut :",
+          },
+          {
+            type: "table",
+            caption: "Comment les activités lemlist apparaissent dans HubSpot (centre d'aide lemlist, vérifié en décembre 2026)",
+            head: ["Activité lemlist", "Enregistrée dans HubSpot comme"],
+            rows: [
+              ["E-mail envoyé ou réponse reçue", "E-mail"],
+              ["E-mail ouvert, cliqué, rejeté (bounce) ou en échec", "Note"],
+              ["Le lead s'est lui-même désinscrit de la campagne", "Note"],
+              ["Message LinkedIn envoyé ou réponse reçue", "Message LinkedIn"],
+              ["Autres actions LinkedIn, comme les visites de profil et les invitations", "Note"],
+              ["Lead marqué comme intéressé ou pas intéressé", "Note"],
+              ["Appel passé avec lemlist", "Appel"],
+            ],
+          },
+          {
+            type: "p",
+            text: "Les activités sont rattachées au contact HubSpot dont l'e-mail correspond au lead lemlist, et lemlist indique qu'elles sont enregistrées au moment où elles se produisent. Les modifications de contacts et de champs se synchronisent généralement en 2 à 10 minutes. Un compte HubSpot ne peut pas être connecté à plus d'une équipe lemlist, et les déclencheurs de création d'affaires se définissent par campagne. La page d'intégration de lemlist indique qu'elle fonctionne avec toutes les offres HubSpot payantes et, en date de décembre 2026, la page de tarifs de lemlist mentionne « CRM (Hubspot, Salesforce, Pipedrive) » dans ses trois offres.",
+          },
+          {
+            type: "note",
+            text: "L'article de mapping décrit des activités sur le contact. Il ne précise pas si elles atteignent une affaire ni si elles incluent le texte complet de la réponse : testez donc une réponse sur une affaire avant de vous y fier.",
+          },
+        ],
+      },
+      {
+        heading: "lemlist a-t-il une intégration native avec Attio ?",
+        blocks: [
+          {
+            type: "p",
+            text: "Oui, il en a deux. La première est l'app lemlist d'Attio, installée depuis Apps dans Attio et connectée avec une clé API d'espace de travail issue de Settings, puis Integrations, dans lemlist. Elle ajoute des personnes aux campagnes depuis leur fiche et ajoute des étapes lemlist aux workflows d'Attio, mais elle ne copie pas l'activité d'elle-même. Le centre d'aide d'Attio l'indique : « No, lemlist activity reaches Attio through workflows. » (Non, l'activité lemlist arrive dans Attio via des workflows.) L'app fournit à un workflow :",
+          },
+          {
+            type: "ul",
+            items: [
+              "Un déclencheur « New activity », avec des événements comme « Lead replied to an email », « Lead replied on any channel » et « Lead marked as interested on any channel ».",
+              "Des étapes comme Add to campaign, Create task, Get leads by email et Pause lead.",
+              "Uniquement les activités de la liste des déclencheurs de lemlist ; les autres ne peuvent pas lancer de workflow.",
+            ],
+          },
+          {
+            type: "p",
+            text: "La seconde est l'intégration Attio propre à lemlist, connectée dans lemlist depuis Settings, Integrations, Attio. lemlist indique qu'elle synchronise dans les deux sens les personnes, les entreprises, les notes, les tâches et les affaires, et qu'elle enregistre l'outreach dans la chronologie d'Attio ; un paramètre de campagne, « Create a deal when lead is marked as interested in lemlist », crée l'affaire. Quand cette synchronisation est active, lemlist conseille de désactiver tout workflow Attio qui enregistre les mêmes réponses, pour éviter les doublons.",
+          },
+        ],
+      },
+      {
+        heading: "Ce que vous apporte un webhook de réponse lemlist",
+        blocks: [
+          {
+            type: "p",
+            text: "Le traitement sur mesure des réponses commence par un webhook : un POST sur /hooks avec un targetUrl, un type d'événement facultatif et un campaignId facultatif. L'utilisateur de la clé API doit disposer de la permission « Edit integrations », sinon lemlist renvoie une erreur 403. Les détails qui comptent pour l'enregistrement dans le CRM :",
+          },
+          {
+            type: "ul",
+            items: [
+              "Les événements de réponse sont propres à chaque canal : emailsReplied, linkedinReplied, whatsappReplied et smsReplied. Le groupe warmed se déclenche sur une réponse venue de n'importe lequel d'entre eux.",
+              "Le guide d'alerte de réponse de lemlist montre une charge utile emailsReplied avec la réponse en text et en html, plus messagePreview, subject, leadEmail, campaignName et sendUserEmail.",
+              "Quand quelqu'un d'autre que le lead répond, l'événement porte isThirdPartyReply: true et omet campaignId, leadId et sequenceId : traitez-le donc séparément.",
+              "Un secret défini à la création est stocké chiffré et renvoyé dans le corps de chaque appel, pour que votre endpoint puisse rejeter les requêtes qui ne le contiennent pas. Pour le changer, supprimez le webhook et créez-en un nouveau.",
+              "Si votre endpoint répond 404 ou 410, ou si son hôte ne se résout pas, lemlist désactive le webhook et prévient son propriétaire.",
+              "Depuis le 30 mars 2026, les désinscriptions arrivent en tant qu'événements entityUnsubscribed ou variableUnsubscribed, et non plus emailsUnsubscribed.",
+            ],
+          },
+          {
+            type: "p",
+            text: "L'option isFirst limite un webhook à la première activité. Le guide de lemlist l'utilise pour qu'une alerte ne se redéclenche pas au fil d'un échange, mais un journal CRM a généralement besoin de chaque réponse. L'API de lemlist autorise 20 requêtes toutes les 2 secondes par clé API.",
+          },
+        ],
+      },
+      {
+        heading: "Comment enregistrer les réponses lemlist sur la bonne affaire ?",
+        blocks: [
+          {
+            type: "p",
+            text: "J'ai construit cela pour une équipe commerciale B2B qui enregistrait à la main les réponses d'outreach dans son CRM. L'IA classe désormais chaque réponse lemlist et l'enregistre dans la bonne affaire dans HubSpot et Attio, avec des alertes Slack, et plus rien ne passe à la trappe. Les étapes ci-dessous décrivent le schéma général, pas la configuration exacte de cette équipe, et elles tournent dans n8n, Make ou un petit service dans vos propres comptes :",
+          },
+          {
+            type: "ol",
+            items: [
+              "Réception : vérifiez le secret du webhook, et ignorez l'événement si vous avez déjà stocké son _id.",
+              "Classification : un modèle d'IA lit la réponse et renvoie une étiquette tirée d'une liste fixe (intéressé, pas maintenant, pas intéressé, absence, mauvaise personne, désinscription) et un résumé d'une ligne. Les réponses ambiguës vont à une personne.",
+              "Trouvez ou créez le contact par son e-mail et l'entreprise par son domaine.",
+              "Trouvez l'affaire ouverte du contact, ou créez-en une quand l'étiquette est intéressé.",
+              "Enregistrez la réponse, son étiquette et le résumé sur l'affaire et sur le contact.",
+              "Mettez à jour l'étape de l'affaire, ou une propriété de statut de réponse, en fonction de l'étiquette.",
+              "Alertez l'équipe dans Slack avec l'étiquette, le résumé et un lien vers la fiche.",
+              "Bouclez la boucle dans lemlist : marquez le lead comme intéressé ou pas intéressé, mettez-le en pause ou désinscrivez-le.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Pour les alertes, un incoming webhook Slack est le plus simple. Il publie dans un seul canal, choisi à l'installation, que vous ne pouvez pas changer message par message, et son URL contient un secret : gardez-la donc hors du code partagé.",
+          },
+        ],
+      },
+      {
+        heading: "Les étiquettes de réponse et ce que chacune doit déclencher",
+        blocks: [
+          {
+            type: "p",
+            text: "C'est à vous de définir les étiquettes. Voici six étiquettes courantes et ce que chacune doit déclencher, avec les appels API propres à lemlist lorsqu'ils s'appliquent :",
+          },
+          {
+            type: "ul",
+            items: [
+              "Intéressé : faites avancer ou créez l'affaire et alertez son propriétaire. POST /leads/interested/{leadIdOrEmail} marque le lead comme intéressé dans toutes les campagnes lemlist.",
+              "Pas maintenant : gardez l'affaire ouverte, enregistrez la raison et créez une tâche de relance pour la date indiquée par le lead.",
+              "Pas intéressé : clôturez l'affaire comme perdue et envoyez POST /leads/notinterested/{leadIdOrEmail}.",
+              "Absence : enregistrez-la sans changer l'étape. POST /leads/pause/{leadId} met le lead en pause dans une campagne ou dans toutes, jusqu'à ce que vous le réactiviez.",
+              "Mauvaise personne : enregistrez-la, signalez l'affaire pour vérification et ajoutez un nouveau contact si la réponse nomme la bonne personne.",
+              "Désinscription : enregistrez l'opt-out dans le CRM et envoyez POST /v2/unsubscribes/variables/{value}, qui accepte un e-mail, un domaine, une URL LinkedIn ou un numéro de téléphone.",
+            ],
+          },
+          {
+            type: "note",
+            text: "Une réponse étiquetée à tort pas intéressé peut clôturer une affaire bien vivante. Tant que vous n'avez pas confiance dans les étiquettes, faites valider par une personne les passages à l'étape perdue.",
+          },
+        ],
+      },
+      {
+        heading: "Les appels API dans HubSpot et Attio",
+        blocks: [
+          {
+            type: "p",
+            text: "La référence actuelle de HubSpot utilise des chemins versionnés par date, comme /crm/objects/2026-09/. HubSpot indique que de nombreux endpoints v3 ont des contrats identiques, et que les anciennes API v1 à v4 ne seront plus prises en charge à partir de septembre 2027.",
+          },
+          {
+            type: "table",
+            caption: "Enregistrer une réponse via l'API (documentation des éditeurs, vérifiée en décembre 2026)",
+            head: ["Étape", "HubSpot", "Attio"],
+            rows: [
+              [
+                "Trouver ou créer la personne",
+                "GET /crm/objects/2026-09/contacts/{email}?idProperty=email, ou upsert par lot avec idProperty email",
+                "PUT /v2/objects/people/records?matching_attribute=email_addresses",
+              ],
+              [
+                "Entreprise",
+                "Les entreprises associées au contact",
+                "Générée ou rapprochée à partir du domaine de l'e-mail de la personne",
+              ],
+              [
+                "Trouver l'affaire",
+                "GET /crm/objects/2026-09/contacts/{contactId}/associations/deals",
+                "Les associated_deals de la personne",
+              ],
+              [
+                "Enregistrer la réponse",
+                "POST /crm/objects/2026-09/notes avec hs_timestamp et hs_note_body, types d'association 202 (contact) et 214 (affaire)",
+                "POST /v2/notes avec parent_object deals, parent_record_id, title, format et content",
+              ],
+              [
+                "Mettre à jour l'étape",
+                "PATCH /crm/objects/2026-09/deals/{dealId} avec l'ID interne de l'étape",
+                "Écrire le titre du statut dans l'attribut stage",
+              ],
+              [
+                "Limites de débit",
+                "Recherche : cinq requêtes par seconde et par compte",
+                "100 lectures et 25 écritures par seconde",
+              ],
+            ],
+          },
+          {
+            type: "p",
+            text: "Dans HubSpot, récupérez un contact que vous venez de créer directement par son e-mail, et non via la recherche : les fiches nouvelles ou mises à jour peuvent mettre quelques instants à apparaître dans les résultats de recherche. Une réponse peut aussi être enregistrée comme un e-mail avec hs_email_direction INCOMING_EMAIL, ou une réponse LinkedIn comme une communication avec hs_communication_channel_type LINKEDIN_MESSAGE. Si l'intégration native de lemlist enregistre déjà les réponses, ajoutez votre étiquette sous forme de note ou désactivez l'enregistrement des réponses dans lemlist, pour qu'elles n'apparaissent pas en double.",
+          },
+          {
+            type: "p",
+            text: "Dans Attio, l'objet Deals est désactivé par défaut jusqu'à ce qu'un administrateur l'active. Son étape est un attribut de statut dont chaque espace de travail peut modifier les options, et écrire un statut qui n'existe pas renvoie une erreur : faites donc correspondre les étiquettes à vos vrais noms d'étapes.",
+          },
+        ],
+      },
+      {
+        heading: "Doublons, nouvelles tentatives et données personnelles",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Livraisons : stockez l'_id de chaque événement et ignorez les répétitions. lemlist documente une livraison « au moins une fois » (at-least-once) pour les événements de lead : prévoyez donc des répétitions partout.",
+              "Fiches : HubSpot traite l'adresse e-mail comme le principal identifiant unique des contacts. L'upsert d'Attio rejette une valeur qui correspond à plus d'une fiche : faites donc la correspondance sur un attribut unique comme email_addresses ou domains.",
+              "Chronologie : chaque POST vers un endpoint de notes crée une nouvelle note, alors ne laissez qu'un seul système enregistrer chaque réponse.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Les réponses contiennent des données personnelles, à commencer par des noms et des adresses e-mail. Gardez le pipeline dans vos propres comptes lemlist, CRM, d'automatisation et d'IA, n'envoyez au modèle que le texte dont il a besoin, et décidez combien de temps les réponses brutes sont conservées.",
+          },
+          {
+            type: "note",
+            text: "Il s'agit de conseils généraux, pas d'un conseil juridique. L'application du RGPD dépend de votre configuration et de votre base légale.",
+          },
+        ],
+      },
+      {
+        heading: "Faire construire tout cela",
+        blocks: [
+          {
+            type: "p",
+            text: "TascaLab construit cela dans les comptes lemlist, HubSpot et Attio que vous avez déjà. L'enregistrement des réponses lemlist sur la bonne affaire correspond au package CRM Integration, {{price:crmIntegration}} à prix fixe, payé une seule fois. La classification par IA de chaque réponse, avec scoring et alertes Slack, correspond au package Lead Capture & Scoring, {{price:leadScoring}}, également payé une seule fois. La plupart des mises en place prennent 1 à 3 semaines, avec une documentation de base et 30 jours de support après le lancement. Vous pouvez commencer par un appel Health Check gratuit de 30 minutes, au cours duquel je vous dirai si la synchronisation native de lemlist couvre déjà vos besoins.",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "L'intégration lemlist HubSpot crée-t-elle des affaires ?",
+        a: "Elle le peut. Les déclencheurs de création d'affaires se définissent par campagne dans lemlist. Son mapping d'activités décrit toutefois des activités sur le contact : testez donc ce qui apparaît sur l'affaire elle-même.",
+      },
+      {
+        q: "Existe-t-il une intégration native entre lemlist et Attio ?",
+        a: "Oui, il en existe deux. L'app lemlist d'Attio ajoute un déclencheur « New activity » et des étapes lemlist aux workflows d'Attio. L'intégration Attio propre à lemlist, connectée dans lemlist, synchronise dans les deux sens les personnes, les entreprises, les notes, les tâches et les affaires.",
+      },
+      {
+        q: "Quel événement webhook lemlist se déclenche quand un lead répond ?",
+        a: "emailsReplied, linkedinReplied, whatsappReplied ou smsReplied, selon le canal. Le groupe warmed couvre une réponse sur n'importe lequel d'entre eux. interested et notInterested se déclenchent quand un lead est marqué.",
+      },
+      {
+        q: "Comment éviter que les réponses lemlist apparaissent en double dans mon CRM ?",
+        a: "Ignorez les événements webhook dont vous avez déjà stocké l'_id, faites la correspondance des personnes sur l'e-mail, et ne laissez qu'un seul système, la synchronisation native ou votre workflow, enregistrer les réponses dans la chronologie.",
+      },
+    ],
+    sources: [
+      { label: "lemlist Help Center — Map lemlist activities to HubSpot", url: "https://help.lemlist.com/en/articles/8735296-complete-mapping-of-lemlist-hubspot-activities" },
+      { label: "lemlist Help Center — How to configure the HubSpot integration in lemlist", url: "https://help.lemlist.com/en/articles/10308771-how-to-configure-the-hubspot-integration-in-lemlist" },
+      { label: "lemlist — HubSpot integration", url: "https://www.lemlist.com/integrations/hubspot" },
+      { label: "lemlist — Pricing", url: "https://www.lemlist.com/pricing" },
+      { label: "lemlist Help Center — Use the lemlist app in Attio to enroll and automate from Attio", url: "https://help.lemlist.com/en/articles/15554084-how-to-connect-attio-and-lemlist" },
+      { label: "lemlist Help Center — Attio and lemlist: use cases and automation examples", url: "https://help.lemlist.com/en/articles/15554283-attio-and-lemlist-use-cases-and-automation-examples" },
+      { label: "Attio Help — lemlist app", url: "https://attio.com/help/reference/apps/data-and-enrichment-apps/lemlist-app" },
+      { label: "lemlist Developer — Add Webhook", url: "https://developer.lemlist.com/api-reference/endpoints/webhooks/add-webhook" },
+      { label: "lemlist Developer — Send Slack notification upon lead positive reply", url: "https://developer.lemlist.com/guides/send-slack-notification-upon-lead-positive-reply" },
+      { label: "lemlist Developer — Get Many Activities", url: "https://developer.lemlist.com/api-reference/endpoints/activities/get-many-activities" },
+      { label: "lemlist Developer — Mark lead as interested", url: "https://developer.lemlist.com/api-reference/endpoints/leads/mark-lead-as-interested" },
+      { label: "lemlist Developer — Mark lead as not interested", url: "https://developer.lemlist.com/api-reference/endpoints/leads/mark-lead-as-not-interested" },
+      { label: "lemlist Developer — Pause lead", url: "https://developer.lemlist.com/api-reference/endpoints/leads/pause-lead" },
+      { label: "lemlist Developer — Unsubscribe Variable", url: "https://developer.lemlist.com/api-reference/endpoints/unsubscribes/unsubscribe-variable" },
+      { label: "HubSpot Developers — Contacts", url: "https://developers.hubspot.com/docs/api-reference/latest/crm/objects/contacts/guide" },
+      { label: "HubSpot Developers — Search the CRM", url: "https://developers.hubspot.com/docs/api-reference/latest/crm/search-the-crm" },
+      { label: "HubSpot Developers — Associate records", url: "https://developers.hubspot.com/docs/api-reference/latest/crm/associations/associate-records/guide" },
+      { label: "HubSpot Developers — Notes", url: "https://developers.hubspot.com/docs/api-reference/latest/crm/activities/notes/guide" },
+      { label: "HubSpot Developers — Emails", url: "https://developers.hubspot.com/docs/api-reference/latest/crm/activities/emails/guide" },
+      { label: "HubSpot Developers — Communications", url: "https://developers.hubspot.com/docs/api-reference/latest/crm/objects/communications/guide" },
+      { label: "HubSpot Developers — Deals", url: "https://developers.hubspot.com/docs/api-reference/latest/crm/objects/deals/guide" },
+      { label: "HubSpot Developers — Migration guide", url: "https://developers.hubspot.com/docs/api-reference/legacy/migration-guide" },
+      { label: "Attio Docs — Upsert a record", url: "https://docs.attio.com/rest-api/endpoint-reference/records/upsert-a-record" },
+      { label: "Attio Docs — Create a note", url: "https://docs.attio.com/rest-api/endpoint-reference/notes/create-a-note" },
+      { label: "Attio Docs — Deals", url: "https://docs.attio.com/docs/standard-objects/standard-objects-deals" },
+      { label: "Attio Docs — People", url: "https://docs.attio.com/docs/standard-objects/standard-objects-people" },
+      { label: "Attio Docs — Companies", url: "https://docs.attio.com/docs/standard-objects/standard-objects-companies" },
+      { label: "Attio Docs — Status attributes", url: "https://docs.attio.com/rest-api/attribute-types/attribute-types-status" },
+      { label: "Attio Docs — Rate limiting", url: "https://docs.attio.com/rest-api/guides/rate-limiting" },
+      { label: "Slack Developer Docs — Sending messages using incoming webhooks", url: "https://docs.slack.dev/messaging/sending-messages-using-incoming-webhooks" },
+    ],
+    related: ["ai-lead-scoring", "attio-vs-hubspot-automation", "attio-workflows-automation"],
+    updated: "2026-12-04",
   },
 ];

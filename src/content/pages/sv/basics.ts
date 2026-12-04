@@ -498,11 +498,11 @@ export const basicsPages: TranslatedPage[] = [
         ],
       },
       {
-        heading: "Snabbhet: tid till första svar och lösningstid",
+        heading: "Hur beräknas tid till första svar och lösningstid?",
         blocks: [
           {
             type: "p",
-            text: "Tid till första svar är tiden mellan att ett ärende skapas och agentens första svar, vilket är så Zendesks mått first reply time mäter det. Det är den första väntan kunden upplever, och det är oftast det första målet team lägger in i en SLA-policy.",
+            text: "Tid till första svar är tiden mellan att ett ärende skapas och agentens första svar: tidpunkten för det första svaret minus tidpunkten då ärendet skapades. Det är så Zendesks mått first reply time mäter det. Det är den första väntan kunden upplever, och det är oftast det första målet team lägger in i en SLA-policy.",
           },
           {
             type: "p",
@@ -641,7 +641,7 @@ export const basicsPages: TranslatedPage[] = [
     category: "basics",
     navLabel: "SLA-policyer förklarade",
     primaryKeyword: "SLA-policyer i kundtjänst",
-    title: "SLA-policyer i kundtjänst – så fungerar de",
+    title: "SLA-policyer i kundtjänst: mål, klockor och överträdelser",
     description:
       "SLA-policyer i kundtjänst: mål för första svar, nästa svar och lösning, kontorstid kontra kalendertimmar, paus, larm före överträdelse och upplägg i helpdesken.",
     h1: "SLA-policyer i kundtjänst – så fungerar de",
@@ -909,7 +909,7 @@ export const basicsPages: TranslatedPage[] = [
         ],
       },
       {
-        heading: "Hur leverantörer definierar och mäter avledning",
+        heading: "Hur mäts ärendeavledning?",
         blocks: [
           {
             type: "p",

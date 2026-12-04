@@ -13,6 +13,10 @@ const tools: ToolsDict = {
     title: "Gratis verktyg för sälj- och supportteam",
     intro: "Snabba kalkylatorer som bygger på publicerade priser och enkel matematik. Gratis och utan registrering.",
     open: "Öppna verktyget",
+    about: [
+      "Varje kalkylator besvarar en fråga som dyker upp inför ett automatiseringsprojekt: hur du bygger en leadpoäng för HubSpot eller Attio, vad en AI-supportagent kostar vid din volym jämfört med ett engångsbygge, vad Metas pris per meddelande betyder för din WhatsApp-faktura och när ett SLA i kontorstid förfaller.",
+      "De bygger på leverantörernas publicerade priser och regler, som listas med sina källor och det datum de senast kontrollerades. Allt räknas ut i din webbläsare, och inget du skriver sparas. Vill du ha siffror som passar just din uppsättning avslutas den kostnadsfria Health Check med en skriftlig rapport och ett fast pris.",
+    ],
   },
   common: {
     freeTool: "Gratis verktyg · ingen registrering",
@@ -85,11 +89,20 @@ const tools: ToolsDict = {
       copyFailed: "Det gick inte att kopiera. Markera kriterierna och kopiera dem manuellt.",
       tableHeads: { score: "Poängtyp", criterion: "Kriterium", points: "Poäng", limit: "Gräns", high: "High", medium: "Medium" },
     },
+    answer: {
+      heading: "Hur räknar man ut en leadpoäng?",
+      text: "En leadpoäng summerar poängen för de kriterier som ett lead uppfyller: fit-kriterier för vem leadet är, engagemangskriterier för vad leadet gör. Varje poäng stannar vid en gräns, och trösklar gör om talet till bandet High, Medium eller Low.",
+      steps: [
+        "Lista dina fit-kriterier, till exempel bransch, företagsstorlek eller roll, och dina engagemangskriterier, till exempel svar, besök eller öppningar.",
+        "Ge varje kriterium poäng: positiva för signaler du vill ha, negativa för signaler du inte vill ha.",
+        "Summera poängen för de kriterier som gäller för ett lead, separat för fit och för engagemang.",
+        "Låt varje poäng stanna vid sin gräns, precis som i HubSpots verktyg för leadscoring.",
+        "Använd trösklar för att göra om varje poäng till High, Medium eller Low.",
+        "Kombinera de två banden till en etikett, som HubSpot gör: bokstaven är fit-bandet (A hög, C låg) och siffran engagemangsbandet (1 hög, 3 låg), så ett lead med låg fit men högt engagemang blir C1.",
+      ],
+      table: null,
+    },
     sections: [
-      {
-        heading: "Så räknas poängen ut",
-        text: "Varje kriterium lägger till eller drar av poäng när det gäller för ett lead. Fit-kriterier beskriver vem leadet är, till exempel bransch, företagsstorlek eller roll; engagemangskriterier beskriver vad leadet gör, till exempel svar, besök eller öppningar. Varje poäng stannar vid sin gräns, som i HubSpots verktyg för leadscoring, och trösklarna gör om talet till High, Medium eller Low. Den kombinerade etiketten följer HubSpots konvention: bokstaven är fit-bandet (A hög, C låg) och siffran engagemangsbandet (1 hög, 3 låg), så ett lead med låg fit men högt engagemang blir C1.",
-      },
       {
         heading: "Så sätter du upp det i HubSpot",
         text: "HubSpots verktyg för leadscoring kräver Marketing Hub eller Sales Hub Professional eller Enterprise. Poänggränserna går från -100 till 100 upp till -10 000 till 10 000, med 100 som standardmaximum. Inuti en poäng kan du lägga till grupper med egna gränser, och alla gruppgränser räknas mot poänggränsen. För engagemang kan poängförfall sänka poängen var 1, 3, 6 eller 12 månader, där varje månad räknas som 30 dagar.",
@@ -249,6 +262,21 @@ const tools: ToolsDict = {
     },
     notIncluded:
       "Ingår inte: volymrabatter på utility- och autentiseringsmeddelanden, meddelanden från Meta Business Agent, avgifter från din WhatsApp-leverantör och skatter. Meddelanden i ett kostnadsfritt fönster för ingångspunkten debiteras inte.",
+    answer: {
+      heading: "Vad kostar WhatsApp Business API?",
+      text: "Meta tar betalt per levererat meddelande, till ett pris som beror på meddelandekategorin och mottagarens land. Sedan den 1 oktober 2026 får varje företagstelefonnummer 1 000 gratis servicemeddelanden per månad; därefter kostar servicemeddelanden marknadens pris för utility-meddelanden. Mallar debiteras per levererat meddelande.",
+      steps: [],
+      table: {
+        head: ["Meddelandetyp", "Vad Meta tar betalt"],
+        rows: [
+          ["Servicemeddelanden (fritt formulerade svar inom 24-timmarsfönstret)", "1 000 gratis per företagsnummer och månad, sedan marknadens pris för utility-meddelanden"],
+          ["Utility-mallar", "Per levererat meddelande till utility-priset, även inom kundtjänstfönstret"],
+          ["Marknadsföringsmallar", "Per levererat meddelande till priset för marknadsföring"],
+          ["Autentiseringsmallar", "Per levererat meddelande till priset för autentisering"],
+          ["Meddelanden från Meta Business Agent", "Per token: 2,00 USD per miljon tokens"],
+        ],
+      },
+    },
     sections: [
       {
         heading: "Det här ändrades den 1 oktober 2026",
@@ -319,6 +347,18 @@ const tools: ToolsDict = {
       invalid: "Kontrollera tiderna och kontorstiden.",
       duration: "{h} tim {m} min",
       days: "{d} d {h} tim {m} min",
+    },
+    answer: {
+      heading: "Hur räknar man ut ett SLA i kontorstid?",
+      text: "Räkna bara tiden inom kontorstid på arbetsdagar. Ett ärende som kommer in utanför kontorstid startar klockan när kontorstiden börjar nästa arbetsdag, och SLA:t förfaller när den räknade tiden når målet.",
+      steps: [
+        "Notera när ärendet kom in och vilket SLA-mål som gäller, till exempel 4 timmar i kontorstid.",
+        "Om ärendet kom in utanför kontorstid, på en ledig dag eller på en helgdag, startar du klockan när kontorstiden börjar nästa arbetsdag.",
+        "Räkna bara tiden inom kontorstid och hoppa över kvällar, lediga dagar och helgdagar.",
+        "Den tidpunkt då den räknade tiden når målet är när SLA:t förfaller.",
+        "För att kontrollera ett första svar räknar du kontorstiden mellan att ärendet kom in och svaret, och jämför den med målet.",
+      ],
+      table: null,
     },
     sections: [
       {

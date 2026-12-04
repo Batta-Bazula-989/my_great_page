@@ -40,6 +40,7 @@ const es: Dictionary = {
     situationLabel: "Situación",
     changeLabel: "Qué cambió",
     resultLabel: "Resultado",
+    guide: "Leer la guía",
     cases: [
       {
         title: "Gestión de respuestas de outreach",
@@ -66,6 +67,8 @@ const es: Dictionary = {
   services: {
     eyebrow: "Qué hago",
     title: "Servicios de automatización de leads, CRM y soporte",
+    details: "Qué incluye y cuánto cuesta",
+    guides: "Guías",
     items: [
       {
         title: "Automatización de leads",
@@ -80,7 +83,7 @@ const es: Dictionary = {
       {
         title: "Automatización del soporte",
         description:
-          "Bots de chat y de voz, enrutamiento y categorización de tickets, informes automatizados, todo conectado a tu helpdesk (Zendesk, Freshdesk, Jira).",
+          "Automatización de la atención al cliente para tu helpdesk (Zendesk, Freshdesk, Jira): bots de chat y de voz, enrutamiento y categorización de tickets, e informes automatizados.",
       },
     ],
   },
@@ -134,6 +137,7 @@ const es: Dictionary = {
     eyebrow: "Por qué trabajar conmigo",
     title: "Hecho y mantenido por una sola persona",
     role: "Especialista en automatización con IA",
+    more: "Más sobre mí",
     items: [
       {
         title: "He hecho este trabajo a mano",
@@ -378,6 +382,15 @@ const es: Dictionary = {
     upworkReviews: "Reseñas en Upwork",
     privacy: "Política de privacidad",
     terms: "Condiciones del servicio",
+    services: "Servicios",
+    about: "Sobre mí",
+  },
+  // About page and service pages (their text is in src/content/site/)
+  site: {
+    packagesTitle: "Paquete y precio",
+    guidesTitle: "Guías sobre este trabajo",
+    otherServices: "Otros servicios",
+    servicesTitle: "Servicios y precios",
   },
   categories: {
     services: { label: "Servicios", blurb: "Lo que se construye: bots, enrutamiento e informes." },

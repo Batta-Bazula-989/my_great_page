@@ -40,6 +40,7 @@ const de: Dictionary = {
     situationLabel: "Ausgangslage",
     changeLabel: "Was sich geändert hat",
     resultLabel: "Ergebnis",
+    guide: "Zum Ratgeber",
     cases: [
       {
         title: "Outreach-Antworten verarbeiten",
@@ -66,6 +67,8 @@ const de: Dictionary = {
   services: {
     eyebrow: "Leistungen",
     title: "Leistungen rund um Lead-, CRM- und Support-Automatisierung",
+    details: "Was enthalten ist und was es kostet",
+    guides: "Ratgeber",
     items: [
       {
         title: "Lead-Automatisierung",
@@ -80,7 +83,7 @@ const de: Dictionary = {
       {
         title: "Support-Automatisierung",
         description:
-          "Chat- und Voicebots, Ticket-Routing und Kategorisierung, automatische Reports – alles angebunden an Ihren Helpdesk (Zendesk, Freshdesk, Jira).",
+          "Kundensupport-Automatisierung für Ihren Helpdesk (Zendesk, Freshdesk, Jira): Chat- und Voicebots, Ticket-Routing und Kategorisierung sowie automatische Reports.",
       },
     ],
   },
@@ -134,6 +137,7 @@ const de: Dictionary = {
     eyebrow: "Warum mit mir arbeiten",
     title: "Von einer Person gebaut und betreut",
     role: "Spezialist für KI-Automatisierung",
+    more: "Mehr über mich",
     items: [
       {
         title: "Ich habe die Arbeit von Hand gemacht",
@@ -378,6 +382,15 @@ const de: Dictionary = {
     upworkReviews: "Upwork-Bewertungen",
     privacy: "Datenschutzerklärung",
     terms: "Nutzungsbedingungen",
+    services: "Leistungen",
+    about: "Über mich",
+  },
+  // About page and service pages (their text is in src/content/site/)
+  site: {
+    packagesTitle: "Paket und Preis",
+    guidesTitle: "Ratgeber zu diesem Thema",
+    otherServices: "Weitere Leistungen",
+    servicesTitle: "Leistungen und Preise",
   },
   categories: {
     services: { label: "Leistungen", blurb: "Was gebaut wird: Bots, Routing und Reporting." },

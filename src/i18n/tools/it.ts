@@ -13,6 +13,10 @@ const tools: ToolsDict = {
     title: "Strumenti gratuiti per i team di vendita e assistenza",
     intro: "Calcolatori rapidi basati su prezzi pubblicati e semplici calcoli. Gratuiti, senza registrazione.",
     open: "Apri lo strumento",
+    about: [
+      "Ogni calcolatore risponde a una domanda che emerge prima di un progetto di automazione: come costruire un lead score per HubSpot o Attio, quanto costa un agente AI di assistenza ai tuoi volumi rispetto a una realizzazione una tantum, cosa significano i prezzi per messaggio di Meta per la tua fattura WhatsApp e quando scade uno SLA in orario lavorativo.",
+      "Usano prezzi e regole pubblicati dai fornitori, elencati con le loro fonti e con la data dell'ultima verifica. Tutto viene calcolato nel tuo browser e niente di ciò che inserisci viene salvato. Per numeri adatti alla tua configurazione, l'Health Check gratuito si conclude con un report scritto e un prezzo fisso.",
+    ],
   },
   common: {
     freeTool: "Strumento gratuito · senza registrazione",
@@ -85,11 +89,21 @@ const tools: ToolsDict = {
       copyFailed: "Impossibile copiare. Seleziona i criteri e copiali a mano.",
       tableHeads: { score: "Punteggio", criterion: "Criterio", points: "Punti", limit: "Limite", high: "High", medium: "Medium" },
     },
+    // Answers the search question directly, as a numbered list (shown above "How it works").
+    answer: {
+      heading: "Come si calcola un lead score?",
+      text: "Un lead score somma i punti dei criteri che un lead soddisfa: criteri di fit per chi è il lead, criteri di engagement per cosa fa. Ogni punteggio si ferma a un limite e le soglie trasformano il numero in una fascia High, Medium o Low.",
+      steps: [
+        "Elenca i tuoi criteri di fit, come settore, dimensione dell'azienda o ruolo, e i tuoi criteri di engagement, come risposte, visite o aperture.",
+        "Assegna dei punti a ogni criterio: positivi per i segnali che vuoi, negativi per quelli che non vuoi.",
+        "Somma i punti che valgono per un lead, separatamente per il fit e per l'engagement.",
+        "Ferma ogni punteggio al suo limite, come fa lo strumento di lead scoring di HubSpot.",
+        "Usa le soglie per trasformare ogni punteggio in High, Medium o Low.",
+        "Combina le due fasce in un'unica etichetta, come fa HubSpot: la lettera è la fascia di fit (A alta, C bassa) e il numero la fascia di engagement (1 alta, 3 bassa), quindi un lead con fit basso ma molto coinvolto è C1.",
+      ],
+      table: null,
+    },
     sections: [
-      {
-        heading: "Come si calcola il punteggio",
-        text: "Ogni criterio aggiunge o toglie punti quando vale per un lead. I criteri di fit descrivono chi è il lead, come settore, dimensione dell'azienda o ruolo; i criteri di engagement descrivono cosa fa il lead, come risposte, visite o aperture. Ogni punteggio si ferma al suo limite, come nello strumento di lead scoring di HubSpot, e le soglie trasformano il numero in High, Medium o Low. L'etichetta combinata segue la convenzione di HubSpot: la lettera è la fascia di fit (A alta, C bassa) e il numero la fascia di engagement (1 alta, 3 bassa), quindi un lead con fit basso ma molto coinvolto è C1.",
-      },
       {
         heading: "Configurarlo in HubSpot",
         text: "Lo strumento di lead scoring di HubSpot richiede Marketing Hub o Sales Hub Professional o Enterprise. I limiti del punteggio vanno da un intervallo da -100 a 100 fino a uno da -10.000 a 10.000, con 100 come massimo predefinito. All'interno di un punteggio puoi aggiungere gruppi con limiti propri, e tutti i limiti dei gruppi contano ai fini del limite del punteggio. Per l'engagement, il decadimento del punteggio può ridurre i punti ogni 1, 3, 6 o 12 mesi, ogni mese contato come 30 giorni.",
@@ -249,6 +263,21 @@ const tools: ToolsDict = {
     },
     notIncluded:
       "Non inclusi: gli sconti per fasce di volume sui messaggi di utilità e di autenticazione, i messaggi di Meta Business Agent, le commissioni del tuo fornitore WhatsApp e le tasse. I messaggi inviati in una finestra gratuita da punto di ingresso non vengono addebitati.",
+    answer: {
+      heading: "Quanto costa la WhatsApp Business API?",
+      text: "Meta addebita ogni messaggio consegnato, a una tariffa che dipende dalla categoria del messaggio e dal paese del destinatario. Dal 1° ottobre 2026 ogni numero di telefono aziendale ha 1.000 messaggi di servizio gratuiti al mese; oltre questa soglia, i messaggi di servizio costano la tariffa di utilità del mercato. I template si pagano per ogni messaggio consegnato.",
+      steps: [],
+      table: {
+        head: ["Tipo di messaggio", "Cosa addebita Meta"],
+        rows: [
+          ["Messaggi di servizio (risposte in formato libero nella finestra di 24 ore)", "1.000 gratuiti al mese per ogni numero aziendale, poi la tariffa di utilità del mercato"],
+          ["Template di utilità", "Per messaggio consegnato, alla tariffa di utilità, anche all'interno della finestra di assistenza clienti"],
+          ["Template di marketing", "Per messaggio consegnato, alla tariffa di marketing"],
+          ["Template di autenticazione", "Per messaggio consegnato, alla tariffa di autenticazione"],
+          ["Messaggi di Meta Business Agent", "A token: 2,00 $ per milione di token"],
+        ],
+      },
+    },
     sections: [
       {
         heading: "Cosa è cambiato il 1° ottobre 2026",
@@ -319,6 +348,18 @@ const tools: ToolsDict = {
       invalid: "Controlla gli orari e l'orario lavorativo.",
       duration: "{h} h {m} min",
       days: "{d} g {h} h {m} min",
+    },
+    answer: {
+      heading: "Come si calcola uno SLA in orario lavorativo?",
+      text: "Conta solo il tempo che rientra nel tuo orario lavorativo, nei giorni lavorativi. Se un ticket arriva fuori da quell'orario, il timer parte all'apertura del giorno lavorativo successivo, e lo SLA scade quando il tempo conteggiato raggiunge l'obiettivo.",
+      steps: [
+        "Annota quando è arrivato il ticket e l'obiettivo SLA, per esempio 4 ore lavorative.",
+        "Se è arrivato fuori dall'orario lavorativo, in un giorno non lavorativo o in un giorno festivo, fai partire il timer all'apertura del giorno lavorativo successivo.",
+        "Conta solo il tempo all'interno dell'orario lavorativo, saltando le sere, i giorni non lavorativi e le festività.",
+        "Il momento in cui il tempo conteggiato raggiunge l'obiettivo è la scadenza.",
+        "Per verificare una prima risposta, conta il tempo lavorativo tra l'arrivo del ticket e la risposta e confrontalo con l'obiettivo.",
+      ],
+      table: null,
     },
     sections: [
       {

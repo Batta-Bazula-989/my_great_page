@@ -6,19 +6,19 @@ export const guidePages: TranslatedPage[] = [
     slug: "n8n-vs-make-vs-zapier-support-client",
     category: "guides",
     navLabel: "n8n vs Make vs Zapier",
-    primaryKeyword: "n8n vs Make vs Zapier pour l'automatisation du support",
-    title: "n8n vs Make vs Zapier pour automatiser le support (2026)",
+    primaryKeyword: "n8n vs Make vs Zapier",
+    title: "n8n vs Make vs Zapier 2026 : hébergement, usage, connecteurs",
     description:
-      "n8n vs Make vs Zapier pour automatiser le support : licence et hébergement, décompte de l'usage, connecteurs Zendesk, Freshdesk, Jira et Slack, webhooks, code.",
-    h1: "n8n vs Make vs Zapier pour l'automatisation du support",
+      "n8n vs Make vs Zapier pour équipes commerciales et support : hébergement, décompte de l'usage, connecteurs HubSpot, Attio, lemlist et helpdesk, webhooks, code.",
+    h1: "n8n vs Make vs Zapier pour automatiser les ventes et le support",
     intro:
-      "Les plus grandes différences entre n8n, Make et Zapier pour le travail de support tiennent à l'endroit où ils s'exécutent et à la façon dont ils décomptent l'usage. n8n peut être auto-hébergé sous sa Sustainable Use License ou utilisé en tant que n8n Cloud, tandis que Make et Zapier fonctionnent comme des services hébergés. Les trois se connectent à Zendesk, Freshdesk, Jira et Slack, acceptent les webhooks et disposent d'une étape de code : le choix se résume donc généralement à l'emplacement des données, au volume et à la quantité de logique sur mesure dont vous avez besoin.",
+      "Les plus grandes différences entre n8n, Make et Zapier tiennent à l'endroit où ils s'exécutent et à la façon dont ils décomptent l'usage. n8n peut être auto-hébergé sous sa Sustainable Use License ou utilisé en tant que n8n Cloud, tandis que Make et Zapier fonctionnent comme des services hébergés. Les trois se connectent à HubSpot, lemlist, Zendesk, Freshdesk, Jira et Slack, acceptent les webhooks et disposent d'une étape de code, mais seuls Make et Zapier ont une app Attio : le choix se résume donc généralement à l'emplacement des données, au volume et à la quantité de logique sur mesure dont vous avez besoin.",
     keyFacts: [
       "Le logiciel auto-hébergé de n8n utilise la Sustainable Use License, une licence fair-code créée par n8n en 2022. n8n ne se présente pas comme open source.",
-      "En date d'octobre 2026, n8n compte des exécutions (un run de workflow), Make des crédits (convertis 1:1 depuis les opérations) et Zapier des tâches (étapes d'action réussies).",
+      "En date de décembre 2026, n8n compte des exécutions (un run de workflow), Make des crédits (convertis 1:1 depuis les opérations) et Zapier des tâches (étapes d'action réussies).",
       "Les déclencheurs Zapier, les étapes Filter et les étapes Paths ne consomment pas de tâches. Les modules déclencheurs de Make consomment 1 crédit par exécution, même quand ils ne trouvent aucune nouvelle donnée.",
       "Make vous permet de choisir un data center aux États-Unis ou dans l'UE lors de la création d'une organisation. Ce choix ne peut pas être modifié ensuite.",
-      "Les trois disposent d'un déclencheur webhook et d'une étape de code qui exécute du JavaScript ou du Python.",
+      "Les trois disposent de connecteurs HubSpot et lemlist prêts à l'emploi. Make et Zapier ont aussi des apps Attio, mais n8n n'a pas de node Attio intégré.",
     ],
     sections: [
       {
@@ -26,11 +26,11 @@ export const guidePages: TranslatedPage[] = [
         blocks: [
           {
             type: "p",
-            text: "Le tableau résume ce que dit la documentation de chaque éditeur, vérifiée en octobre 2026. Les prix sont volontairement omis. Les offres changent souvent : consultez la page de tarifs actuelle avant de décider.",
+            text: "Le tableau résume ce que dit la documentation de chaque éditeur, vérifiée en décembre 2026. Les prix sont volontairement omis. Les offres changent souvent : consultez la page de tarifs actuelle avant de décider.",
           },
           {
             type: "table",
-            caption: "n8n vs Make vs Zapier pour l'automatisation du support (en date d'octobre 2026)",
+            caption: "n8n vs Make vs Zapier (en date de décembre 2026)",
             head: ["Critère", "n8n", "Make", "Zapier"],
             rows: [
               [
@@ -58,6 +58,12 @@ export const guidePages: TranslatedPage[] = [
                 "Apps Zendesk, Freshdesk, Jira Service Management et Slack",
               ],
               [
+                "Connecteurs CRM et outreach",
+                "Nodes HubSpot (plus HubSpot Trigger) et Lemlist (plus Lemlist Trigger). Pas de node Attio intégré",
+                "Apps HubSpot CRM, Attio et lemlist",
+                "Apps HubSpot, Attio et lemlist",
+              ],
+              [
                 "Déclencheur webhook",
                 "Node Webhook avec des URL de test et de production distinctes",
                 "Module Custom webhook dans l'app Webhooks",
@@ -78,7 +84,7 @@ export const guidePages: TranslatedPage[] = [
         blocks: [
           {
             type: "p",
-            text: "n8n vous offre deux options. n8n Cloud est une instance gérée que n8n exploite pour vous. L'auto-hébergement consiste à faire tourner n8n sur votre propre machine ou infrastructure. Pour la plupart des installations auto-hébergées, la documentation recommande Docker. Si vous n'avez pas l'habitude d'administrer des serveurs, elle recommande plutôt n8n Cloud.",
+            text: "n8n vous offre deux options. n8n Cloud est une instance gérée que n8n exploite pour vous. L'auto-hébergement consiste à faire tourner n8n sur votre propre machine ou infrastructure. Pour l'auto-hébergement, la documentation recommande désormais une installation avec Docker Compose. Si vous n'avez pas les compétences techniques pour administrer des serveurs, elle recommande plutôt n8n Cloud.",
           },
           {
             type: "p",
@@ -99,7 +105,7 @@ export const guidePages: TranslatedPage[] = [
         ],
       },
       {
-        heading: "Comment chaque outil décompte l'usage (en date d'octobre 2026)",
+        heading: "Comment chaque outil décompte l'usage (en date de décembre 2026)",
         blocks: [
           {
             type: "p",
@@ -108,14 +114,14 @@ export const guidePages: TranslatedPage[] = [
           {
             type: "ul",
             items: [
-              "Exécutions n8n : n8n définit une exécution comme un run d'un workflow. Les offres payantes, cloud ou auto-hébergées, ont un quota d'exécutions, et seules les exécutions de production y sont décomptées. Les exécutions manuelles depuis l'éditeur ne comptent pas. Un Schedule Trigger compte à chaque déclenchement. Chaque requête webhook entrante qui lance le workflow compte une fois.",
+              "Exécutions n8n : n8n définit une exécution comme un run d'un workflow. Les offres payantes, cloud ou auto-hébergées, ont un quota d'exécutions, et seules les exécutions de production y sont décomptées. Les exécutions manuelles depuis l'éditeur ne comptent pas. Un Schedule Trigger compte à chaque déclenchement, et les déclencheurs par polling ne comptent que lorsqu'ils trouvent de nouvelles données. Chaque requête webhook entrante qui lance le workflow compte une fois.",
               "Crédits Make : depuis le 27 août 2025, Make facture en crédits, et les opérations existantes ont été converties 1:1. Une opération est une exécution de module qui traite ou vérifie des données. La plupart des apps consomment 1 crédit par opération. Les modules déclencheurs consomment 1 crédit par exécution, même quand ils ne trouvent aucune nouvelle donnée. Avec le fournisseur d'IA de Make, les fonctions d'IA consomment des crédits en fonction des opérations et des tokens. Si vous connectez votre propre fournisseur d'IA, les crédits couvrent les opérations et vous payez les tokens à ce fournisseur.",
-              "Tâches Zapier : Zapier compte une tâche chaque fois qu'une étape d'action s'exécute avec succès. Les déclencheurs ne consomment jamais de tâches, pas plus que les étapes Filter ou Paths. Les étapes en erreur ou interrompues ne comptent pas. Certains produits, comme les étapes AI by Zapier, sont comptés à un taux plus élevé.",
+              "Tâches Zapier : Zapier compte une tâche chaque fois qu'une étape d'action s'exécute avec succès. Les déclencheurs ne consomment jamais de tâches, pas plus que les étapes Filter ou Paths ou les étapes intégrées comme Formatter et Delay. Les étapes en erreur ou interrompues ne comptent pas. Certains produits, comme les étapes AI by Zapier, sont comptés à un taux plus élevé.",
             ],
           },
           {
             type: "p",
-            text: "Ces unités comptent pour un bot de support qui tourne sur chaque nouveau ticket ou message de chat. Dans n8n, un long workflow compte toujours pour une exécution par run. Dans Make, chaque module exécuté consomme des crédits. Dans Zapier, chaque étape d'action réussie est une tâche. Sur Make, un scénario qui interroge votre helpdesk selon un planning consomme des crédits même quand rien n'a changé. Les déclencheurs instantanés basés sur des webhooks évitent de payer ces vérifications à vide.",
+            text: "Ces unités comptent pour toute automatisation qui tourne sur chaque nouveau lead, ticket ou message de chat. Dans n8n, un long workflow compte toujours pour une exécution par run. Dans Make, la plupart des modules exécutés consomment des crédits, mais les routeurs, les filtres et les gestionnaires d'erreurs sont gratuits. Dans Zapier, la plupart des étapes d'action réussies sont des tâches, mais les étapes intégrées comme Formatter et Delay sont gratuites. Sur Make, un scénario qui interroge votre CRM ou votre helpdesk selon un planning consomme des crédits même quand rien n'a changé. Les déclencheurs instantanés basés sur des webhooks évitent de payer ces vérifications à vide.",
           },
         ],
       },
@@ -130,9 +136,47 @@ export const guidePages: TranslatedPage[] = [
             type: "ul",
             items: [
               "n8n : il existe un node Zendesk et un node Zendesk Trigger distinct. Le node Freshdesk couvre les tickets et les contacts. Le node Jira Software couvre les issues, les commentaires et les pièces jointes. Le node Slack couvre les messages, les canaux, les fichiers et les réactions, et son opération « Send and Wait for Response » permet des flux d'approbation. Si un node ne prend pas en charge une opération, la documentation suggère d'appeler l'API avec le node HTTP Request, en réutilisant le même credential.",
-              "Make : l'app Zendesk comprend des modules qui surveillent les tickets et l'activité des tickets. Ils fonctionnent comme des déclencheurs instantanés via un webhook que vous créez dans Zendesk. L'app Freshdesk couvre les tickets, les conversations, les contacts et les entreprises, et propose aussi des déclencheurs instantanés basés sur des webhooks. Make propose également une app Jira Cloud Platform et une app Slack.",
+              "Make : l'app Zendesk comprend des modules qui surveillent les tickets et l'activité des tickets, et ses modules instantanés fonctionnent via un webhook que vous créez dans Zendesk. L'app Freshdesk couvre les tickets, les conversations, les contacts et les entreprises, et propose aussi des déclencheurs instantanés basés sur des webhooks. Make propose également une app Jira Cloud Platform et une app Slack.",
               "Zapier : l'app Jira Service Management dispose de déclencheurs pour les demandes nouvelles et mises à jour, et d'une action qui crée des demandes. Zapier propose des Zaps prêts à l'emploi qui la relient à Zendesk et à Slack. L'app Freshdesk se relie à Slack et à Jira Software Cloud.",
             ],
+          },
+        ],
+      },
+      {
+        heading: "Connecteurs HubSpot, Attio et lemlist",
+        blocks: [
+          {
+            type: "p",
+            text: "Pour le travail commercial et RevOps, les connecteurs qui comptent le plus sont ceux du CRM et de l'outil d'outreach. Les trois outils disposent d'apps prêtes à l'emploi pour HubSpot et lemlist. C'est sur Attio qu'ils diffèrent : Make et Zapier ont des apps Attio, mais n8n n'a pas de node Attio intégré. Le tableau montre ce que listait le répertoire de chaque éditeur en décembre 2026, y compris qui maintient l'app lorsque l'éditeur le précise.",
+          },
+          {
+            type: "table",
+            caption: "Connecteurs HubSpot, Attio et lemlist dans n8n, Make et Zapier (en date de décembre 2026)",
+            head: ["Outil", "n8n", "Make", "Zapier"],
+            rows: [
+              [
+                "HubSpot",
+                "Node HubSpot intégré pour les contacts, les listes de contacts, les entreprises, les affaires, les engagements, les formulaires et les tickets, plus un node HubSpot Trigger pour les événements liés aux entreprises, contacts, conversations, affaires et tickets. Activer un second HubSpot Trigger arrête le premier, car HubSpot n'autorise qu'un seul webhook à la fois.",
+                "App HubSpot CRM, marquée Verified et maintenue par Make. Des modules Watch pour les contacts, les affaires, les entreprises et les tickets, des modules qui créent et mettent à jour des fiches, et Make an API Call. Le module instantané Watch Notifications nécessite un compte développeur HubSpot.",
+                "App HubSpot avec des déclencheurs comme New Contact, New Deal et New Form Submission, et des actions comme Create or Update Contact et Create Deal.",
+              ],
+              [
+                "Attio",
+                "Pas de node intégré dans la documentation ni dans le répertoire d'intégrations de n8n. Vous appelez l'API d'Attio avec le node HTTP Request.",
+                "App Attio, marquée Verified et maintenue par Make. Un seul déclencheur, Watch Entries, pour les entrées de liste, plus des modules pour créer ou mettre à jour des personnes et des entreprises, gérer les entrées de liste, et Make an API Call.",
+                "App Attio construite par Attio, d'après la page de l'app sur le site d'Attio. Les déclencheurs incluent Record Created, Record Updated et List Entry Created. Les actions incluent Create or Update Record, Create Note et Create Task.",
+              ],
+              [
+                "lemlist",
+                "Node Lemlist intégré pour les leads, les campagnes, les activités, l'enrichissement et les désinscriptions, plus un node Lemlist Trigger avec des événements comme Emails Replied, LinkedIn Replied et Interested.",
+                "App lemlist, marquée Verified et maintenue par lemlist. Un déclencheur Watch Emails, des modules pour ajouter, obtenir et supprimer des leads et exporter les statistiques de campagne, et Make an API Call.",
+                "App lemlist avec les déclencheurs New Activity et Unsubscribed Recipient, et des actions comme Add Lead to Campaign, Mark a Lead From One Campaign as Interested et Find or Create Lead.",
+              ],
+            ],
+          },
+          {
+            type: "p",
+            text: "Si une app ne propose pas le déclencheur ou l'action dont vous avez besoin, chaque outil a une solution de repli générique. Dans n8n, le node HTTP Request appelle directement une API et peut réutiliser le credential d'un node existant comme HubSpot ou Lemlist, et le node Webhook reçoit les événements. Dans Make, les apps HubSpot CRM, Attio et lemlist comprennent chacune un module Make an API Call, le module Make a request de l'app HTTP appelle n'importe quel serveur, et le module Custom webhook reçoit les événements. Dans Zapier, Webhooks by Zapier capte les webhooks entrants et envoie des requêtes GET, POST, PUT ou personnalisées, mais il n'est pas disponible sur l'offre Free.",
           },
         ],
       },
@@ -141,7 +185,7 @@ export const guidePages: TranslatedPage[] = [
         blocks: [
           {
             type: "p",
-            text: "Les webhooks permettent à un helpdesk ou à un canal de chat de lancer une automatisation dès que quelque chose se produit. Les étapes de code couvrent la logique que les étapes intégrées ne savent pas gérer, comme remodeler une charge utile ou appeler une API sans connecteur.",
+            text: "Les webhooks permettent à un CRM, à un outil d'outreach, à un helpdesk ou à un canal de chat de lancer une automatisation dès que quelque chose se produit. Les étapes de code couvrent la logique que les étapes intégrées ne savent pas gérer, comme remodeler une charge utile ou appeler une API sans connecteur.",
           },
           {
             type: "ul",
@@ -150,27 +194,28 @@ export const guidePages: TranslatedPage[] = [
               "App Webhooks de Make : le module Custom webhook crée une URL unique pour un scénario, et vous ne pouvez pas partager le même webhook entre plusieurs scénarios. Un module Webhook response contrôle ce que reçoit l'appelant. Sans lui, la réponse par défaut est le texte « Accepted ».",
               "Webhooks by Zapier : Catch Hook vous donne une URL unique à laquelle l'autre application envoie ses requêtes, et analyse le corps de la requête. Catch Raw Hook renvoie le corps sans l'analyser, avec les en-têtes. Retrieve Poll fonctionne dans l'autre sens et récupère des données par une requête GET.",
               "Node Code de n8n : exécute du JavaScript ou du Python, soit une fois pour tous les éléments entrants (par défaut), soit une fois par élément. Sur n8n Cloud, l'option Python ne peut pas importer de bibliothèques.",
-              "App Make Code : le module Run code exécute du JavaScript ou du Python et inclut quelques bibliothèques intégrées. Selon la documentation de Make, l'import de vos propres bibliothèques nécessite une offre Enterprise.",
+              "App Make Code : le module Run code exécute du JavaScript ou du Python et inclut quelques bibliothèques intégrées. Selon la documentation de Make, l'import de vos propres bibliothèques nécessite une offre Enterprise. Il consomme 2 crédits par seconde de temps d'exécution du code.",
               "Code by Zapier : les étapes de code peuvent être des déclencheurs ou des actions et prennent en charge JavaScript (Node.js 22) et Python 3.13.",
             ],
           },
         ],
       },
       {
-        heading: "Lequel convient à votre équipe support",
+        heading: "Lequel convient à votre équipe",
         blocks: [
           {
             type: "ul",
             items: [
-              "Les données des tickets doivent rester sur une infrastructure que vous contrôlez : n8n est le seul des trois à documenter une option auto-hébergée.",
+              "Les données de tickets ou de clients doivent rester sur une infrastructure que vous contrôlez : n8n est le seul des trois à documenter une option auto-hébergée.",
               "Vous voulez un outil hébergé avec un stockage des données dans l'UE défini par organisation : l'option de data center européen de Make répond à ce besoin.",
               "Votre équipe utilise déjà Zapier et vos flux sont courts : les déclencheurs et les filtres ne consomment pas de tâches, donc les notifications simples restent bon marché.",
-              "Vos workflows comportent de nombreuses étapes et tournent sur chaque ticket : comparez les exécutions par run de n8n aux crédits ou aux tâches comptés par étape, à votre volume réel.",
+              "Vos workflows comportent de nombreuses étapes et tournent sur chaque lead ou ticket : comparez les exécutions par run de n8n aux crédits ou aux tâches comptés par étape, à votre volume réel.",
+              "Votre CRM est Attio : Make et Zapier ont des apps Attio prêtes à l'emploi. Dans n8n, vous appelez l'API d'Attio avec le node HTTP Request.",
             ],
           },
           {
             type: "p",
-            text: "TascaLab construit des automatisations du support sur les outils que vous utilisez déjà (Zendesk, Freshdesk, Jira, Slack et outils internes) avec des API, des webhooks, Make et n8n. La plupart des mises en place prennent 1 à 3 semaines. Chaque projet comprend une documentation de base et 30 jours de support après le lancement. Vous pouvez commencer par un appel Health Check gratuit de 30 minutes.",
+            text: "TascaLab construit des automatisations des leads, du CRM et du support sur les outils que vous utilisez déjà (HubSpot, Attio, lemlist, Zendesk, Freshdesk, Jira, Slack et outils internes) avec des API, des webhooks, Make et n8n. La plupart des mises en place prennent 1 à 3 semaines. Chaque projet comprend une documentation de base et 30 jours de support après le lancement. Vous pouvez commencer par un appel Health Check gratuit de 30 minutes.",
           },
         ],
       },
@@ -185,8 +230,8 @@ export const guidePages: TranslatedPage[] = [
         a: "Make exécute les scénarios dans son propre data center, aux États-Unis ou dans l'UE, que vous choisissez lors de la création d'une organisation. Zapier fonctionne sur son cloud géré et indique ne pas pouvoir remplacer complètement n8n lorsque les automatisations doivent s'exécuter dans un environnement auto-hébergé ou sur site.",
       },
       {
-        q: "Les déclencheurs Zapier consomment-ils des tâches ?",
-        a: "Non. Zapier compte une tâche chaque fois qu'une étape d'action s'exécute avec succès. Les déclencheurs, les étapes Filter et les étapes Paths ne consomment pas de tâches.",
+        q: "n8n a-t-il un node Attio ?",
+        a: "Pas de node intégré, en date de décembre 2026. La documentation de n8n liste des nodes HubSpot et Lemlist, mais aucun node Attio : vous appelez donc l'API d'Attio avec le node HTTP Request. Make a une app Attio maintenue par Make, et Zapier une app Attio construite par Attio.",
       },
       {
         q: "Un déclencheur Make consomme-t-il des crédits quand il n'y a rien de nouveau ?",
@@ -198,12 +243,14 @@ export const guidePages: TranslatedPage[] = [
       },
     ],
     sources: [
-      { label: "n8n Docs — Sustainable Use License", url: "https://docs.n8n.io/privacy-and-security/sustainable-use-license" },
-      { label: "n8n Docs — Host n8n", url: "https://docs.n8n.io/hosting/" },
-      { label: "n8n Docs — Executions", url: "https://docs.n8n.io/workflows/executions/" },
-      { label: "n8n Docs — Integrations (Zendesk, Freshdesk, Jira Software, Slack and Webhook nodes)", url: "https://docs.n8n.io/integrations" },
+      { label: "n8n Docs — Community license (Sustainable Use License)", url: "https://docs.n8n.io/n8n-community-license" },
+      { label: "n8n Docs — Host n8n", url: "https://docs.n8n.io/deploy/host-n8n" },
+      { label: "n8n Docs — Choose how to use n8n", url: "https://docs.n8n.io/choose-how-to-use-n8n" },
+      { label: "n8n Docs — Executions", url: "https://docs.n8n.io/build/understand-workflows/understand-executions" },
+      { label: "n8n Docs — Integrations (Zendesk, Freshdesk, Jira Software, Slack, HubSpot, Lemlist, HTTP Request and Webhook nodes)", url: "https://docs.n8n.io/integrations" },
       { label: "n8n Docs — Code node", url: "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.code" },
-      { label: "Make Help Center — Credits & operations", url: "https://help.make.com/credits-and-operations" },
+      { label: "Make Help Center — How features use credits", url: "https://help.make.com/how-features-use-credits" },
+      { label: "Make Help Center — Credits as new billing unit in Make", url: "https://help.make.com/coming-soon-credits-as-new-billing-unit-in-make" },
       { label: "Make Help Center — Organizations (data center location)", url: "https://help.make.com/organizations" },
       { label: "Make Apps Documentation — Webhooks", url: "https://apps.make.com/gateway" },
       { label: "Make Apps Documentation — Make Code", url: "https://apps.make.com/code" },
@@ -211,14 +258,28 @@ export const guidePages: TranslatedPage[] = [
       { label: "Make Apps Documentation — Freshdesk", url: "https://apps.make.com/freshdesk" },
       { label: "Make — Jira Cloud Platform and Slack integration", url: "https://www.make.com/en/integrations/jira/slack" },
       { label: "Zapier Help Center — How is task usage measured in Zapier?", url: "https://help.zapier.com/hc/en-us/articles/8496196837261-How-is-task-usage-measured-in-Zapier" },
-      { label: "Zapier Help Center — Trigger Zap workflows from webhooks", url: "https://help.zapier.com/hc/en-us/articles/8496288690317-Trigger-Zaps-from-webhooks" },
+      { label: "Zapier Help Center — Trigger Classic Zaps from webhooks", url: "https://help.zapier.com/hc/en-us/articles/8496288690317-Trigger-Classic-Zaps-from-webhooks" },
       { label: "Zapier Help Center — Using Code by Zapier", url: "https://help.zapier.com/hc/en-us/articles/45405528551181-Using-Code-by-Zapier" },
       { label: "Zapier — Jira Service Management integrations", url: "https://zapier.com/apps/jira-service-management/integrations" },
       { label: "Zapier — Freshdesk integrations", url: "https://zapier.com/apps/freshdesk/integrations" },
-      { label: "Zapier — Zapier vs. n8n comparison", url: "https://zapier.com/blog/n8n-vs-zapier/" },
+      { label: "Zapier — Zapier vs. n8n comparison", url: "https://zapier.com/compare/zapier-vs-n8n" },
+      { label: "n8n Docs — HubSpot Trigger node", url: "https://docs.n8n.io/integrations/builtin/trigger-nodes/n8n-nodes-base.hubspottrigger" },
+      { label: "n8n Docs — Lemlist Trigger node", url: "https://docs.n8n.io/integrations/builtin/trigger-nodes/n8n-nodes-base.lemlisttrigger" },
+      { label: "Make — HubSpot CRM integration", url: "https://www.make.com/integrations/hubspotcrm" },
+      { label: "Make — Attio integration", url: "https://www.make.com/integrations/attio" },
+      { label: "Make — lemlist integration", url: "https://www.make.com/integrations/lemlist" },
+      { label: "Make Apps Documentation — HubSpot CRM", url: "https://apps.make.com/hubspotcrm" },
+      { label: "Make Apps Documentation — Attio", url: "https://apps.make.com/attio" },
+      { label: "Make Apps Documentation — Lemlist", url: "https://apps.make.com/lemlist" },
+      { label: "Make Apps Documentation — HTTP", url: "https://apps.make.com/http" },
+      { label: "Zapier — HubSpot integrations", url: "https://zapier.com/apps/hubspot/integrations" },
+      { label: "Zapier — Attio integrations", url: "https://zapier.com/apps/attio/integrations" },
+      { label: "Zapier — lemlist integrations", url: "https://zapier.com/apps/lemlist/integrations" },
+      { label: "Zapier — Webhooks by Zapier integrations", url: "https://zapier.com/apps/webhook/integrations" },
+      { label: "Attio — Zapier app", url: "https://attio.com/apps/zapier" },
     ],
-    related: ["zendesk-automation", "ticket-routing-automation", "what-is-customer-support-automation"],
-    updated: "2026-11-12",
+    related: ["migrate-zapier-make-to-n8n", "attio-vs-hubspot-automation", "zendesk-automation"],
+    updated: "2026-12-04",
   },
   {
     key: "eu-ai-act-chatbot-rules",
@@ -419,7 +480,7 @@ export const guidePages: TranslatedPage[] = [
     category: "guides",
     navLabel: "RGPD et automatisation du support",
     primaryKeyword: "RGPD et automatisation du support client",
-    title: "RGPD et automatisation du support client : guide pratique",
+    title: "RGPD et support automatisé : base légale, DPA, conservation",
     description:
       "RGPD et automatisation du support client : bases légales, minimisation, conservation et contrats de sous-traitance, appliqués aux chatbots et aux helpdesks.",
     h1: "RGPD et automatisation du support client : guide pratique",
@@ -964,5 +1025,268 @@ export const guidePages: TranslatedPage[] = [
     ],
     related: ["zendesk-automation", "ticket-routing-automation", "n8n-vs-make-vs-zapier"],
     updated: "2026-11-03",
+  },
+  {
+    key: "migrate-zapier-make-to-n8n",
+    slug: "migrer-zapier-make-vers-n8n",
+    category: "guides",
+    navLabel: "Migrer de Zapier ou Make vers n8n",
+    primaryKeyword: "migrer de Zapier ou Make vers n8n",
+    title: "Migrer de Zapier ou Make vers n8n : plan étape par étape",
+    description:
+      "Migrer de Zapier ou Make vers n8n : ce que reprennent les exports de Zaps et blueprints, étapes vers nodes, credentials, webhooks, erreurs et bascule.",
+    h1: "Comment migrer de Zapier ou Make vers n8n",
+    intro:
+      "Pour migrer de Zapier ou Make vers n8n, listez vos Zaps et vos scénarios, reconstruisez chacun d'eux dans n8n node par node, reconnectez les identifiants (credentials), faites passer les webhooks sur de nouvelles URL et faites tourner l'ancien et le nouveau en parallèle avant de désactiver les anciens. Les exports de Zapier et de Make servent de référence, car aucun des trois éditeurs ne documente de convertisseur vers n8n.",
+    keyFacts: [
+      "n8n compte des exécutions : un run d'un workflow entier, quel que soit son nombre d'étapes (en date de décembre 2026).",
+      "Zapier compte une tâche pour chaque action réussie. Les déclencheurs, les étapes Filter et Paths et les étapes Formatter ne consomment pas de tâches.",
+      "Make compte une opération pour chaque exécution de module qui traite des données ou vérifie s'il y en a de nouvelles, et facture les opérations sous forme de crédits.",
+      "Zapier exporte les Classic Zaps au format JSON sur les comptes Team et Enterprise, et Make exporte les scénarios sous forme de blueprints JSON. Aucun des deux ne transfère automatiquement les connexions aux apps.",
+      "Chaque node Webhook de n8n a une Test URL et une Production URL. Le webhook de production est enregistré quand vous publiez le workflow.",
+    ],
+    sections: [
+      {
+        heading: "Pourquoi les équipes passent de Zapier ou Make à n8n",
+        blocks: [
+          {
+            type: "p",
+            text: "Les équipes changent généralement pour trois raisons : la façon dont l'usage est facturé, l'endroit où tournent les automatisations et la quantité de code sur mesure dont elles ont besoin. En date de décembre 2026, la documentation des éditeurs définit ainsi leurs unités de facturation :",
+          },
+          {
+            type: "ul",
+            items: [
+              "Zapier compte des tâches : une pour chaque action réussie. Les déclencheurs, les étapes Filter et Paths, les apps intégrées comme Formatter, Delay et Looping, ainsi que les étapes d'action en erreur ou interrompues ne consomment pas de tâches.",
+              "Make compte des opérations et les facture sous forme de crédits. Une opération est une exécution unique d'un module pour traiter des données ou vérifier s'il y en a de nouvelles : chaque vérification planifiée d'un déclencheur par polling compte donc, même quand elle ne trouve rien.",
+              "n8n compte des exécutions : un run d'un workflow entier, quel que soit son nombre d'étapes. Seules les exécutions de production comptent dans le quota d'une offre payante. Les exécutions manuelles, les exécutions de workflows d'erreur et les interrogations qui ne trouvent aucune nouvelle donnée ne comptent pas.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Un workflow de dix étapes qui s'exécute une fois correspond à une seule exécution n8n : c'est donc sur les longs workflows qui tournent souvent que les unités diffèrent le plus. Que n8n revienne moins cher ou non dépend de votre offre : comparez à votre volume réel.",
+          },
+          {
+            type: "p",
+            text: "Les autres raisons sont le contrôle et le code. n8n s'utilise en tant que n8n Cloud, entièrement géré par n8n, ou en auto-hébergement sur votre propre infrastructure. Une instance auto-hébergée peut utiliser des modules npm externes dans le node Code et installer des community nodes non vérifiés. n8n Cloud ne permet ni l'un ni l'autre.",
+          },
+        ],
+      },
+      {
+        heading: "Peut-on importer des workflows Zapier ou Make dans n8n ?",
+        blocks: [
+          {
+            type: "p",
+            text: "Pas en une seule étape. Chaque éditeur documente un export, et n8n documente l'import de ses propres fichiers JSON de workflow, mais aucun ne décrit la conversion du format d'un autre éditeur vers le sien. En date de décembre 2026 :",
+          },
+          {
+            type: "ul",
+            items: [
+              "Zapier : les comptes Team et Enterprise peuvent exporter les Classic Zaps au format JSON sous Settings, Security and data, Data management. Zapier présente cette fonction comme un moyen de sauvegarder des Zaps et de les partager avec d'autres comptes, et il faudra peut-être reconnecter les apps après un import.",
+              "Make : « Export blueprint » dans le Scenario Builder télécharge un fichier .json contenant les modules du scénario, leurs paramètres et les valeurs mappées. Les connexions ne sont pas incluses.",
+              "n8n : les workflows sont enregistrés au format JSON. Vous pouvez les télécharger, les charger avec « Import from File » ou coller des nodes copiés sur le canevas. Pour déplacer des workflows entre instances n8n, n8n recommande son n8n CLI, qui est en Preview.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Les exports servent donc de cahier des charges pour une reconstruction qui se fait node par node. Chaque compte d'app est reconnecté dans n8n sous forme de nouveau credential.",
+          },
+        ],
+      },
+      {
+        heading: "Comment les étapes Zapier et Make correspondent-elles aux nodes n8n ?",
+        blocks: [
+          {
+            type: "table",
+            caption: "Les concepts de Zapier (Classic Zaps) et de Make dans n8n (documentation des éditeurs, vérifiée en décembre 2026)",
+            head: ["Concept", "Zapier", "Make", "n8n"],
+            rows: [
+              ["L'automatisation", "Zap", "Scénario", "Workflow"],
+              [
+                "Ce qui la déclenche",
+                "Déclencheur (trigger), instantané ou par polling",
+                "Module déclencheur, instantané ou par polling",
+                "Node déclencheur : Webhook, Schedule Trigger ou déclencheur d'app",
+              ],
+              [
+                "Unité d'usage",
+                "Tâche : chaque action réussie",
+                "Opération : chaque exécution de module, facturée en crédits",
+                "Exécution : un run du workflow entier",
+              ],
+              [
+                "Continuer seulement si une condition est remplie",
+                "Filter",
+                "Filtre sur la liaison entre deux modules",
+                "Node Filter, ou node If pour une branche vrai et une branche faux",
+              ],
+              [
+                "Branchement",
+                "Paths",
+                "Router, avec une route de secours (fallback) pour les données qu'aucune autre route ne prend",
+                "Node Switch ; node If pour deux branches",
+              ],
+              ["Remodeler les données", "Formatter by Zapier", "Fonctions intégrées", "Node Edit Fields (Set) ou node Code"],
+              [
+                "Listes d'éléments",
+                "Looping by Zapier",
+                "Iterator et Array Aggregator",
+                "Les nodes s'exécutent une fois par élément ; nodes Split Out et Aggregate",
+              ],
+              [
+                "Webhook entrant",
+                "Webhooks by Zapier : Catch Hook",
+                "App Webhooks : Custom webhook",
+                "Node Webhook, avec une Test URL et une Production URL",
+              ],
+              ["Code sur mesure", "Code by Zapier", "App Make Code", "Node Code, JavaScript ou Python"],
+            ],
+          },
+          {
+            type: "p",
+            text: "Deux différences comptent plus que les noms. n8n transmet les données sous forme de tableau d'éléments (items) et les nodes s'exécutent généralement une fois par élément : une liste qui nécessitait un Iterator ou une étape Looping n'a donc souvent besoin d'aucune boucle. La pagination dans le node HTTP Request fait partie des exceptions. Et quand un node d'app ne propose pas une opération que vous utilisiez auparavant, le node HTTP Request peut appeler l'API de l'app avec le même credential prédéfini.",
+          },
+        ],
+      },
+      {
+        heading: "Comment migrer de Zapier ou Make, étape par étape",
+        blocks: [
+          {
+            type: "p",
+            text: "Cet ordre garde les anciennes automatisations en service jusqu'à ce que les nouvelles aient traité de vrais événements.",
+          },
+          {
+            type: "ol",
+            items: [
+              "Inventaire : listez chaque Zap et chaque scénario actif avec son déclencheur, ses apps, son responsable et sa fréquence d'exécution, et conservez les exports JSON ou les blueprints comme trace. Dans Zapier, notez quels Zaps sont Classic et lesquels sont Next Gen, car l'export JSON est documenté pour les Classic Zaps. Abandonnez ce dont personne n'a besoin.",
+              "Correspondance : pour chaque étape, choisissez dans le tableau ci-dessus le déclencheur n8n, le node d'app ou le node de base (core node). Prévoyez un node HTTP Request là où aucun node ne couvre une opération.",
+              "Credentials : créez-en un dans n8n pour chaque compte connecté, depuis le bouton Create ou depuis la liste déroulante des credentials d'un node. Chaque titulaire de compte devra peut-être se reconnecter.",
+              "Webhooks : chaque node Webhook a une nouvelle URL, il faut donc rediriger chaque système émetteur. Définissez un chemin (path) fixe au lieu de celui généré aléatoirement par défaut si vous voulez des URL stables, testez avec la Test URL, puis publiez et communiquez la Production URL.",
+              "Erreurs : créez un workflow d'erreur qui commence par le node Error Trigger, par exemple pour alerter un canal Slack, et sélectionnez-le sous Error Workflow dans les paramètres de chaque workflow.",
+              "Exécution en parallèle : laissez n8n traiter les mêmes événements, mais en écrivant vers une destination de test ou un journal, pas vers vos systèmes en production, et comparez son onglet Executions avec l'historique d'exécution de l'ancien outil.",
+              "Bascule : faites pointer les webhooks et les planifications en production vers n8n, publiez, et surveillez les premières exécutions de production dans l'onglet Executions.",
+              "Désactivation : désactivez chaque ancien Zap ou scénario dès que son workflow n8n prend le relais, pour qu'aucun événement ne soit traité deux fois.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Les détails n8n à soigner : webhooks, publication et erreurs",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "URL de test et de production : le webhook de test est enregistré quand vous sélectionnez « Listen for Test Event » ou « Execute workflow », affiche les données entrantes dans l'éditeur et reste actif pendant 120 secondes. Le webhook de production est enregistré quand vous publiez, et ses données n'apparaissent que dans l'onglet Executions.",
+              "Publication : les modifications s'enregistrent automatiquement mais restent à l'état de brouillon jusqu'à ce que vous publiiez, et les exécutions de production utilisent toujours la version publiée. Un workflow lancé par un Schedule Trigger doit lui aussi être publié avant de s'exécuter.",
+              "Un webhook par app : Telegram n'autorise qu'un seul webhook par app, donc les URL de test et de production ne peuvent pas recevoir toutes les deux ses événements. n8n suggère de dépublier le workflow pendant vos tests, ou d'utiliser un bot de test distinct.",
+              "Workflows d'erreur : l'Error Trigger transmet des détails comme l'URL de l'exécution, le message d'erreur et le dernier node exécuté. Son workflow doit être publié, et il ne s'exécute que lorsqu'une exécution automatique échoue : un test manuel ne le déclenchera donc pas.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Les pièges courants en passant de Zapier ou Make à n8n",
+        blocks: [
+          {
+            type: "ul",
+            items: [
+              "Déclencheurs par polling ou instantanés : les déclencheurs par polling des Classic Zaps de Zapier vérifient toutes les 15 minutes sur Free, toutes les 2 minutes sur Professional et toutes les minutes sur Team et Enterprise. Ceux de Make suivent la planification du scénario. Dans n8n, les déclencheurs par polling comme le Gmail Trigger définissent leur propre mode d'interrogation (poll mode). Vérifiez le rythme de chaque déclencheur au lieu de supposer qu'il est repris tel quel.",
+              "Forme des données : chaque élément n8n place son contenu sous une clé json. Un champ de lignes (line items) de Zapier ou un tableau Make nécessite souvent Split Out, ou Aggregate pour regrouper à nouveau les éléments, avant que le node suivant reçoive ce qu'il attend.",
+              "Déduplication : les déclencheurs par polling de Zapier ne s'exécutent que pour les enregistrements dont le Zap n'a encore jamais vu l'ID unique. Une reconstruction sous forme de planification plus un appel API perd cette vérification si vous ne l'ajoutez pas : le node Remove Duplicates de n8n peut écarter les éléments traités lors d'exécutions précédentes.",
+              "Limites de débit : une exécution en parallèle peut doubler les appels à une même API. La documentation de n8n suggère Retry On Fail (jusqu'à cinq tentatives, espacées de 5 secondes au plus), Loop Over Items avec un node Wait, ou l'option Batching du node HTTP Request.",
+              "Fuseaux horaires : le Schedule Trigger utilise le paramètre de fuseau horaire du workflow, ou celui de l'instance si aucun n'est défini. Définissez-le sur chaque workflow migré pour qu'un traitement prévu à 9 h 00 tourne toujours à 9 h 00.",
+              "Secrets : le JSON d'un workflow n8n exporté contient les noms et les ID des credentials, et les nodes HTTP Request importés depuis cURL peuvent contenir des en-têtes d'authentification : nettoyez donc les fichiers avant de les partager. Sur une instance auto-hébergée, sauvegardez la clé de chiffrement : si vous la perdez, n8n ne peut plus déchiffrer vos credentials enregistrés. Les coffres de secrets externes (external secret stores) nécessitent l'offre Enterprise.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Faire construire tout cela",
+        blocks: [
+          {
+            type: "p",
+            text: "TascaLab migre les automatisations Zapier et Make vers n8n dans le cadre d'un projet Custom Automation ({{price:custom}}, prix fixe). Je fais l'inventaire de ce qui tourne chez vous, je reconstruis chaque Zap ou scénario dans votre propre instance n8n Cloud ou auto-hébergée, je configure les credentials, les webhooks et les alertes d'erreur, et je fais tourner l'ancien et le nouveau en parallèle avant la bascule. La plupart des mises en place prennent 1 à 3 semaines, et chaque projet comprend une documentation de base et 30 jours de support après le lancement. Vous pouvez commencer par un appel Health Check gratuit de 30 minutes.",
+          },
+          {
+            type: "p",
+            text: "Un exemple récent tiré de mon propre travail : la plateforme d'automatisation d'une équipe a annoncé sa fermeture. Plus de 20 workflows en production ont été migrés vers n8n, et tout était en service avant la date limite.",
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Peut-on importer un Zap Zapier dans n8n ?",
+        a: "Pas directement. Zapier exporte les Classic Zaps au format JSON sur les comptes Team et Enterprise, et n8n importe ses propres fichiers JSON de workflow. Aucun convertisseur entre les deux n'est documenté : le Zap est donc reconstruit node par node, avec l'export comme référence.",
+      },
+      {
+        q: "Peut-on importer un blueprint Make dans n8n ?",
+        a: "Le blueprint de Make est un fichier JSON qui contient les modules du scénario, leurs paramètres et les valeurs mappées, sans ses connexions. L'import de n8n accepte le JSON de workflow n8n : le blueprint sert donc de cahier des charges pour reconstruire le scénario, et non de fichier à importer.",
+      },
+      {
+        q: "Comment n8n décompte-t-il l'usage par rapport à Zapier et Make ?",
+        a: "En date de décembre 2026, n8n compte des exécutions : un run d'un workflow entier, quel que soit son nombre d'étapes. Zapier compte une tâche pour chaque action réussie, et Make une opération pour chaque exécution de module, facturée sous forme de crédits.",
+      },
+      {
+        q: "Pourquoi mon webhook n8n fonctionne-t-il en test mais pas en production ?",
+        a: "Chaque node Webhook a une Test URL et une Production URL. Le webhook de test reste actif pendant 120 secondes après le début de l'écoute, et le webhook de production n'est enregistré qu'au moment où vous publiez le workflow. Vérifiez que l'émetteur utilise la Production URL et que le workflow est publié.",
+      },
+      {
+        q: "Faut-il auto-héberger n8n pour migrer ?",
+        a: "Non. n8n Cloud est entièrement géré par n8n, et n8n peut aussi être auto-hébergé sur votre propre infrastructure. L'auto-hébergement compte si vous avez besoin de community nodes non vérifiés ou de modules npm externes dans le node Code, ce que n8n Cloud ne propose pas.",
+      },
+    ],
+    sources: [
+      { label: "n8n Docs — Export and import", url: "https://docs.n8n.io/workflows/export-import/" },
+      { label: "n8n Docs — Understand executions", url: "https://docs.n8n.io/workflows/executions/" },
+      { label: "n8n — Pricing", url: "https://n8n.io/pricing/" },
+      { label: "n8n Docs — Webhook node", url: "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.webhook/" },
+      { label: "n8n Docs — Webhook node: Workflow development", url: "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.webhook/workflow-development/" },
+      { label: "n8n Docs — Save and publish workflows", url: "https://docs.n8n.io/workflows/publish/" },
+      { label: "n8n Docs — Telegram Trigger node common issues", url: "https://docs.n8n.io/integrations/builtin/trigger-nodes/n8n-nodes-base.telegramtrigger/common-issues/" },
+      { label: "n8n Docs — Handle errors gracefully", url: "https://docs.n8n.io/flow-logic/error-handling/" },
+      { label: "n8n Docs — Error Trigger", url: "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.errortrigger/" },
+      { label: "n8n Docs — Create and edit credentials", url: "https://docs.n8n.io/credentials/add-edit-credentials/" },
+      { label: "n8n Docs — Set a custom encryption key", url: "https://docs.n8n.io/hosting/configuration/configuration-examples/encryption-key/" },
+      { label: "n8n Docs — Use external secret stores", url: "https://docs.n8n.io/external-secrets/" },
+      { label: "n8n Docs — Host n8n", url: "https://docs.n8n.io/hosting/" },
+      { label: "n8n Docs — Choose how to use n8n", url: "https://docs.n8n.io/choose-n8n/" },
+      { label: "n8n Docs — Code node", url: "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.code/" },
+      { label: "n8n Docs — Community nodes installation and management", url: "https://docs.n8n.io/integrations/community-nodes/installation-and-management/" },
+      { label: "n8n Docs — HTTP Request node", url: "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.httprequest/" },
+      { label: "n8n Docs — If node", url: "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.if/" },
+      { label: "n8n Docs — Switch node", url: "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.switch/" },
+      { label: "n8n Docs — Filter node", url: "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.filter/" },
+      { label: "n8n Docs — Edit Fields (Set) node", url: "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.set/" },
+      { label: "n8n Docs — Split Out node", url: "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.splitout/" },
+      { label: "n8n Docs — Aggregate node", url: "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.aggregate/" },
+      { label: "n8n Docs — Remove Duplicates node", url: "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.removeduplicates/" },
+      { label: "n8n Docs — Schedule Trigger node", url: "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.scheduletrigger/" },
+      { label: "n8n Docs — Gmail Trigger node", url: "https://docs.n8n.io/integrations/builtin/trigger-nodes/n8n-nodes-base.gmailtrigger/" },
+      { label: "n8n Docs — Loop", url: "https://docs.n8n.io/flow-logic/looping/" },
+      { label: "n8n Docs — Understand n8n's data structure", url: "https://docs.n8n.io/data/data-structure/" },
+      { label: "n8n Docs — Handle rate limits", url: "https://docs.n8n.io/integrations/builtin/rate-limits/" },
+      { label: "n8n Docs — Configure workflow settings", url: "https://docs.n8n.io/workflows/settings/" },
+      { label: "Make Help Center — Scenario blueprints", url: "https://help.make.com/blueprints" },
+      { label: "Make Help Center — Credits & operations", url: "https://help.make.com/credits-and-operations" },
+      { label: "Make Help Center — Operations", url: "https://help.make.com/operations" },
+      { label: "Make Help Center — Credits", url: "https://help.make.com/credits" },
+      { label: "Make Help Center — Types of modules", url: "https://help.make.com/types-of-modules" },
+      { label: "Make Help Center — Router", url: "https://help.make.com/router" },
+      { label: "Make Help Center — Filtering", url: "https://help.make.com/filtering" },
+      { label: "Make Help Center — Iterator", url: "https://help.make.com/iterator" },
+      { label: "Make Help Center — Functions", url: "https://help.make.com/functions" },
+      { label: "Make Apps Documentation — Webhooks", url: "https://apps.make.com/gateway" },
+      { label: "Make Apps Documentation — Make Code", url: "https://apps.make.com/code" },
+      { label: "Zapier Help Center — How is task usage measured in Zapier?", url: "https://help.zapier.com/hc/en-us/articles/8496196837261-How-is-task-usage-measured-in-Zapier" },
+      { label: "Zapier Help Center — Import and export Classic Zaps in your Team or Enterprise account", url: "https://help.zapier.com/hc/en-us/articles/8496308481933-Import-and-export-Classic-Zaps-in-your-Team-or-Enterprise-account" },
+      { label: "Zapier Help Center — How Classic Zap triggers work", url: "https://help.zapier.com/hc/en-us/articles/8496244568589-Types-of-triggers-in-Zaps" },
+      { label: "Zapier Help Center — Zapier glossary", url: "https://help.zapier.com/hc/en-us/articles/8496181725453" },
+      { label: "Zapier Help Center — Trigger Classic Zaps from webhooks", url: "https://help.zapier.com/hc/en-us/articles/8496288690317-Trigger-Zaps-from-webhooks" },
+      { label: "Zapier Help Center — Loop your Classic Zap actions", url: "https://help.zapier.com/hc/en-us/articles/8496106701453-Loop-your-Classic-Zap-actions" },
+      { label: "Zapier Help Center — Using Code by Zapier", url: "https://help.zapier.com/hc/en-us/articles/45405528551181-Using-Code-by-Zapier" },
+      { label: "Zapier Docs — What is a Zap?", url: "https://docs.zapier.com/zaps/what-is-a-zap" },
+    ],
+    related: ["n8n-vs-make-vs-zapier", "n8n-zendesk-integration", "attio-workflows-automation"],
+    updated: "2026-12-04",
   },
 ];

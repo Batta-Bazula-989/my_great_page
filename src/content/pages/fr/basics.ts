@@ -10,7 +10,7 @@ export const basicsPages: TranslatedPage[] = [
     category: "basics",
     navLabel: "Automatisation du support client",
     primaryKeyword: "qu'est-ce que l'automatisation du support client",
-    title: "Qu'est-ce que l'automatisation du support client ?",
+    title: "Automatisation du support client : définition et guide",
     description:
       "L'automatisation du support client : bots, routage, macros, réponses automatiques, minuteurs SLA et rapports, ce qui reste humain, lien avec votre helpdesk.",
     h1: "Qu'est-ce que l'automatisation du support client ?",
@@ -509,11 +509,11 @@ export const basicsPages: TranslatedPage[] = [
         ],
       },
       {
-        heading: "Rapidité : délai de première réponse et délai de résolution",
+        heading: "Comment se calculent le délai de première réponse et le délai de résolution ?",
         blocks: [
           {
             type: "p",
-            text: "Le délai de première réponse est l'écart entre la création d'un ticket et la première réponse d'un agent ; c'est ainsi que le mesure l'indicateur first reply time de Zendesk. C'est la première attente que vit le client, et c'est généralement le premier objectif que les équipes inscrivent dans une politique SLA.",
+            text: "Le délai de première réponse est l'écart entre la création d'un ticket et la première réponse d'un agent : l'heure de la première réponse moins l'heure de création du ticket. C'est ainsi que le mesure l'indicateur first reply time de Zendesk. C'est la première attente que vit le client, et c'est généralement le premier objectif que les équipes inscrivent dans une politique SLA.",
           },
           {
             type: "p",
@@ -656,7 +656,7 @@ export const basicsPages: TranslatedPage[] = [
     category: "basics",
     navLabel: "Politiques SLA expliquées",
     primaryKeyword: "politique SLA support client",
-    title: "Politiques SLA du support client expliquées",
+    title: "Politiques SLA : objectifs, chronomètre et dépassements",
     description:
       "Politiques SLA du support client : objectifs de première réponse, réponse suivante et résolution, heures ouvrées ou calendaires, pause, alertes, configuration.",
     h1: "Les politiques SLA du support client, expliquées",
@@ -928,7 +928,7 @@ export const basicsPages: TranslatedPage[] = [
         ],
       },
       {
-        heading: "Comment les éditeurs définissent et mesurent la déflexion",
+        heading: "Comment mesurer la déflexion de tickets ?",
         blocks: [
           {
             type: "p",

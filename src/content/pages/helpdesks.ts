@@ -1188,7 +1188,7 @@ export const helpdeskPages: SeoPageContent[] = [
       },
       {
         heading: "Chatbots, webhooks and the HubSpot API",
-        links: ["hubspot-zendesk-integration", "attio-vs-hubspot-automation"],
+        links: ["hubspot-zendesk-integration", "attio-vs-hubspot-automation", "ai-lead-scoring"],
         blocks: [
           {
             type: "p",

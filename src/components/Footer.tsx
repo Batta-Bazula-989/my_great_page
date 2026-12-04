@@ -7,6 +7,8 @@ import { useDict, useLocale } from "@/i18n";
 import { BLOG_PATH, localePath } from "@/i18n/config";
 import { TOOL_IDS, toolPath } from "@/tools/registry";
 import { useBooking } from "@/hooks/use-booking";
+import { sitePagePath } from "@/content/site/slugs";
+import { SERVICE_IDS } from "@/content/site/types";
 
 // Only one menu open at a time. `name` gives this natively in current browsers;
 // the toggle handler covers browsers that don't support grouped <details> yet.
@@ -32,6 +34,26 @@ const Footer = () => {
     <footer className="w-full bg-footer text-footer-foreground">
       <nav aria-label={t.footer.blogNav} className="container px-4 py-10">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-2">
+          <details name="footer-blog" onToggle={closeOtherMenus} className="group py-2">
+            <summary className={summaryClass}>
+              {t.footer.services}
+              <ChevronDown className="h-4 w-4 shrink-0 transition-transform duration-200 group-open:rotate-180" aria-hidden />
+            </summary>
+            <ul className="mt-2 space-y-2 pb-2">
+              {SERVICE_IDS.map((id, i) => (
+                <li key={id}>
+                  <Link to={sitePagePath(locale, id)} className="text-sm text-footer-foreground/70 hover:text-footer-foreground transition-colors">
+                    {t.services.items[i].title}
+                  </Link>
+                </li>
+              ))}
+              <li>
+                <Link to={sitePagePath(locale, "about")} className="text-sm text-footer-foreground/70 hover:text-footer-foreground transition-colors">
+                  {t.footer.about}
+                </Link>
+              </li>
+            </ul>
+          </details>
           {CATEGORY_IDS.map((id) => (
             <details key={id} name="footer-blog" onToggle={closeOtherMenus} className="group py-2">
               <summary className={summaryClass}>
@@ -82,6 +104,8 @@ const Footer = () => {
               </button>
             </>
           )}
+          <span aria-hidden>·</span>
+          <Link to={sitePagePath(locale, "about")} className="hover:text-footer-foreground transition-colors">{t.footer.about}</Link>
           <span aria-hidden>·</span>
           <Link to={localePath(locale, BLOG_PATH)} className="hover:text-footer-foreground transition-colors">{t.footer.allPosts}</Link>
           <span aria-hidden>·</span>

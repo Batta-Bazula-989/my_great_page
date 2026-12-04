@@ -30,10 +30,14 @@ TascaLab is a one-person business run by Roman Zakharenko. It sells fixed-price 
 
 Every call to action on the site leads to the free **Health Check**: a 30-minute call, then a written report with 2–3 concrete recommendations, the package and fixed price that fit, and the estimated monthly running costs. The site succeeds when a qualified sales or support lead books a Health Check. The Upwork profile is the secondary route, for verified reviews and for hiring through Upwork.
 
-Two supporting surfaces bring in search traffic and lead back to the Health Check:
+Supporting surfaces bring in search traffic and lead back to the Health Check:
 
-- Fact-checked blog articles (at `/blog`, formerly `/resources`) covering services, helpdesks, channels, basics, guides and compliance, and CRM automation (Attio, HubSpot)
-- Free calculators for AI support agent cost, WhatsApp Business cost and SLAs
+- Three service pages, one per buyer problem: lead automation (`/lead-automation`), CRM automation (`/crm-automation`) and support automation (`/support-automation`), each with its package, running costs, process, FAQs and the guides behind it
+- An About page (`/about`) that every byline and the founder's structured data point to
+- Fact-checked blog articles (at `/blog`, formerly `/resources`) covering services, helpdesks, channels, basics, guides and compliance, and lead and CRM automation (Attio, HubSpot, lemlist, n8n migrations)
+- Free calculators for lead scoring, AI support agent cost, WhatsApp Business cost and SLAs
+
+Service and About page text lives in `src/content/site/` (slugs in `slugs.ts`, packages and guide links in `config.ts`).
 
 ## Positioning
 

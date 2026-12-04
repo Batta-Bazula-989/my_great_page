@@ -13,6 +13,10 @@ const tools: ToolsDict = {
     title: "Gratis tools voor sales- en supportteams",
     intro: "Snelle calculators op basis van gepubliceerde prijzen en eenvoudig rekenwerk. Gratis, zonder registratie.",
     open: "Open de tool",
+    about: [
+      "Elke calculator beantwoordt één vraag die opkomt vóór een automatiseringsproject: hoe je een leadscore bouwt voor HubSpot of Attio, wat een AI-supportagent bij je volume kost vergeleken met een eenmalige bouw, wat de prijzen per bericht van Meta betekenen voor je WhatsApp-rekening, en wanneer een SLA in kantooruren verloopt.",
+      "Ze gebruiken gepubliceerde prijzen en regels van leveranciers, vermeld met hun bronnen en de datum waarop ze voor het laatst zijn gecontroleerd. Alles wordt in je browser berekend en niets van wat je invult, wordt opgeslagen. Wil je cijfers die bij je eigen situatie passen, dan eindigt de gratis Health Check met een schriftelijk rapport en een vaste prijs.",
+    ],
   },
   common: {
     freeTool: "Gratis tool · zonder registratie",
@@ -85,11 +89,21 @@ const tools: ToolsDict = {
       copyFailed: "Kopiëren is niet gelukt. Selecteer de criteria en kopieer ze handmatig.",
       tableHeads: { score: "Score", criterion: "Criterium", points: "Punten", limit: "Limiet", high: "High", medium: "Medium" },
     },
+    // Answers the search question directly, as a numbered list (shown above "How it works").
+    answer: {
+      heading: "Hoe bereken je een leadscore?",
+      text: "Een leadscore telt de punten op van de criteria waaraan een lead voldoet: fit-criteria voor wie de lead is, engagementcriteria voor wat de lead doet. Elke score wordt begrensd op een limiet, en drempels maken van het getal een band: High, Medium of Low.",
+      steps: [
+        "Zet je fit-criteria op een rij, zoals branche, bedrijfsgrootte of rol, en je engagementcriteria, zoals reacties, bezoeken of opens.",
+        "Geef elk criterium punten: pluspunten voor signalen die je wilt zien, minpunten voor signalen die je niet wilt zien.",
+        "Tel de punten op die voor een lead gelden, apart voor fit en voor engagement.",
+        "Begrens elke score op zijn limiet, zoals de lead scoring tool van HubSpot dat doet.",
+        "Maak met drempels van elke score High, Medium of Low.",
+        "Combineer de twee banden tot één label, zoals HubSpot dat doet: de letter is de fit-band (A hoog, C laag) en het cijfer de engagementband (1 hoog, 3 laag), dus een lead met een lage fit maar veel engagement is C1.",
+      ],
+      table: null,
+    },
     sections: [
-      {
-        heading: "Hoe de score wordt berekend",
-        text: "Elk criterium telt punten op of trekt ze af als het voor een lead geldt. Fit-criteria beschrijven wie de lead is, zoals branche, bedrijfsgrootte of rol; engagementcriteria beschrijven wat de lead doet, zoals reacties, bezoeken of opens. Elke score stopt bij zijn limiet, net als in de lead scoring tool van HubSpot, en de drempels maken van het getal High, Medium of Low. Het gecombineerde label volgt de conventie van HubSpot: de letter is de fit-band (A hoog, C laag) en het cijfer de engagementband (1 hoog, 3 laag), dus een lead met een lage fit maar veel engagement is C1.",
-      },
       {
         heading: "Instellen in HubSpot",
         text: "De lead scoring tool van HubSpot vereist Marketing Hub of Sales Hub Professional of Enterprise. Scorelimieten lopen van -100 tot 100 tot en met -10.000 tot 10.000, met 100 als standaardmaximum. Binnen een score kun je groepen met hun eigen limieten toevoegen, en alle groepslimieten tellen mee voor de scorelimiet. Voor engagement kan scoreverval punten elke 1, 3, 6 of 12 maanden verlagen, waarbij elke maand als 30 dagen telt.",
@@ -249,6 +263,21 @@ const tools: ToolsDict = {
     },
     notIncluded:
       "Niet inbegrepen: staffelkortingen op utility- en authenticatieberichten, berichten van Meta Business Agent, de kosten van je WhatsApp-aanbieder en belastingen. Berichten binnen een gratis entry point-venster worden niet in rekening gebracht.",
+    answer: {
+      heading: "Wat kost de WhatsApp Business API?",
+      text: "Meta rekent per afgeleverd bericht, tegen een tarief dat afhangt van de berichtcategorie en het land van de ontvanger. Sinds 1 oktober 2026 krijgt elk zakelijk telefoonnummer 1.000 gratis serviceberichten per maand; daarna kosten serviceberichten het utility-tarief van de markt. Templates worden per afgeleverd bericht in rekening gebracht.",
+      steps: [],
+      table: {
+        head: ["Berichttype", "Wat Meta rekent"],
+        rows: [
+          ["Serviceberichten (vrije antwoorden binnen het venster van 24 uur)", "1.000 gratis per zakelijk nummer per maand, daarna het utility-tarief van de markt"],
+          ["Utility-templates", "Per afgeleverd bericht tegen het utility-tarief, ook binnen het klantenservicevenster"],
+          ["Marketingtemplates", "Per afgeleverd bericht tegen het marketingtarief"],
+          ["Authenticatietemplates", "Per afgeleverd bericht tegen het authenticatietarief"],
+          ["Berichten van Meta Business Agent", "Per token: $ 2,00 per miljoen tokens"],
+        ],
+      },
+    },
     sections: [
       {
         heading: "Wat er op 1 oktober 2026 veranderde",
@@ -319,6 +348,18 @@ const tools: ToolsDict = {
       invalid: "Controleer de tijden en de kantooruren.",
       duration: "{h} u {m} min",
       days: "{d} d {h} u {m} min",
+    },
+    answer: {
+      heading: "Hoe bereken je een SLA in kantooruren?",
+      text: "Tel alleen de tijd binnen je kantooruren op werkdagen. Komt een ticket buiten die uren binnen, dan start de klok zodra de volgende werkdag begint, en de SLA verloopt zodra de getelde tijd het doel bereikt.",
+      steps: [
+        "Noteer wanneer het ticket binnenkwam en wat het SLA-doel is, bijvoorbeeld 4 kantooruren.",
+        "Kwam het ticket buiten kantooruren, op een niet-werkdag of op een feestdag binnen, laat de klok dan starten zodra de volgende werkdag begint.",
+        "Tel alleen de tijd binnen kantooruren en sla avonden, niet-werkdagen en feestdagen over.",
+        "Het moment waarop de getelde tijd het doel bereikt, is de deadline.",
+        "Wil je een eerste antwoord controleren, tel dan de tijd in kantooruren tussen de binnenkomst van het ticket en het antwoord, en vergelijk die met het doel.",
+      ],
+      table: null,
     },
     sections: [
       {

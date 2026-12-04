@@ -509,11 +509,11 @@ export const basicsPages: TranslatedPage[] = [
         ],
       },
       {
-        heading: "Snelheid: eerste reactietijd en oplossingstijd",
+        heading: "Hoe bereken je de eerste reactietijd en de oplossingstijd?",
         blocks: [
           {
             type: "p",
-            text: "De eerste reactietijd is de tijd tussen het aanmaken van een ticket en het eerste antwoord van een agent; zo meet de metric first reply time van Zendesk het. Het is de eerste wachttijd die een klant ervaart, en meestal het eerste doel dat teams in een SLA-beleid opnemen.",
+            text: "De eerste reactietijd is de tijd tussen het aanmaken van een ticket en het eerste antwoord van een agent: het tijdstip van het eerste antwoord min het tijdstip waarop het ticket is aangemaakt. Zo meet de metric first reply time van Zendesk het. Het is de eerste wachttijd die een klant ervaart, en meestal het eerste doel dat teams in een SLA-beleid opnemen.",
           },
           {
             type: "p",
@@ -656,7 +656,7 @@ export const basicsPages: TranslatedPage[] = [
     category: "basics",
     navLabel: "SLA-beleid uitgelegd",
     primaryKeyword: "SLA-beleid klantenservice",
-    title: "SLA-beleid in de klantenservice, uitgelegd",
+    title: "SLA-beleid klantenservice: doelen, klokken, overschrijdingen",
     description:
       "SLA-beleid in de klantenservice: doelen voor eerste antwoord, volgend antwoord en oplossing, kantooruren vs. kalenderuren, pauzeren, alerts en helpdeskopzet.",
     h1: "SLA-beleid in de klantenservice, uitgelegd",
@@ -928,7 +928,7 @@ export const basicsPages: TranslatedPage[] = [
         ],
       },
       {
-        heading: "Hoe leveranciers deflection definiëren en meten",
+        heading: "Hoe meet je ticket deflection?",
         blocks: [
           {
             type: "p",

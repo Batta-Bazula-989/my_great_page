@@ -12,6 +12,12 @@ import { dictionaries } from "./i18n/all";
 import { CURRENCY, PACKAGES, formatMoney } from "./lib/pricing";
 import { TOOL_IDS, TOOL_UPDATED, toolPath, toolsPath, type ToolId } from "./tools/registry";
 import { BLOG_PATH, DEFAULT_LOCALE, LOCALES, localeInfo, localePath } from "./i18n/config";
+import { sitePagesByLocale } from "./content/site/all";
+import { sitePagesFile } from "./content/site";
+import { SERVICE_CONFIG } from "./content/site/config";
+import { SITE_PAGE_IDS, sitePagePath, type SitePageId } from "./content/site/slugs";
+import type { ServiceId } from "./content/site/types";
+import { withPrices } from "./content/prices";
 
 export { contentProblems } from "./content/validate";
 
@@ -41,13 +47,15 @@ const withXDefault = (alternates: { hreflang: string; href: string }[]) => {
 };
 
 const business = { "@type": "ProfessionalService", "@id": `${SITE_URL}/#business`, name: "TascaLab", url: `${SITE_URL}/` };
-const author = { "@type": "Person", "@id": `${SITE_URL}/#founder`, name: "Roman Zakharenko", url: `${SITE_URL}/#why-me` };
+// The founder's page is the About page; every byline and author reference points there.
+const author = { "@type": "Person", "@id": `${SITE_URL}/#founder`, name: "Roman Zakharenko", url: `${SITE_URL}${sitePagePath(DEFAULT_LOCALE, "about")}` };
 
 // The founder in full, on every homepage: who writes the articles and builds the work.
 const founder = (locale: Locale) => ({
   "@context": "https://schema.org",
   ...author,
   jobTitle: dictionaries[locale].whyMe.role,
+  description: sitePagesByLocale[locale].about.description,
   worksFor: { "@id": business["@id"] },
   knowsAbout: [
     "Lead automation",
@@ -231,6 +239,83 @@ const toolJsonLd = (locale: Locale, id: ToolId): object[] => {
   ];
 };
 
+// A service page: the Service with its packages as offers, its breadcrumb and its FAQs.
+const serviceJsonLd = (locale: Locale, id: ServiceId): object[] => {
+  const t = dictionaries[locale];
+  const content = withPrices(sitePagesByLocale[locale].services[id], locale);
+  const path = sitePagePath(locale, id);
+  const priceCurrency = CURRENCY[locale];
+  return [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "@id": `${url(path)}#service`,
+      name: content.h1,
+      serviceType: content.navLabel,
+      description: content.description,
+      url: url(path),
+      provider: { "@id": business["@id"] },
+      areaServed: "Worldwide",
+      offers: SERVICE_CONFIG[id].packages.map((pkgId) => {
+        const index = PACKAGES.findIndex((p) => p.id === pkgId);
+        const pkg = PACKAGES[index];
+        const amount = pkg.prices[priceCurrency];
+        return {
+          "@type": "Offer",
+          name: t.pricing.plans[index].name,
+          description: t.pricing.plans[index].description,
+          ...(pkg.isMinimum
+            ? { priceSpecification: { "@type": "PriceSpecification", priceCurrency, minPrice: amount } }
+            : { price: amount, priceCurrency }),
+        };
+      }),
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: t.seo.home, item: url(localePath(locale)) },
+        { "@type": "ListItem", position: 2, name: content.navLabel, item: url(path) },
+      ],
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      inLanguage: locale,
+      mainEntity: content.faqs.map((f) => ({
+        "@type": "Question",
+        name: f.q,
+        acceptedAnswer: { "@type": "Answer", text: f.a },
+      })),
+    },
+  ];
+};
+
+// The About page: a profile page about the founder.
+const aboutJsonLd = (locale: Locale): object[] => {
+  const t = dictionaries[locale];
+  const content = sitePagesByLocale[locale].about;
+  const path = sitePagePath(locale, "about");
+  return [
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      url: url(path),
+      name: content.title,
+      inLanguage: locale,
+      mainEntity: { ...founder(locale), "@context": undefined },
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: t.seo.home, item: url(localePath(locale)) },
+        { "@type": "ListItem", position: 2, name: content.navLabel, item: url(path) },
+      ],
+    },
+  ];
+};
+
 const latest = (locale: Locale) => pagesByLocale[locale].map((p) => p.updated).sort().at(-1);
 
 export const routes: PrerenderRoute[] = LOCALES.flatMap(({ code: locale }) => {
@@ -341,7 +426,25 @@ export const routes: PrerenderRoute[] = LOCALES.flatMap(({ code: locale }) => {
     alternates: withXDefault(LOCALES.map((l) => ({ hreflang: l.code, href: url(toolPath(l.code, id)) }))),
   }));
 
-  return [home, blog, toolsHub, ...tools, ...pages];
+  const sitePageRoutes: PrerenderRoute[] = SITE_PAGE_IDS.map((id: SitePageId) => {
+    const content = id === "about" ? sitePagesByLocale[locale].about : sitePagesByLocale[locale].services[id];
+    const path = sitePagePath(locale, id);
+    return {
+      ...base,
+      path,
+      file: fileFor(locale, `${path.split("/").at(-1)}.html`),
+      title: content.title,
+      description: content.description,
+      ogType: "website",
+      changefreq: "monthly",
+      priority: id === "about" ? "0.6" : "0.9",
+      modules: [...modulesFor(path), sitePagesFile(locale)],
+      jsonLd: id === "about" ? aboutJsonLd(locale) : serviceJsonLd(locale, id),
+      alternates: withXDefault(LOCALES.map((l) => ({ hreflang: l.code, href: url(sitePagePath(l.code, id)) }))),
+    };
+  });
+
+  return [home, ...sitePageRoutes, blog, toolsHub, ...tools, ...pages];
 });
 
 // Privacy and Terms are English only; pre-rendering them gives each its own canonical URL and title.
@@ -349,7 +452,7 @@ for (const [path, title, description] of [
   [
     "/privacy",
     "Privacy Policy | TascaLab",
-    "TascaLab privacy policy: what personal information the website and booking form collect, how it is used and disclosed, and who to contact about it.",
+    "How TascaLab handles personal data: the booking form, cookies and analytics, the services that process it, how long it is kept and your GDPR rights.",
   ],
   [
     "/terms",

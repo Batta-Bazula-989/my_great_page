@@ -43,6 +43,7 @@ const en = {
     situationLabel: "Situation",
     changeLabel: "What changed",
     resultLabel: "Result",
+    guide: "Read the guide",
     cases: [
       {
         title: "Outreach reply handling",
@@ -69,6 +70,8 @@ const en = {
   services: {
     eyebrow: "What I Do",
     title: "Lead, CRM and support automation services",
+    details: "What's included and what it costs",
+    guides: "Guides",
     items: [
       {
         title: "Lead automation",
@@ -83,7 +86,7 @@ const en = {
       {
         title: "Support automation",
         description:
-          "Chat and voice bots, ticket routing and categorization, automated reporting — all connected to your helpdesk (Zendesk, Freshdesk, Jira).",
+          "Customer support automation for your helpdesk (Zendesk, Freshdesk, Jira): chat and voice bots, ticket routing and categorization, and automated reporting.",
       },
     ],
   },
@@ -137,6 +140,7 @@ const en = {
     eyebrow: "Why Work With Me",
     title: "Built and supported by one person",
     role: "AI Automation Specialist",
+    more: "More about me",
     items: [
       {
         title: "I've done the work by hand",
@@ -381,6 +385,15 @@ const en = {
     upworkReviews: "Upwork Reviews",
     privacy: "Privacy Policy",
     terms: "Terms of Service",
+    services: "Services",
+    about: "About me",
+  },
+  // About page and service pages (their text is in src/content/site/)
+  site: {
+    packagesTitle: "Package and price",
+    guidesTitle: "Guides for this work",
+    otherServices: "Other services",
+    servicesTitle: "Services and prices",
   },
   categories: {
     services: { label: "Services", blurb: "What gets built: bots, routing and reporting." },

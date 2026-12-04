@@ -5,6 +5,8 @@ import { loadDictionary } from "@/i18n";
 import { BLOG_PATH, DEFAULT_LOCALE, localeFromPath } from "@/i18n/config";
 import { loadPageIndex } from "@/content";
 import { loadSeoPage } from "@/content/load";
+import { loadSitePages } from "@/content/site";
+import { sitePageBySlug } from "@/content/site/slugs";
 import type { Locale } from "@/content/types";
 import { TOOL_SLUGS } from "@/tools/registry";
 import { lazyPage } from "@/lib/lazy-page";
@@ -17,6 +19,8 @@ export const pages = {
   ToolPage: lazyPage(() => import("./pages/ToolPage")),
   Privacy: lazyPage(() => import("./pages/Privacy")),
   Terms: lazyPage(() => import("./pages/Terms")),
+  About: lazyPage(() => import("./pages/About")),
+  ServicePage: lazyPage(() => import("./pages/ServicePage")),
 };
 export type PageName = keyof typeof pages;
 
@@ -29,11 +33,13 @@ export const PAGE_FILES: Record<PageName, string> = {
   ToolPage: "src/pages/ToolPage.tsx",
   Privacy: "src/pages/Privacy.tsx",
   Terms: "src/pages/Terms.tsx",
+  About: "src/pages/About.tsx",
+  ServicePage: "src/pages/ServicePage.tsx",
 };
 
 // Which page component a URL shows, mirroring AppRoutes (routes.tsx). A single unknown segment counts as an
 // article; SeoPage itself shows the 404 page when no article has that slug.
-export const routeFor = (pathname: string): { page?: PageName; locale: Locale; article?: string } => {
+export const routeFor = (pathname: string): { page?: PageName; locale: Locale; article?: string; site?: boolean } => {
   const locale = localeFromPath(pathname);
   if (pathname === "/privacy") return { page: "Privacy", locale };
   if (pathname === "/terms") return { page: "Terms", locale };
@@ -44,6 +50,8 @@ export const routeFor = (pathname: string): { page?: PageName; locale: Locale; a
   if (first === BLOG_PATH && second === undefined) return { page: "Blog", locale };
   if (first === TOOL_SLUGS[locale].hub) return { page: second === undefined ? "ToolsHub" : "ToolPage", locale };
   if (second !== undefined) return { locale };
+  const site = sitePageBySlug(locale, first);
+  if (site) return { page: site === "about" ? "About" : "ServicePage", locale, site: true };
   return { page: "SeoPage", locale, article: first };
 };
 
@@ -55,5 +63,6 @@ export const preloadRoute = (pathname: string) => {
     loadPageIndex(route.locale),
     route.page && pages[route.page].preload(),
     route.article && loadSeoPage(route.locale, route.article),
+    route.site && loadSitePages(route.locale),
   ]);
 };

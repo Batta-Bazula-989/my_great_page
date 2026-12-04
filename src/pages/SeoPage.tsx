@@ -5,32 +5,20 @@ import Footer from "@/components/Footer";
 import NotFound from "@/pages/NotFound";
 import ContentBlock from "@/components/seo/ContentBlock";
 import HandoffPanel from "@/components/seo/HandoffPanel";
-import ReadNext, { type ReadNextLink } from "@/components/seo/ReadNext";
+import ReadNext from "@/components/seo/ReadNext";
+import { useResolveLinks } from "@/components/seo/useResolveLink";
 import { TableOfContents, TableOfContentsDisclosure, type TocEntry } from "@/components/seo/TableOfContents";
 import { splitHelpSection } from "@/components/seo/helpSection";
 import { MEASURE } from "@/components/seo/measure";
 import { useActiveSection } from "@/components/seo/useActiveSection";
-import { getPageSummary, headingId, pageByKey } from "@/content";
+import { getPageSummary, headingId } from "@/content";
 import { useSeoPage } from "@/content/load";
-import type { Locale } from "@/content/types";
 import { usePageMeta } from "@/hooks/use-page-meta";
 import { useDict, useLocale } from "@/i18n";
 import { BLOG_PATH, localeInfo, localePath } from "@/i18n/config";
 import { formatDate } from "@/lib/blog";
-import { TOOL_IDS, toolPath, type ToolId } from "@/tools/registry";
-
-// A recommended link: another article (by English slug) or a calculator ("tool:<id>").
-const useResolveLink = (locale: Locale) => {
-  const t = useDict();
-  return (link: string): ReadNextLink | undefined => {
-    if (link.startsWith("tool:")) {
-      const id = link.slice(5) as ToolId;
-      return TOOL_IDS.includes(id) ? { to: toolPath(locale, id), title: t.tools[id].h1, meta: t.tools.common.freeTool } : undefined;
-    }
-    const target = pageByKey(locale, link);
-    return target ? { to: localePath(locale, target.slug), title: target.h1, meta: t.categories[target.category].label } : undefined;
-  };
-};
+import { serviceForPage } from "@/content/site/config";
+import { sitePagePath } from "@/content/site/slugs";
 
 const SeoPage = () => {
   const { slug } = useParams();
@@ -38,7 +26,7 @@ const SeoPage = () => {
   const t = useDict();
   const summary = getPageSummary(locale, slug);
   const page = useSeoPage(locale, slug);
-  const resolveLink = useResolveLink(locale);
+  const resolveLinks = useResolveLinks(locale);
 
   // Content sections, then the help section as the handoff panel, then the FAQ (see helpSection.ts).
   const { body, help } = splitHelpSection(page?.sections ?? []);
@@ -59,11 +47,7 @@ const SeoPage = () => {
 
   // Related articles first, then the links each section used to carry, once each.
   const self = localePath(locale, page.slug);
-  const readNext: ReadNextLink[] = [];
-  for (const key of [...page.related, ...Object.values(summary.sectionLinks).flat()]) {
-    const link = resolveLink(key);
-    if (link && link.to !== self && !readNext.some((l) => l.to === link.to)) readNext.push(link);
-  }
+  const readNext = resolveLinks([...page.related, ...Object.values(summary.sectionLinks).flat()]).filter((l) => l.to !== self);
 
   return (
     <>
@@ -92,7 +76,11 @@ const SeoPage = () => {
                   <span className="section-eyebrow">{category}</span>
                   <h1 className="text-3xl md:text-5xl font-bold font-display leading-tight tracking-tight">{page.h1}</h1>
                   <p className="mt-3 text-sm text-muted-foreground">
-                    {t.seo.byline} · {t.seo.factsChecked}{" "}
+                    <Link to={sitePagePath(locale, "about")} rel="author" className="underline-offset-4 hover:text-primary hover:underline">
+                      {t.seo.byline}
+                    </Link>
+                    {" · "}
+                    {t.seo.factsChecked}{" "}
                     <time dateTime={page.updated}>{formatDate(page.updated, localeInfo(locale).dateLocale)}</time>
                     {" · "}
                     {t.blog.minRead.replace("{n}", String(summary.minutes))}
@@ -133,7 +121,7 @@ const SeoPage = () => {
                     </section>
                   ))}
 
-                  <HandoffPanel heading={handoff.heading} blocks={handoff.blocks} />
+                  <HandoffPanel heading={handoff.heading} blocks={handoff.blocks} service={serviceForPage(page.key, page.category)} />
 
                   <section aria-labelledby="faq">
                     <h2 id="faq" className="scroll-mt-6 font-display text-2xl md:text-3xl font-bold tracking-tight mb-5">

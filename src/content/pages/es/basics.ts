@@ -10,7 +10,7 @@ export const basicsPages: TranslatedPage[] = [
     category: "basics",
     navLabel: "Qué es automatizar el soporte",
     primaryKeyword: "qué es la automatización de la atención al cliente",
-    title: "¿Qué es la automatización de la atención al cliente?",
+    title: "¿Qué es la automatización de atención al cliente? Guía clara",
     description:
       "Qué es automatizar la atención al cliente: bots, enrutamiento, macros, autorrespuestas, SLA e informes, qué dejar en manos humanas y cómo encaja en tu helpdesk.",
     h1: "¿Qué es la automatización de la atención al cliente?",
@@ -509,11 +509,11 @@ export const basicsPages: TranslatedPage[] = [
         ],
       },
       {
-        heading: "Velocidad: tiempo de primera respuesta y tiempo de resolución",
+        heading: "¿Cómo se calculan el tiempo de primera respuesta y el tiempo de resolución?",
         blocks: [
           {
             type: "p",
-            text: "El tiempo de primera respuesta es el intervalo entre la creación de un ticket y la primera respuesta de un agente, que es como lo mide la métrica de tiempo de primera respuesta de Zendesk. Es la primera espera que vive el cliente, y suele ser el primer objetivo que los equipos incluyen en una política de SLA.",
+            text: "El tiempo de primera respuesta es el intervalo entre la creación de un ticket y la primera respuesta de un agente: la hora de la primera respuesta menos la hora en que se creó el ticket. Así lo mide la métrica de tiempo de primera respuesta de Zendesk. Es la primera espera que vive el cliente, y suele ser el primer objetivo que los equipos incluyen en una política de SLA.",
           },
           {
             type: "p",
@@ -656,7 +656,7 @@ export const basicsPages: TranslatedPage[] = [
     category: "basics",
     navLabel: "Políticas de SLA explicadas",
     primaryKeyword: "políticas de SLA en atención al cliente",
-    title: "Políticas de SLA en atención al cliente, explicadas",
+    title: "Políticas SLA en soporte: objetivos, reloj e incumplimientos",
     description:
       "Políticas de SLA en atención al cliente: objetivos de primera y siguiente respuesta y de resolución, horario laboral o natural, pausas, avisos y configuración.",
     h1: "Políticas de SLA en atención al cliente, explicadas",
@@ -928,7 +928,7 @@ export const basicsPages: TranslatedPage[] = [
         ],
       },
       {
-        heading: "Cómo definen y miden la deflexión los proveedores",
+        heading: "¿Cómo se mide la deflexión de tickets?",
         blocks: [
           {
             type: "p",

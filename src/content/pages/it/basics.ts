@@ -509,11 +509,11 @@ export const basicsPages: TranslatedPage[] = [
         ],
       },
       {
-        heading: "Velocità: tempo di prima risposta e tempo di risoluzione",
+        heading: "Come si calcolano il tempo di prima risposta e il tempo di risoluzione?",
         blocks: [
           {
             type: "p",
-            text: "Il tempo di prima risposta è l'intervallo tra la creazione di un ticket e la prima risposta di un agente, che è il modo in cui lo misura la metrica first reply time di Zendesk. È la prima attesa che il cliente vive ed è di solito il primo obiettivo che i team inseriscono in una policy SLA.",
+            text: "Il tempo di prima risposta è l'intervallo tra la creazione di un ticket e la prima risposta di un agente: l'ora della prima risposta meno l'ora di creazione del ticket. È così che lo misura la metrica first reply time di Zendesk. È la prima attesa che il cliente vive ed è di solito il primo obiettivo che i team inseriscono in una policy SLA.",
           },
           {
             type: "p",
@@ -656,7 +656,7 @@ export const basicsPages: TranslatedPage[] = [
     category: "basics",
     navLabel: "Le policy SLA spiegate",
     primaryKeyword: "policy SLA nell'assistenza clienti",
-    title: "Policy SLA nell'assistenza clienti, spiegate",
+    title: "Policy SLA nell'assistenza: obiettivi, timer e violazioni",
     description:
       "Policy SLA nell'assistenza: obiettivi di prima risposta, risposta successiva e risoluzione, ore lavorative o di calendario, pause, avvisi e setup nell'helpdesk.",
     h1: "Le policy SLA nell'assistenza clienti, spiegate",
@@ -928,7 +928,7 @@ export const basicsPages: TranslatedPage[] = [
         ],
       },
       {
-        heading: "Come i fornitori definiscono e misurano la deflection",
+        heading: "Come si misura la ticket deflection?",
         blocks: [
           {
             type: "p",

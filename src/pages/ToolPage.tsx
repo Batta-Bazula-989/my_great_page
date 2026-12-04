@@ -13,6 +13,8 @@ import { usePageMeta } from "@/hooks/use-page-meta";
 import { useDict, useLocale } from "@/i18n";
 import { localePath } from "@/i18n/config";
 import { TOOL_ICONS, TOOL_IDS, TOOL_SOURCES, toolBySlug, toolPath, toolsPath, type ToolId } from "@/tools/registry";
+import { SERVICE_FOR_TOOL } from "@/content/site/config";
+import { sitePagePath } from "@/content/site/slugs";
 
 const CALCULATORS: Record<ToolId, () => JSX.Element> = {
   leadScore: LeadScoreCalculator,
@@ -36,6 +38,7 @@ const ToolPage = () => {
   if (!id || !tool) return <NotFound />;
 
   const Calculator = CALCULATORS[id];
+  const answer = "answer" in tool ? tool.answer : undefined;
   const Icon = TOOL_ICONS[id];
   const others = TOOL_IDS.filter((other) => other !== id);
 
@@ -80,6 +83,49 @@ const ToolPage = () => {
           </section>
 
           <div className="max-w-3xl mx-auto mt-16 space-y-12">
+            {answer && (
+              // The direct answer to the question people search for, as a list or table a search engine can quote
+              <section aria-labelledby="answer">
+                <h2 id="answer" className="font-display text-2xl md:text-3xl font-bold tracking-tight mb-5">
+                  {answer.heading}
+                </h2>
+                <p className="text-foreground/80 leading-relaxed text-pretty">{answer.text}</p>
+                {answer.steps.length > 0 && (
+                  <ol className="mt-4 space-y-2 pl-5 list-decimal text-foreground/80 leading-relaxed marker:text-primary">
+                    {answer.steps.map((step) => (
+                      <li key={step}>{step}</li>
+                    ))}
+                  </ol>
+                )}
+                {answer.table && (
+                  <div className="mt-5 glass rounded-2xl overflow-x-auto">
+                    <table className="w-full min-w-[480px] text-sm text-left">
+                      <thead>
+                        <tr className="border-b border-border">
+                          {answer.table.head.map((cell) => (
+                            <th key={cell} scope="col" className="px-4 py-3 font-semibold text-foreground">
+                              {cell}
+                            </th>
+                          ))}
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {answer.table.rows.map((row) => (
+                          <tr key={row[0]} className="border-b border-border/60 last:border-0 align-top">
+                            {row.map((cell, j) => (
+                              <td key={j} className={`px-4 py-3 ${j === 0 ? "font-medium text-foreground" : "text-foreground/75"}`}>
+                                {cell}
+                              </td>
+                            ))}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                )}
+              </section>
+            )}
+
             <section aria-labelledby="how-it-works">
               <h2 id="how-it-works" className="font-display text-2xl md:text-3xl font-bold tracking-tight mb-5">
                 {d.tools.common.howItWorks}
@@ -123,7 +169,7 @@ const ToolPage = () => {
               </BookingButton>
               <div>
                 <Link
-                  to={`${localePath(locale)}#pricing`}
+                  to={sitePagePath(locale, SERVICE_FOR_TOOL[id])}
                   className="group mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-primary underline-offset-4 hover:underline"
                 >
                   {d.seo.ctaPackages}

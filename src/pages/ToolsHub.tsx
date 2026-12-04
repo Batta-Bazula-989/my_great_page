@@ -40,6 +40,12 @@ const ToolsHub = () => {
               );
             })}
           </div>
+
+          <div className="max-w-3xl mx-auto mt-12 space-y-4 text-foreground/80 leading-relaxed text-pretty">
+            {t.hub.about.map((paragraph) => (
+              <p key={paragraph}>{paragraph}</p>
+            ))}
+          </div>
         </div>
       </main>
       <Footer />

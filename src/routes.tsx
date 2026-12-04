@@ -6,9 +6,11 @@ import { LocaleContext } from "@/i18n";
 import { BLOG_PATH, DEFAULT_LOCALE, LOCALES } from "@/i18n/config";
 import type { Locale } from "@/content/types";
 import { TOOL_SLUGS } from "@/tools/registry";
+import { SITE_SLUGS } from "@/content/site/slugs";
+import { SERVICE_IDS } from "@/content/site/types";
 import { pages } from "./route-loading";
 
-const { Index, Blog, SeoPage, ToolsHub, ToolPage, Privacy, Terms } = pages;
+const { Index, Blog, SeoPage, ToolsHub, ToolPage, Privacy, Terms, About, ServicePage } = pages;
 
 const LocaleLayout = ({ locale }: { locale: Locale }) => {
   useEffect(() => {
@@ -35,6 +37,10 @@ export const AppRoutes = () => (
         <Route path={BLOG_PATH} element={<Blog />} />
         <Route path={TOOL_SLUGS[code].hub} element={<ToolsHub />} />
         <Route path={`${TOOL_SLUGS[code].hub}/:toolSlug`} element={<ToolPage />} />
+        <Route path={SITE_SLUGS[code].about} element={<About />} />
+        {SERVICE_IDS.map((id) => (
+          <Route key={id} path={SITE_SLUGS[code][id]} element={<ServicePage />} />
+        ))}
         <Route path=":slug" element={<SeoPage />} />
       </Route>
     ))}

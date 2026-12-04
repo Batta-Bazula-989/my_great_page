@@ -40,6 +40,7 @@ const it: Dictionary = {
     situationLabel: "Situazione",
     changeLabel: "Cosa è cambiato",
     resultLabel: "Risultato",
+    guide: "Leggi la guida",
     cases: [
       {
         title: "Gestione delle risposte all'outreach",
@@ -66,6 +67,8 @@ const it: Dictionary = {
   services: {
     eyebrow: "Cosa faccio",
     title: "Servizi di automazione di lead, CRM e assistenza",
+    details: "Cosa include e quanto costa",
+    guides: "Guide",
     items: [
       {
         title: "Automazione dei lead",
@@ -80,7 +83,7 @@ const it: Dictionary = {
       {
         title: "Automazione dell'assistenza",
         description:
-          "Bot di chat e vocali, smistamento e categorizzazione dei ticket, report automatici, tutto collegato al tuo helpdesk (Zendesk, Freshdesk, Jira).",
+          "Automazione dell'assistenza clienti per il tuo helpdesk (Zendesk, Freshdesk, Jira): bot di chat e vocali, smistamento e categorizzazione dei ticket e report automatici.",
       },
     ],
   },
@@ -134,6 +137,7 @@ const it: Dictionary = {
     eyebrow: "Perché lavorare con me",
     title: "Realizzato e seguito da una sola persona",
     role: "Specialista in automazione AI",
+    more: "Di più su di me",
     items: [
       {
         title: "Ho fatto questo lavoro a mano",
@@ -378,6 +382,15 @@ const it: Dictionary = {
     upworkReviews: "Recensioni su Upwork",
     privacy: "Informativa sulla privacy",
     terms: "Termini di servizio",
+    services: "Servizi",
+    about: "Chi sono",
+  },
+  // About page and service pages (their text is in src/content/site/)
+  site: {
+    packagesTitle: "Pacchetto e prezzo",
+    guidesTitle: "Guide su questo lavoro",
+    otherServices: "Altri servizi",
+    servicesTitle: "Servizi e prezzi",
   },
   categories: {
     services: { label: "Servizi", blurb: "Cosa si realizza: bot, smistamento e report." },

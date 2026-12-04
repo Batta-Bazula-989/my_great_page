@@ -300,6 +300,16 @@
    "pl": "integracja-n8n-zendesk",
    "sv": "n8n-zendesk-integration-guide"
   },
+  "migrate-zapier-make-to-n8n": {
+   "en": "migrate-zapier-make-to-n8n",
+   "de": "zapier-make-zu-n8n-migrieren",
+   "fr": "migrer-zapier-make-vers-n8n",
+   "es": "migrar-zapier-make-a-n8n",
+   "it": "migrazione-zapier-make-n8n",
+   "nl": "zapier-make-naar-n8n-migreren",
+   "pl": "migracja-zapier-make-do-n8n",
+   "sv": "migrera-zapier-make-till-n8n"
+  },
   "attio-workflows-automation": {
    "en": "attio-workflows-automation",
    "de": "attio-workflows-automatisierung",
@@ -349,6 +359,16 @@
    "nl": "websitebezoekers-identificeren",
    "pl": "identyfikacja-odwiedzajacych-strone",
    "sv": "identifiera-webbplatsbesokare"
+  },
+  "lemlist-hubspot-attio-reply-sync": {
+   "en": "lemlist-hubspot-attio-reply-sync",
+   "de": "lemlist-hubspot-attio-integration",
+   "fr": "integration-lemlist-hubspot-attio",
+   "es": "integracion-lemlist-hubspot-attio",
+   "it": "integrazione-lemlist-hubspot-attio",
+   "nl": "lemlist-hubspot-attio-koppeling",
+   "pl": "integracja-lemlist-hubspot-attio",
+   "sv": "lemlist-hubspot-integration-attio-svar"
   }
  },
  "tools": {
