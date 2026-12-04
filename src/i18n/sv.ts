@@ -27,7 +27,7 @@ const sv: Dictionary = {
     titleHighlight: "för små B2B-team",
     titleAfter: "",
     sectors: "Det mesta av mitt arbete är med B2B-säljteam, e-handel och fulfilmentverksamheter.",
-    intro: "Jag heter Roman. Jag bygger dem själv, till ett fast pris från {price} som betalas en gång.",
+    intro: "Jag bygger varje automation själv. Fast pris från {price}, betalas en gång.",
     callNote: "Kostnadsfri Health Check: ett samtal på 30 minuter med mig, sedan en skriftlig rapport.",
     ctaBook: "Boka kostnadsfri Health Check",
     ctaUpwork: "Omdömen på Upwork",

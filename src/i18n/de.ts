@@ -27,7 +27,7 @@ const de: Dictionary = {
     titleHighlight: "für kleine B2B-Teams",
     titleAfter: "",
     sectors: "Die meisten meiner Projekte entstehen für B2B-Vertriebsteams, E-Commerce und Fulfillment.",
-    intro: "Ich bin Roman. Ich baue sie selbst, zum Festpreis ab {price}, einmal bezahlt.",
+    intro: "Ich baue jede Automatisierung selbst. Festpreis ab {price}, einmal bezahlt.",
     callNote: "Kostenloser Health Check: ein 30-minütiges Gespräch mit mir, danach ein schriftlicher Bericht.",
     ctaBook: "Kostenlosen Health Check buchen",
     ctaUpwork: "Bewertungen auf Upwork",

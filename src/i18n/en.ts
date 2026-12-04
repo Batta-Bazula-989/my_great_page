@@ -30,7 +30,7 @@ const en = {
     titleAfter: "",
     sectors: "Most of my work is with B2B sales teams, ecommerce and fulfilment operations.",
     // {price} is the lowest package price in the visitor's currency, e.g. "$400".
-    intro: "I'm Roman. I build them myself, at a fixed price from {price}, paid once.",
+    intro: "I build each automation myself. Fixed price from {price}, paid once.",
     callNote: "Free Health Check: a 30-minute call with me, then a written report.",
     ctaBook: "Book a Free Health Check",
     ctaUpwork: "Reviews on Upwork",

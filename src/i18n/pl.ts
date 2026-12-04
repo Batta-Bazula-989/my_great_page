@@ -27,7 +27,7 @@ const pl: Dictionary = {
     titleHighlight: "dla małych zespołów B2B",
     titleAfter: "",
     sectors: "Najczęściej pracuję z zespołami sprzedaży B2B, e-commerce i operacjami fulfilmentu.",
-    intro: "Jestem Roman. Buduję je sam, w stałej cenie od {price}, płatnej jednorazowo.",
+    intro: "Każdą automatyzację buduję sam. Stała cena od {price}, płatna jednorazowo.",
     callNote: "Bezpłatny Health Check: 30-minutowa rozmowa ze mną, a potem pisemny raport.",
     ctaBook: "Umów bezpłatny Health Check",
     ctaUpwork: "Opinie na Upwork",

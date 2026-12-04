@@ -27,7 +27,7 @@ const it: Dictionary = {
     titleHighlight: "per piccoli team B2B",
     titleAfter: "",
     sectors: "Lavoro soprattutto con team di vendita B2B, ecommerce e operazioni di logistica.",
-    intro: "Sono Roman. Li realizzo personalmente, a prezzo fisso da {price}, pagato una sola volta.",
+    intro: "Realizzo ogni automazione personalmente. Prezzo fisso da {price}, pagato una sola volta.",
     callNote: "Health Check gratuito: una call di 30 minuti con me, poi un report scritto.",
     ctaBook: "Prenota un Health Check gratuito",
     ctaUpwork: "Recensioni su Upwork",

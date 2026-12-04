@@ -27,7 +27,7 @@ const nl: Dictionary = {
     titleHighlight: "voor kleine B2B-teams",
     titleAfter: "",
     sectors: "Het meeste van mijn werk doe ik voor B2B-salesteams, e-commerce en fulfilmentoperaties.",
-    intro: "Ik ben Roman. Ik bouw ze zelf, voor een vaste prijs vanaf {price}, één keer betaald.",
+    intro: "Ik bouw elke automatisering zelf. Vaste prijs vanaf {price}, één keer betaald.",
     callNote: "Gratis Health Check: een gesprek van 30 minuten met mij, daarna een schriftelijk rapport.",
     ctaBook: "Plan een gratis Health Check",
     ctaUpwork: "Reviews op Upwork",
