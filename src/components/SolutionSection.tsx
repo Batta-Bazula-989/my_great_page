@@ -51,6 +51,8 @@ const SolutionSection = () => {
                   to={sitePagePath(locale, id)}
                   className="group mt-4 inline-flex min-h-11 items-center gap-1.5 text-sm font-semibold text-primary underline-offset-4 hover:underline"
                 >
+                  {/* Same visible text on every card; the hidden service name makes each link's text unique */}
+                  <span className="sr-only">{item.title}: </span>
                   {t.details}
                   <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" aria-hidden />
                 </Link>
