@@ -458,6 +458,8 @@ const de: Dictionary = {
     home: "Startseite",
     byline: "Von Roman Zakharenko",
     factsChecked: "Fakten geprüft",
+    translatedNote: "Mit KI aus dem Englischen übersetzt",
+    readOriginal: "Original lesen",
     atAGlance: "Auf einen Blick",
     faqTitle: "Häufig gestellte Fragen",
     faqShort: "FAQ",

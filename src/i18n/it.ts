@@ -459,6 +459,8 @@ const it: Dictionary = {
     home: "Home",
     byline: "Di Roman Zakharenko",
     factsChecked: "Fatti verificati il",
+    translatedNote: "Tradotto dall'inglese con l'IA",
+    readOriginal: "Leggi l'originale",
     atAGlance: "In breve",
     faqTitle: "Domande frequenti",
     faqShort: "FAQ",

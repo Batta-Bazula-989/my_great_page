@@ -15,7 +15,7 @@ import { getPageSummary, headingId } from "@/content";
 import { useSeoPage } from "@/content/load";
 import { usePageMeta } from "@/hooks/use-page-meta";
 import { useDict, useLocale } from "@/i18n";
-import { BLOG_PATH, localeInfo, localePath } from "@/i18n/config";
+import { BLOG_PATH, DEFAULT_LOCALE, localeInfo, localePath } from "@/i18n/config";
 import { formatDate } from "@/lib/blog";
 import { serviceForPage } from "@/content/site/config";
 import { sitePagePath } from "@/content/site/slugs";
@@ -85,6 +85,16 @@ const SeoPage = () => {
                     {" · "}
                     {t.blog.minRead.replace("{n}", String(summary.minutes))}
                   </p>
+                  {/* Translations are AI-made: say so, and link the English original (its key is the English slug). */}
+                  {locale !== DEFAULT_LOCALE && (
+                    <p className="mt-1 text-sm text-muted-foreground">
+                      {t.seo.translatedNote}
+                      {" · "}
+                      <Link to={localePath(DEFAULT_LOCALE, page.key)} hrefLang={DEFAULT_LOCALE} className="underline underline-offset-4 hover:text-primary">
+                        {t.seo.readOriginal}
+                      </Link>
+                    </p>
+                  )}
                   <p className={`${MEASURE} mt-6 text-lg text-foreground/85 leading-relaxed text-pretty`}>{page.intro}</p>
                 </header>
 

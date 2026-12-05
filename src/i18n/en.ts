@@ -461,6 +461,8 @@ const en = {
     home: "Home",
     byline: "By Roman Zakharenko",
     factsChecked: "Facts checked",
+    translatedNote: "Translated from English with AI",
+    readOriginal: "Read the original",
     atAGlance: "At a glance",
     faqTitle: "Frequently asked questions",
     faqShort: "FAQ",

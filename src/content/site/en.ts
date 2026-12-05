@@ -86,7 +86,7 @@ const en: SitePages = {
         blocks: [
           {
             type: "p",
-            text: "The articles on this site are written for the teams I build for. Every fact about a vendor, a price or a rule comes with its source, mostly the vendor's own documentation, and every article shows the date its facts were last checked. Prices and limits change, so I re-check them and change that date only when I have.",
+            text: "The articles on this site are written for the teams I build for. I research and draft them with AI (Anthropic's Claude), working from the vendors' own documentation, and I read and approve every guide before it goes live. Every fact about a vendor, a price or a rule comes with its source, listed at the end of the article, and every article shows the date its facts were last checked. Prices and limits change, so I re-check them and change that date only when I have. The other language versions of the site are translated from English with AI, and each translated guide links to its English original.",
           },
         ],
       },

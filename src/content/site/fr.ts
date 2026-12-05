@@ -90,7 +90,7 @@ const fr: SitePages = {
         blocks: [
           {
             type: "p",
-            text: "Les articles de ce site s'adressent aux équipes pour lesquelles je construis des automatisations. Chaque fait sur un éditeur, un prix ou une règle est accompagné de sa source, le plus souvent la documentation de l'éditeur lui-même, et chaque article indique la date de la dernière vérification de ses faits. Les prix et les limites changent : je les revérifie, et je ne modifie cette date qu'une fois que c'est fait.",
+            text: "Les articles de ce site s'adressent aux équipes pour lesquelles je construis des automatisations. Je mène les recherches et rédige les guides avec l'IA (Claude, d'Anthropic), à partir de la documentation des éditeurs eux-mêmes, puis je relis et valide chaque guide avant sa mise en ligne. Chaque fait sur un éditeur, un prix ou une règle est accompagné de sa source, indiquée à la fin de l'article, et chaque article indique la date de la dernière vérification de ses faits. Les prix et les limites changent : je les revérifie, et je ne modifie cette date qu'une fois que c'est fait. Toutes les versions du site autres que l'anglais, y compris celle-ci, sont traduites de l'anglais avec l'IA, et chaque guide traduit renvoie à son original en anglais.",
           },
         ],
       },

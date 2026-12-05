@@ -21,6 +21,14 @@ export const LOCALES: LocaleInfo[] = [
 
 export const DEFAULT_LOCALE: Locale = "en";
 
+// Languages whose blog guides (and blog index) are in Google's index. The guides are translated from English
+// with AI, and Google expects a person to review a translation before it is published for search. Add a
+// language here only after a native speaker has reviewed its guides. Until then they stay on the site for
+// readers, but are marked noindex and left out of the sitemap and the hreflang links (scripts/prerender.mjs).
+// The homepage, service pages, About page and calculators are indexed in every language.
+export const INDEXED_GUIDE_LOCALES: readonly Locale[] = ["en"];
+export const guidesIndexed = (locale: Locale) => INDEXED_GUIDE_LOCALES.includes(locale);
+
 // The article index, at /blog and /<locale>/blog. It was /resources until November 2026; the server redirects the old URLs.
 export const BLOG_PATH = "blog";
 

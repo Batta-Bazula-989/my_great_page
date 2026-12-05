@@ -11,7 +11,7 @@ import { format } from "./i18n";
 import { dictionaries } from "./i18n/all";
 import { CURRENCY, PACKAGES, formatMoney } from "./lib/pricing";
 import { TOOL_IDS, TOOL_UPDATED, toolPath, toolsPath, type ToolId } from "./tools/registry";
-import { BLOG_PATH, DEFAULT_LOCALE, LOCALES, localeInfo, localePath } from "./i18n/config";
+import { BLOG_PATH, DEFAULT_LOCALE, LOCALES, guidesIndexed, localeInfo, localePath } from "./i18n/config";
 import { sitePagesByLocale } from "./content/site/all";
 import { sitePagesFile } from "./content/site";
 import { SERVICE_CONFIG } from "./content/site/config";
@@ -31,6 +31,7 @@ export interface PrerenderRoute {
   description: string;
   jsonLd: object[];
   alternates: { hreflang: string; href: string }[];
+  noindex?: boolean; // kept out of Google's index and the sitemap (see INDEXED_GUIDE_LOCALES)
   lastmod?: string;
   ogType: "website" | "article";
   changefreq: "weekly" | "monthly"; // sitemap hints
@@ -44,6 +45,13 @@ const fileFor = (locale: Locale, name: string) => (locale === DEFAULT_LOCALE ? n
 const withXDefault = (alternates: { hreflang: string; href: string }[]) => {
   const en = alternates.find((a) => a.hreflang === DEFAULT_LOCALE);
   return en ? [...alternates, { hreflang: "x-default", href: en.href }] : alternates;
+};
+
+// hreflang for the blog and its guides: only the languages whose guides are indexed, since a noindexed page
+// can't be a search alternate. A page that is noindexed itself, or left with one language, gets none.
+const guideAlternates = (locale: Locale, alternates: { hreflang: string; href: string }[]) => {
+  const indexed = alternates.filter((a) => guidesIndexed(a.hreflang as Locale));
+  return guidesIndexed(locale) && indexed.length > 1 ? withXDefault(indexed) : [];
 };
 
 const business = { "@type": "ProfessionalService", "@id": `${SITE_URL}/#business`, name: "TascaLab", url: `${SITE_URL}/` };
@@ -348,7 +356,11 @@ export const routes: PrerenderRoute[] = LOCALES.flatMap(({ code: locale }) => {
     changefreq: "weekly",
     priority: "0.8",
     modules: modulesFor(localePath(locale, BLOG_PATH)),
-    alternates: withXDefault(LOCALES.map((l) => ({ hreflang: l.code, href: url(localePath(l.code, BLOG_PATH)) }))),
+    noindex: !guidesIndexed(locale),
+    alternates: guideAlternates(
+      locale,
+      LOCALES.map((l) => ({ hreflang: l.code, href: url(localePath(l.code, BLOG_PATH)) })),
+    ),
     jsonLd: [
       {
         "@context": "https://schema.org",
@@ -378,7 +390,9 @@ export const routes: PrerenderRoute[] = LOCALES.flatMap(({ code: locale }) => {
     priority: "0.7",
     modules: modulesFor(localePath(locale, page.slug), page),
     jsonLd: pageJsonLd(locale, page),
-    alternates: withXDefault(
+    noindex: !guidesIndexed(locale),
+    alternates: guideAlternates(
+      locale,
       LOCALES.flatMap((l) => {
         const translated = pageByKey(l.code, page.key);
         return translated ? [{ hreflang: l.code, href: url(localePath(l.code, translated.slug)) }] : [];

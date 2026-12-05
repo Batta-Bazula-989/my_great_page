@@ -84,7 +84,7 @@ const sv: SitePages = {
         blocks: [
           {
             type: "p",
-            text: "Artiklarna på den här webbplatsen är skrivna för de team jag bygger åt. Varje uppgift om en leverantör, ett pris eller en regel anges med sin källa, oftast leverantörens egen dokumentation, och varje artikel visar datumet då uppgifterna senast kontrollerades. Priser och gränser ändras, så jag kontrollerar dem på nytt och ändrar datumet först när jag har gjort det.",
+            text: "Artiklarna på den här webbplatsen är skrivna för de team jag bygger åt. Jag researchar och skriver utkasten med AI (Anthropics Claude) utifrån leverantörernas egen dokumentation, och jag läser och godkänner varje guide innan den publiceras. Varje uppgift om en leverantör, ett pris eller en regel anges med sin källa, som listas i slutet av artikeln, och varje artikel visar datumet då uppgifterna senast kontrollerades. Priser och gränser ändras, så jag kontrollerar dem på nytt och ändrar datumet först när jag har gjort det. Alla språkversioner utom den engelska, även den här, är översatta från engelska med AI, och varje översatt guide länkar till sitt engelska original.",
           },
         ],
       },

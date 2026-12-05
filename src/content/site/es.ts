@@ -90,7 +90,7 @@ const es: SitePages = {
         blocks: [
           {
             type: "p",
-            text: "Los artículos de este sitio están pensados para los equipos para los que trabajo. Cada dato sobre un proveedor, un precio o una norma lleva su fuente, casi siempre la documentación del propio proveedor, y cada artículo muestra la fecha en que se comprobaron sus datos por última vez. Los precios y los límites cambian, así que los vuelvo a comprobar y solo cambio esa fecha cuando lo he hecho.",
+            text: "Los artículos de este sitio están pensados para los equipos para los que trabajo. Los investigo y redacto con IA (Claude, de Anthropic) a partir de la documentación de los propios proveedores, y leo y apruebo cada guía antes de publicarla. Cada dato sobre un proveedor, un precio o una norma lleva su fuente, que aparece al final del artículo, y cada artículo muestra la fecha en que se comprobaron sus datos por última vez. Los precios y los límites cambian, así que los vuelvo a comprobar y solo cambio esa fecha cuando lo he hecho. Todas las versiones del sitio en idiomas distintos del inglés, incluida esta, se traducen del inglés con IA, y cada guía traducida enlaza a su original en inglés.",
           },
         ],
       },

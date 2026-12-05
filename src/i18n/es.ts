@@ -458,6 +458,8 @@ const es: Dictionary = {
     home: "Inicio",
     byline: "Por Roman Zakharenko",
     factsChecked: "Datos verificados",
+    translatedNote: "Traducido del inglés con IA",
+    readOriginal: "Leer el original",
     atAGlance: "De un vistazo",
     faqTitle: "Preguntas frecuentes",
     faqShort: "FAQ",

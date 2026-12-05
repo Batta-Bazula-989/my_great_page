@@ -84,7 +84,7 @@ const it: SitePages = {
         blocks: [
           {
             type: "p",
-            text: "Gli articoli di questo sito sono scritti per i team per cui realizzo automazioni. Ogni dato su un fornitore, un prezzo o una regola è accompagnato dalla sua fonte, per lo più la documentazione del fornitore stesso, e ogni articolo mostra la data in cui i fatti sono stati verificati l'ultima volta. Prezzi e limiti cambiano, quindi li ricontrollo e aggiorno quella data solo dopo averlo fatto.",
+            text: "Gli articoli di questo sito sono scritti per i team per cui realizzo automazioni. Faccio le ricerche e scrivo le bozze con l'IA (Claude di Anthropic), partendo dalla documentazione dei fornitori stessi, poi leggo e approvo ogni guida prima della pubblicazione. Ogni dato su un fornitore, un prezzo o una regola è accompagnato dalla sua fonte, indicata in fondo all'articolo, e ogni articolo mostra la data in cui i fatti sono stati verificati l'ultima volta. Prezzi e limiti cambiano, quindi li ricontrollo e aggiorno quella data solo dopo averlo fatto. Tutte le versioni del sito in lingue diverse dall'inglese, compresa questa, sono tradotte dall'inglese con l'IA, e ogni guida tradotta rimanda al suo originale in inglese.",
           },
         ],
       },

@@ -56,3 +56,9 @@ Plain text, no Markdown/HTML. Valid TypeScript strings with straight double quot
 `node scripts/check-content.mjs <locale>` — fix every problem reported for YOUR pages. Lines saying
 "missing translation of <key>" for pages that another translator owns can be ignored.
 `npx tsc --noEmit -p tsconfig.app.json 2>&1 | grep content/pages` must print nothing for your files.
+
+## Search indexing
+Translated guides are AI-made. Until a native speaker has reviewed a language's guides, they stay on the site
+but carry `noindex` and are left out of the sitemap and hreflang (`INDEXED_GUIDE_LOCALES` in
+`src/i18n/config.ts`). After a review, add the language there. Each translated guide shows "Translated from
+English with AI" with a link to the English original (`seo.translatedNote` / `seo.readOriginal`).

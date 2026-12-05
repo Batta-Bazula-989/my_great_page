@@ -458,6 +458,8 @@ const sv: Dictionary = {
     home: "Startsida",
     byline: "Av Roman Zakharenko",
     factsChecked: "Faktagranskad",
+    translatedNote: "Översatt från engelska med AI",
+    readOriginal: "Läs originalet",
     atAGlance: "I korthet",
     faqTitle: "Vanliga frågor",
     faqShort: "FAQ",

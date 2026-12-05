@@ -90,7 +90,7 @@ const pl: SitePages = {
         blocks: [
           {
             type: "p",
-            text: "Artykuły na tej stronie piszę dla zespołów, dla których buduję automatyzacje. Każdy fakt dotyczący dostawcy, ceny lub przepisu ma podane źródło, najczęściej własną dokumentację dostawcy, a przy każdym artykule widnieje data ostatniego sprawdzenia faktów. Ceny i limity się zmieniają, dlatego sprawdzam je ponownie i zmieniam tę datę tylko wtedy, gdy rzeczywiście to zrobię.",
+            text: "Artykuły na tej stronie piszę dla zespołów, dla których buduję automatyzacje. Materiały zbieram i pierwsze wersje piszę z pomocą AI (Claude od Anthropic) na podstawie dokumentacji samych dostawców, a każdy poradnik czytam i zatwierdzam przed publikacją. Każdy fakt dotyczący dostawcy, ceny lub przepisu ma podane źródło, wymienione na końcu artykułu, a przy każdym artykule widnieje data ostatniego sprawdzenia faktów. Ceny i limity się zmieniają, dlatego sprawdzam je ponownie i zmieniam tę datę tylko wtedy, gdy rzeczywiście to zrobię. Wszystkie wersje językowe poza angielską, również ta, są tłumaczone z angielskiego przy użyciu AI, a każdy przetłumaczony poradnik zawiera link do angielskiego oryginału.",
           },
         ],
       },

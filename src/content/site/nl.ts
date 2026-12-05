@@ -84,7 +84,7 @@ const nl: SitePages = {
         blocks: [
           {
             type: "p",
-            text: "De artikelen op deze site zijn geschreven voor de teams waarvoor ik bouw. Bij elk feit over een leverancier, een prijs of een regel staat de bron, meestal de eigen documentatie van de leverancier, en bij elk artikel staat de datum waarop de feiten voor het laatst zijn gecontroleerd. Prijzen en limieten veranderen, dus ik controleer ze opnieuw en pas die datum alleen aan als ik dat ook echt heb gedaan.",
+            text: "De artikelen op deze site zijn geschreven voor de teams waarvoor ik bouw. Ik doe het onderzoek en schrijf de eerste versie met AI (Claude van Anthropic), op basis van de eigen documentatie van de leveranciers, en ik lees elke gids en keur hem goed voordat hij online gaat. Bij elk feit over een leverancier, een prijs of een regel staat de bron, onderaan het artikel, en bij elk artikel staat de datum waarop de feiten voor het laatst zijn gecontroleerd. Prijzen en limieten veranderen, dus ik controleer ze opnieuw en pas die datum alleen aan als ik dat ook echt heb gedaan. Alle taalversies behalve de Engelse, ook deze, zijn met AI uit het Engels vertaald, en elke vertaalde gids linkt naar het Engelse origineel.",
           },
         ],
       },

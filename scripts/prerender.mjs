@@ -79,6 +79,8 @@ for (const route of routes) {
   html = replaceOnce(html, /<html lang="[^"]*">/, `<html lang="${route.htmlLang}">`, "<html lang>");
   html = replaceOnce(html, /<title>[\s\S]*?<\/title>/, `<title>${escapeText(route.title)}</title>`, "<title>");
   html = meta(html, "name", "description", route.description);
+  // Guides in languages no native speaker has reviewed yet (INDEXED_GUIDE_LOCALES): readable, not indexed.
+  if (route.noindex) html = meta(html, "name", "robots", "noindex, follow");
   html = replaceOnce(
     html,
     /<link rel="canonical" href="[^"]*" \/>/,
@@ -130,7 +132,7 @@ for (const page of notFoundPages) {
   fs.writeFileSync(out, inlineCss(html));
 }
 
-// Sitemap: every URL, each with its language alternates.
+// Sitemap: every indexable URL, each with its language alternates.
 const urlEntry = ({ loc, lastmod, changefreq, priority, alternates = [] }) =>
   [
     "  <url>",
@@ -142,7 +144,7 @@ const urlEntry = ({ loc, lastmod, changefreq, priority, alternates = [] }) =>
     "  </url>",
   ].join("\n");
 
-const entries = routes.map((r) => ({
+const entries = routes.filter((r) => !r.noindex).map((r) => ({
   loc: `${SITE_URL}${r.path}`,
   lastmod: r.lastmod,
   changefreq: r.changefreq,
@@ -161,4 +163,6 @@ fs.writeFileSync(path.join(root, "public", "sitemap.xml"), sitemap);
 // A source file with no built file of its own (merged into another chunk) just isn't preloaded, but say so.
 if (missingModules.size) console.warn(`prerender: no built file to preload for ${[...missingModules].join(", ")}`);
 
-console.log(`prerender: wrote ${routes.length} pages, ${notFoundPages.length} 404 pages and sitemap.xml (${entries.length} URLs)`);
+console.log(
+  `prerender: wrote ${routes.length} pages (${routes.length - entries.length} noindex), ${notFoundPages.length} 404 pages and sitemap.xml (${entries.length} URLs)`,
+);

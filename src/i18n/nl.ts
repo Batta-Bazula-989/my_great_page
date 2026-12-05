@@ -458,6 +458,8 @@ const nl: Dictionary = {
     home: "Home",
     byline: "Door Roman Zakharenko",
     factsChecked: "Feiten gecontroleerd",
+    translatedNote: "Met AI vertaald uit het Engels",
+    readOriginal: "Lees het origineel",
     atAGlance: "In één oogopslag",
     faqTitle: "Veelgestelde vragen",
     faqShort: "FAQ",

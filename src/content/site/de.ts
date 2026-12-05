@@ -84,7 +84,7 @@ const de: SitePages = {
         blocks: [
           {
             type: "p",
-            text: "Die Artikel auf dieser Website sind für die Teams geschrieben, für die ich baue. Jede Angabe zu einem Anbieter, einem Preis oder einer Regel ist mit ihrer Quelle belegt, meist der Dokumentation des Anbieters selbst, und jeder Artikel zeigt das Datum, an dem seine Fakten zuletzt geprüft wurden. Preise und Limits ändern sich; deshalb prüfe ich sie erneut und ändere dieses Datum nur, wenn ich das getan habe.",
+            text: "Die Artikel auf dieser Website sind für die Teams geschrieben, für die ich baue. Ich recherchiere und entwerfe sie mit KI (Claude von Anthropic) auf Grundlage der Dokumentation der Anbieter selbst, und ich lese und gebe jeden Ratgeber frei, bevor er online geht. Jede Angabe zu einem Anbieter, einem Preis oder einer Regel ist mit ihrer Quelle belegt, die am Ende des Artikels steht, und jeder Artikel zeigt das Datum, an dem seine Fakten zuletzt geprüft wurden. Preise und Limits ändern sich; deshalb prüfe ich sie erneut und ändere dieses Datum nur, wenn ich das getan habe. Alle Sprachfassungen außer der englischen, auch diese, werden mit KI aus dem Englischen übersetzt, und jeder übersetzte Ratgeber verlinkt auf sein englisches Original.",
           },
         ],
       },
