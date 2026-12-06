@@ -159,7 +159,6 @@ const DEFAULT_COUNTRY_CODE: Record<Locale, string> = {
   de: "49",
   fr: "33",
   es: "34",
-  it: "39",
   nl: "31",
   pl: "48",
   sv: "46",

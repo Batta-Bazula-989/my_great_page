@@ -12,7 +12,6 @@ export const SITE_SLUGS: Record<Locale, Record<SitePageId, string>> = {
   de: { about: "ueber-mich", lead: "lead-automatisierung", crm: "crm-automatisierung", support: "support-automatisierung" },
   fr: { about: "a-propos", lead: "automatisation-leads", crm: "automatisation-crm", support: "automatisation-support-client" },
   es: { about: "sobre-mi", lead: "automatizacion-leads", crm: "automatizacion-crm", support: "automatizacion-atencion-cliente" },
-  it: { about: "chi-sono", lead: "automazione-lead", crm: "automazione-crm", support: "automazione-assistenza-clienti" },
   nl: { about: "over-mij", lead: "leadautomatisering", crm: "crm-automatisering", support: "klantenservice-automatisering" },
   pl: { about: "o-mnie", lead: "automatyzacja-leadow", crm: "automatyzacja-crm", support: "automatyzacja-obslugi-klienta" },
   sv: { about: "om-mig", lead: "leadautomatisering", crm: "crm-automatisering", support: "kundtjanst-automatisering" },

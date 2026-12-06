@@ -6,12 +6,11 @@ import en from "./en";
 import de from "./de";
 import fr from "./fr";
 import es from "./es";
-import it from "./it";
 import nl from "./nl";
 import pl from "./pl";
 import sv from "./sv";
 import { registerSitePages } from "./index";
 
-export const sitePagesByLocale: Record<Locale, SitePages> = { en, de, fr, es, it, nl, pl, sv };
+export const sitePagesByLocale: Record<Locale, SitePages> = { en, de, fr, es, nl, pl, sv };
 
 registerSitePages(sitePagesByLocale);

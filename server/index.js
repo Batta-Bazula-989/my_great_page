@@ -139,7 +139,18 @@ const distPath = path.join(__dirname, "..", "dist");
 // only on folder pages (/de/, /tools/). Every other variant gets a permanent redirect.
 const CANONICAL_HOST = "www.tascalab.com";
 const PRODUCTION_HOSTS = new Set([CANONICAL_HOST, "tascalab.com"]);
-const LOCALE_PREFIX = /^\/(de|fr|es|it|nl|pl|sv)(?=\/|$)/;
+const LOCALE_PREFIX = /^\/(de|fr|es|nl|pl|sv)(?=\/|$)/;
+
+// Languages the site no longer has (Italian, removed in December 2026). Each of their old pages redirects
+// permanently to the English page with the same content; anything else under the prefix goes to the English
+// homepage. The map was generated from the Italian slugs before they were deleted.
+const REMOVED_LOCALE = /^\/it(?=\/|$)/;
+const removedLocaleRedirects = JSON.parse(fs.readFileSync(path.join(__dirname, "removed-locale-redirects.json"), "utf8"));
+const removedLocaleTarget = (p) => {
+  if (!REMOVED_LOCALE.test(p)) return null;
+  const key = p.length > 1 ? p.replace(/\/+$/, "") : p;
+  return removedLocaleRedirects[key] ?? "/";
+};
 
 const exists = (relative) => !relative.includes("..") && fs.existsSync(path.join(distPath, relative));
 
@@ -162,15 +173,18 @@ app.use((req, res, next) => {
     // keep x-forwarded-proto
   }
   const production = PRODUCTION_HOSTS.has(host) || host.endsWith(".up.railway.app");
+  const query = req.originalUrl.slice(req.path.length);
+  // A page in a removed language: one redirect straight to its English page (and to the canonical host).
+  const removed = removedLocaleTarget(req.path);
+  if (removed) return res.redirect(301, production ? `https://${CANONICAL_HOST}${removed}${query}` : `${removed}${query}`);
   // One leading slash only: a Location of "//evil.example/x" would send the visitor to evil.example.
   const target = canonicalPath(req.path).replace(/^[\/\\]+/, "/");
-  const query = req.originalUrl.slice(req.path.length);
   if (production && (host !== CANONICAL_HOST || scheme === "http")) {
     return res.redirect(301, `https://${CANONICAL_HOST}${target}${query}`);
   }
   if (target !== req.path) return res.redirect(301, `${target}${query}`);
   // The article index moved from /resources to /blog in November 2026.
-  const moved = req.path.match(/^(\/(?:de|fr|es|it|nl|pl|sv))?\/resources\/?$/);
+  const moved = req.path.match(/^(\/(?:de|fr|es|nl|pl|sv))?\/resources\/?$/);
   if (moved) return res.redirect(301, `${moved[1] ?? ""}/blog${query}`);
   next();
 });

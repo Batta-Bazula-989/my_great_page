@@ -15,7 +15,6 @@ const indexLoaders: Record<Locale, () => Promise<IndexModule>> = {
   de: () => import("./generated/pages-de.json"),
   fr: () => import("./generated/pages-fr.json"),
   es: () => import("./generated/pages-es.json"),
-  it: () => import("./generated/pages-it.json"),
   nl: () => import("./generated/pages-nl.json"),
   pl: () => import("./generated/pages-pl.json"),
   sv: () => import("./generated/pages-sv.json"),

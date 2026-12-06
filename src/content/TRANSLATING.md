@@ -27,24 +27,24 @@ types in the same order), list items, table columns/rows, FAQs. The build fails 
   (e.g. national laws, extra limits, examples). Do NOT drop caveats like "as of October 2026" or "not legal advice".
 - Keep every number, limit, date, article number, error code, product name and API/field name exactly.
   Write dates in the target language's format (e.g. de "2. August 2026", fr "2 août 2026",
-  es "2 de agosto de 2026", it "2 agosto 2026", nl "2 augustus 2026", pl "2 sierpnia 2026", sv "2 augusti 2026").
+  es "2 de agosto de 2026", nl "2 augustus 2026", pl "2 sierpnia 2026", sv "2 augusti 2026").
 - Product UI labels, menu names, settings and button names (e.g. 'Notify by > Active webhook', 'Hours since',
   'HUMAN_AGENT', 'Get Started') stay in English, in quotes, as in the source.
 - TascaLab's own prices are written as tokens such as `{{price:starter}}`, which become the package price in the
   language's currency ("360 €", "ab 1.070 €"). Keep every token exactly, and write the sentence so it reads
   naturally with a single price in its place. Other companies' prices stay as published.
 - The free call is the "free 30-minute Health Check call"; "Health Check" stays in English.
-- Official EU names in the target language: GDPR → de DSGVO, fr RGPD, es RGPD, it GDPR, nl AVG, pl RODO,
+- Official EU names in the target language: GDPR → de DSGVO, fr RGPD, es RGPD, nl AVG, pl RODO,
   sv GDPR (dataskyddsförordningen);
   "Regulation (EU) 2024/1689" → de "Verordnung (EU) 2024/1689", fr "règlement (UE) 2024/1689",
-  es "Reglamento (UE) 2024/1689", it "regolamento (UE) 2024/1689", nl "Verordening (EU) 2024/1689",
+  es "Reglamento (UE) 2024/1689", nl "Verordening (EU) 2024/1689",
   pl "rozporządzenie (UE) 2024/1689", sv "förordning (EU) 2024/1689";
-  "Directive (EU) 2019/882" likewise (Richtlinie / directive / Directiva / direttiva / Richtlijn /
+  "Directive (EU) 2019/882" likewise (Richtlinie / directive / Directiva / Richtlijn /
   dyrektywa (UE) / direktiv (EU)).
 
 ## Voice
 Plain, direct, natural — written for a support/operations lead in that country, not a literal word-for-word
-rendering. Address: de "Sie", fr "vous", es "tú", it "tu", nl "je", pl "Ty" (informal, as in Polish SaaS
+rendering. Address: de "Sie", fr "vous", es "tú", nl "je", pl "Ty" (informal, as in Polish SaaS
 copy; imperatives like "Zarezerwuj"), sv "du". Use the terms local support teams use
 (e.g. de "Ticket", "Helpdesk", "Weiterleitung/Routing"; keep "Chatbot", "SLA", "Webhook", "API").
 

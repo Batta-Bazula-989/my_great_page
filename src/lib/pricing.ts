@@ -44,7 +44,6 @@ export const CURRENCY: Record<Locale, Currency> = {
   de: "EUR",
   fr: "EUR",
   es: "EUR",
-  it: "EUR",
   nl: "EUR",
   pl: "PLN",
   sv: "SEK",

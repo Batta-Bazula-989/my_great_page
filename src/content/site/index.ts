@@ -10,7 +10,6 @@ const loaders: Record<Locale, () => Promise<{ default: SitePages }>> = {
   de: () => import("./de"),
   fr: () => import("./fr"),
   es: () => import("./es"),
-  it: () => import("./it"),
   nl: () => import("./nl"),
   pl: () => import("./pl"),
   sv: () => import("./sv"),

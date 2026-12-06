@@ -51,7 +51,7 @@ export interface SeoPageContent {
   published?: string;
 }
 
-export type Locale = "en" | "de" | "fr" | "es" | "it" | "nl" | "pl" | "sv";
+export type Locale = "en" | "de" | "fr" | "es" | "nl" | "pl" | "sv";
 
 // A page in a non-English locale. `key` is the English page's slug and links all translations together;
 // `slug` is the localized URL slug. `related` keeps English keys.

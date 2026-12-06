@@ -12,7 +12,6 @@ import { crmPages } from "./pages/crm";
 import * as de from "./pages/de";
 import * as fr from "./pages/fr";
 import * as es from "./pages/es";
-import * as it from "./pages/it";
 import * as nl from "./pages/nl";
 import * as pl from "./pages/pl";
 import * as sv from "./pages/sv";
@@ -43,7 +42,6 @@ export const rawPagesByLocale: Record<Locale, TranslatedPage[]> = {
   de: all(de),
   fr: all(fr),
   es: all(es),
-  it: all(it),
   nl: all(nl),
   pl: all(pl),
   sv: all(sv),

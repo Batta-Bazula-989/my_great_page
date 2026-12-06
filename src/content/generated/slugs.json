@@ -5,7 +5,6 @@
    "de": "ki-chatbot-kundenservice",
    "fr": "chatbot-ia-service-client",
    "es": "chatbot-ia-atencion-al-cliente",
-   "it": "chatbot-ai-assistenza-clienti",
    "nl": "ai-chatbot-klantenservice",
    "pl": "chatbot-ai-obsluga-klienta",
    "sv": "ai-chattbot-kundtjanst"
@@ -15,7 +14,6 @@
    "de": "ki-voicebot-kundenservice",
    "fr": "callbot-ia-service-client",
    "es": "bot-de-voz-ia-atencion-al-cliente",
-   "it": "voice-bot-ai-servizio-clienti",
    "nl": "ai-voicebot-klantenservice",
    "pl": "voicebot-ai-obsluga-klienta",
    "sv": "ai-rostbot-kundtjanst"
@@ -25,7 +23,6 @@
    "de": "ticket-routing-automatisieren",
    "fr": "automatisation-routage-tickets",
    "es": "enrutamiento-automatico-de-tickets",
-   "it": "smistamento-automatico-ticket",
    "nl": "ticketroutering-automatiseren",
    "pl": "automatyczny-routing-zgloszen",
    "sv": "automatisk-arendefordelning"
@@ -35,7 +32,6 @@
    "de": "support-reporting-automatisieren",
    "fr": "reporting-automatise-service-client",
    "es": "informes-automaticos-atencion-al-cliente",
-   "it": "report-automatici-assistenza-clienti",
    "nl": "klantenservice-rapportages-automatiseren",
    "pl": "automatyczne-raportowanie-obslugi-klienta",
    "sv": "automatiserad-supportrapportering"
@@ -45,7 +41,6 @@
    "de": "e-mail-automatisierung-kundenservice",
    "fr": "automatisation-emails-service-client",
    "es": "automatizacion-email-atencion-al-cliente",
-   "it": "automazione-email-assistenza-clienti",
    "nl": "klantenservice-e-mail-automatiseren",
    "pl": "automatyzacja-e-maili-obslugi-klienta",
    "sv": "e-postautomatisering-kundtjanst"
@@ -55,7 +50,6 @@
    "de": "ki-wissensdatenbank-kundenservice",
    "fr": "base-de-connaissances-ia-service-client",
    "es": "base-de-conocimiento-ia-atencion-al-cliente",
-   "it": "knowledge-base-ai-assistenza-clienti",
    "nl": "ai-kennisbank-klantenservice",
    "pl": "baza-wiedzy-ai-obsluga-klienta",
    "sv": "ai-kunskapsbas-kundtjanst"
@@ -65,7 +59,6 @@
    "de": "zendesk-automatisierung",
    "fr": "automatisation-zendesk",
    "es": "automatizacion-zendesk",
-   "it": "automazione-zendesk",
    "nl": "zendesk-automatisering",
    "pl": "automatyzacja-zendesk",
    "sv": "zendesk-automatisering"
@@ -75,7 +68,6 @@
    "de": "freshdesk-automatisierung",
    "fr": "automatisation-freshdesk",
    "es": "automatizacion-freshdesk",
-   "it": "automazione-freshdesk",
    "nl": "freshdesk-automatisering",
    "pl": "automatyzacja-freshdesk",
    "sv": "freshdesk-automatisering"
@@ -85,7 +77,6 @@
    "de": "jira-service-management-automatisierung",
    "fr": "automatisation-jira-service-management",
    "es": "automatizacion-jira-service-management",
-   "it": "automazione-jira-service-management",
    "nl": "jira-service-management-automatisering",
    "pl": "automatyzacja-jira-service-management",
    "sv": "jira-service-management-automatisering"
@@ -95,7 +86,6 @@
    "de": "slack-kundensupport-automatisierung",
    "fr": "automatisation-support-client-slack",
    "es": "automatizacion-atencion-cliente-slack",
-   "it": "automazione-assistenza-clienti-slack",
    "nl": "klantenservice-automatiseren-slack",
    "pl": "automatyzacja-obslugi-klienta-slack",
    "sv": "slack-automatisering-kundtjanst"
@@ -105,7 +95,6 @@
    "de": "intercom-automatisierung",
    "fr": "automatisation-intercom",
    "es": "automatizacion-intercom",
-   "it": "automazione-intercom",
    "nl": "intercom-automatisering",
    "pl": "automatyzacja-intercom",
    "sv": "intercom-automatisering"
@@ -115,7 +104,6 @@
    "de": "hubspot-service-hub-automatisierung",
    "fr": "automatisation-hubspot-service-hub",
    "es": "automatizacion-hubspot-service-hub",
-   "it": "automazione-hubspot-service-hub",
    "nl": "hubspot-service-hub-automatisering",
    "pl": "automatyzacja-hubspot-service-hub",
    "sv": "hubspot-service-hub-automatisering"
@@ -125,7 +113,6 @@
    "de": "whatsapp-bot-kundenservice",
    "fr": "bot-whatsapp-service-client",
    "es": "bot-whatsapp-atencion-al-cliente",
-   "it": "bot-whatsapp-assistenza-clienti",
    "nl": "whatsapp-klantenservice-bot",
    "pl": "bot-whatsapp-obsluga-klienta",
    "sv": "whatsapp-bot-kundtjanst"
@@ -135,7 +122,6 @@
    "de": "telegram-bot-kundensupport",
    "fr": "bot-telegram-support-client",
    "es": "bot-telegram-atencion-al-cliente",
-   "it": "bot-telegram-assistenza-clienti",
    "nl": "telegram-klantenservice-bot",
    "pl": "bot-telegram-obsluga-klienta",
    "sv": "telegram-supportbot"
@@ -145,7 +131,6 @@
    "de": "facebook-messenger-bot-kundenservice",
    "fr": "bot-messenger-service-client",
    "es": "bot-facebook-messenger-atencion-al-cliente",
-   "it": "bot-facebook-messenger-servizio-clienti",
    "nl": "facebook-messenger-bot-klantenservice",
    "pl": "bot-facebook-messenger-obsluga-klienta",
    "sv": "facebook-messenger-bot-kundtjanst"
@@ -155,7 +140,6 @@
    "de": "instagram-dm-automatisierung",
    "fr": "automatisation-dm-instagram",
    "es": "automatizacion-mensajes-directos-instagram",
-   "it": "automazione-dm-instagram",
    "nl": "instagram-dm-automatiseren",
    "pl": "automatyzacja-dm-instagram",
    "sv": "instagram-dm-automatisering"
@@ -165,7 +149,6 @@
    "de": "website-chatbot-kundensupport",
    "fr": "chatbot-site-web-service-client",
    "es": "chatbot-web-atencion-al-cliente",
-   "it": "chatbot-sito-web-assistenza-clienti",
    "nl": "website-chatbot-klantenservice",
    "pl": "chatbot-na-strone-obsluga-klienta",
    "sv": "chattbot-webbplats-kundtjanst"
@@ -175,7 +158,6 @@
    "de": "sms-automatisierung-kundenservice",
    "fr": "automatisation-sms-service-client",
    "es": "automatizacion-sms-atencion-al-cliente",
-   "it": "automazione-sms-assistenza-clienti",
    "nl": "sms-klantenservice-automatiseren",
    "pl": "automatyzacja-obslugi-klienta-sms",
    "sv": "sms-automatisering-kundtjanst"
@@ -185,7 +167,6 @@
    "de": "viber-chatbot-kundenservice",
    "fr": "chatbot-viber-service-client",
    "es": "chatbot-viber-atencion-al-cliente",
-   "it": "chatbot-viber-assistenza-clienti",
    "nl": "viber-chatbot-klantenservice",
    "pl": "chatbot-viber-obsluga-klienta",
    "sv": "viber-chattbot-kundtjanst"
@@ -195,7 +176,6 @@
    "de": "was-ist-kundensupport-automatisierung",
    "fr": "automatisation-support-client-definition",
    "es": "que-es-automatizacion-atencion-cliente",
-   "it": "cos-e-automazione-assistenza-clienti",
    "nl": "wat-is-klantenservice-automatisering",
    "pl": "czym-jest-automatyzacja-obslugi-klienta",
    "sv": "vad-ar-automatisering-av-kundtjanst"
@@ -205,7 +185,6 @@
    "de": "chatbot-uebergabe-an-mitarbeiter",
    "fr": "transfert-chatbot-agent-humain",
    "es": "traspaso-chatbot-a-agente-humano",
-   "it": "passaggio-chatbot-operatore-umano",
    "nl": "chatbot-overdracht-naar-medewerker",
    "pl": "przekazanie-rozmowy-z-chatbota-do-konsultanta",
    "sv": "overlamning-fran-chattbot-till-manniska"
@@ -215,7 +194,6 @@
    "de": "kundensupport-kennzahlen",
    "fr": "kpi-support-client",
    "es": "metricas-atencion-al-cliente",
-   "it": "metriche-assistenza-clienti",
    "nl": "kpi-klantenservice",
    "pl": "wskazniki-obslugi-klienta",
    "sv": "nyckeltal-for-kundtjanst"
@@ -225,7 +203,6 @@
    "de": "sla-richtlinien-kundensupport",
    "fr": "politiques-sla-support-client",
    "es": "politicas-sla-atencion-al-cliente",
-   "it": "policy-sla-assistenza-clienti",
    "nl": "sla-beleid-klantenservice",
    "pl": "polityki-sla-w-obsludze-klienta",
    "sv": "sla-policyer-kundtjanst"
@@ -235,7 +212,6 @@
    "de": "ticket-deflection-definition-messung",
    "fr": "deflexion-tickets",
    "es": "deflexion-de-tickets",
-   "it": "ticket-deflection-definizione-e-misurazione",
    "nl": "ticket-deflection-uitgelegd",
    "pl": "ticket-deflection-definicja-i-pomiar",
    "sv": "arendeavledning"
@@ -245,7 +221,6 @@
    "de": "omnichannel-kundenservice",
    "fr": "support-client-omnicanal",
    "es": "atencion-al-cliente-omnicanal",
-   "it": "assistenza-clienti-omnicanale",
    "nl": "omnichannel-klantenservice",
    "pl": "obsluga-klienta-omnichannel",
    "sv": "omnikanal-kundtjanst"
@@ -255,7 +230,6 @@
    "de": "n8n-vs-make-vs-zapier-vergleich",
    "fr": "n8n-vs-make-vs-zapier-support-client",
    "es": "n8n-vs-make-vs-zapier-automatizacion-soporte",
-   "it": "n8n-vs-make-vs-zapier-automazione-assistenza",
    "nl": "n8n-vs-make-vs-zapier-supportautomatisering",
    "pl": "n8n-vs-make-vs-zapier-porownanie",
    "sv": "n8n-vs-make-vs-zapier-jamforelse"
@@ -265,7 +239,6 @@
    "de": "eu-ai-act-chatbot-pflichten",
    "fr": "ai-act-chatbots-article-50",
    "es": "reglamento-ia-ue-chatbots",
-   "it": "ai-act-chatbot-obblighi-articolo-50",
    "nl": "ai-verordening-chatbot-regels",
    "pl": "ai-act-chatboty-obowiazki",
    "sv": "ai-forordningen-chattbottar-artikel-50"
@@ -275,7 +248,6 @@
    "de": "dsgvo-kundensupport-automatisierung",
    "fr": "rgpd-automatisation-support-client",
    "es": "rgpd-automatizacion-atencion-al-cliente",
-   "it": "gdpr-automazione-assistenza-clienti",
    "nl": "avg-klantenservice-automatisering",
    "pl": "rodo-automatyzacja-obslugi-klienta",
    "sv": "gdpr-automatisering-kundtjanst"
@@ -285,7 +257,6 @@
    "de": "european-accessibility-act-kundenservice",
    "fr": "acte-europeen-accessibilite-service-client",
    "es": "acta-europea-accesibilidad-atencion-al-cliente",
-   "it": "european-accessibility-act-assistenza-clienti",
    "nl": "european-accessibility-act-klantenservice",
    "pl": "europejski-akt-o-dostepnosci-obsluga-klienta",
    "sv": "tillganglighetsdirektivet-kundtjanst"
@@ -295,7 +266,6 @@
    "de": "n8n-zendesk-integration-anleitung",
    "fr": "integration-n8n-zendesk",
    "es": "integracion-n8n-zendesk",
-   "it": "integrazione-n8n-zendesk",
    "nl": "n8n-zendesk-koppeling",
    "pl": "integracja-n8n-zendesk",
    "sv": "n8n-zendesk-integration-guide"
@@ -305,7 +275,6 @@
    "de": "zapier-make-zu-n8n-migrieren",
    "fr": "migrer-zapier-make-vers-n8n",
    "es": "migrar-zapier-make-a-n8n",
-   "it": "migrazione-zapier-make-n8n",
    "nl": "zapier-make-naar-n8n-migreren",
    "pl": "migracja-zapier-make-do-n8n",
    "sv": "migrera-zapier-make-till-n8n"
@@ -315,7 +284,6 @@
    "de": "attio-workflows-automatisierung",
    "fr": "workflows-attio-automatisation",
    "es": "automatizacion-workflows-attio",
-   "it": "automazione-workflow-attio",
    "nl": "attio-workflows-automatisering",
    "pl": "automatyzacja-attio-workflows",
    "sv": "attio-workflows-automatisering"
@@ -325,7 +293,6 @@
    "de": "attio-vs-hubspot-automatisierung",
    "fr": "attio-vs-hubspot-automatisation",
    "es": "attio-vs-hubspot-automatizacion",
-   "it": "attio-vs-hubspot-automazione",
    "nl": "attio-vs-hubspot-automatisering",
    "pl": "attio-vs-hubspot-automatyzacja",
    "sv": "attio-vs-hubspot-automatisering"
@@ -335,7 +302,6 @@
    "de": "hubspot-zendesk-integration-anleitung",
    "fr": "integration-hubspot-zendesk",
    "es": "integracion-hubspot-zendesk",
-   "it": "integrazione-hubspot-zendesk",
    "nl": "hubspot-zendesk-koppeling",
    "pl": "integracja-hubspot-zendesk",
    "sv": "hubspot-zendesk-integration"
@@ -345,7 +311,6 @@
    "de": "ki-lead-scoring",
    "fr": "lead-scoring-ia",
    "es": "lead-scoring-ia",
-   "it": "lead-scoring-ia",
    "nl": "ai-leadscoring",
    "pl": "scoring-leadow-ai",
    "sv": "ai-leadscoring"
@@ -355,7 +320,6 @@
    "de": "website-besucher-identifizieren",
    "fr": "identification-visiteurs-site-web",
    "es": "identificacion-visitantes-web",
-   "it": "identificazione-visitatori-sito",
    "nl": "websitebezoekers-identificeren",
    "pl": "identyfikacja-odwiedzajacych-strone",
    "sv": "identifiera-webbplatsbesokare"
@@ -365,7 +329,6 @@
    "de": "lemlist-hubspot-attio-integration",
    "fr": "integration-lemlist-hubspot-attio",
    "es": "integracion-lemlist-hubspot-attio",
-   "it": "integrazione-lemlist-hubspot-attio",
    "nl": "lemlist-hubspot-attio-koppeling",
    "pl": "integracja-lemlist-hubspot-attio",
    "sv": "lemlist-hubspot-integration-attio-svar"
@@ -399,13 +362,6 @@
    "aiAgent": "calculadora-coste-agente-ia-soporte",
    "whatsapp": "calculadora-coste-whatsapp-business",
    "sla": "calculadora-sla"
-  },
-  "it": {
-   "hub": "tools",
-   "leadScore": "calcolatore-lead-scoring",
-   "aiAgent": "calcolatore-costo-agente-ai-assistenza",
-   "whatsapp": "calcolatore-costi-whatsapp-business",
-   "sla": "calcolatore-sla"
   },
   "nl": {
    "hub": "tools",

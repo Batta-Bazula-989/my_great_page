@@ -13,7 +13,6 @@ export const LOCALES: LocaleInfo[] = [
   { code: "de", name: "Deutsch", dateLocale: "de-DE", ogLocale: "de_DE" },
   { code: "fr", name: "Français", dateLocale: "fr-FR", ogLocale: "fr_FR" },
   { code: "es", name: "Español", dateLocale: "es-ES", ogLocale: "es_ES" },
-  { code: "it", name: "Italiano", dateLocale: "it-IT", ogLocale: "it_IT" },
   { code: "nl", name: "Nederlands", dateLocale: "nl-NL", ogLocale: "nl_NL" },
   { code: "pl", name: "Polski", dateLocale: "pl-PL", ogLocale: "pl_PL" },
   { code: "sv", name: "Svenska", dateLocale: "sv-SE", ogLocale: "sv_SE" },

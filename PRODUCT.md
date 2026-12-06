@@ -13,7 +13,7 @@ Two buyers at small and mid-sized B2B companies, mostly in the EU and US. The ho
 1. **Sales, RevOps or founder-led sales teams** whose leads and outreach replies are still logged and sorted by hand across a CRM (HubSpot, Attio) and outreach tools (e.g. Lemlist).
 2. **Heads of support or operations** whose teams run on Zendesk, Freshdesk, Jira Service Management, Slack or similar tools, dealing with repetitive tickets, reports pulled by hand, and tools that don't talk to each other.
 
-Both are deciding whether to buy a fixed-scope automation build from an outside specialist. They read the site in English or one of seven EU languages. Sections that apply to both (fit list, process, FAQ, hero highlights) name both worlds, e.g. "your current CRM or helpdesk".
+Both are deciding whether to buy a fixed-scope automation build from an outside specialist. They read the site in English or one of six EU languages. Sections that apply to both (fit list, process, FAQ, hero highlights) name both worlds, e.g. "your current CRM or helpdesk".
 
 Explicitly not the audience (the site says so): teams that need a full-time support manager, want to replace their whole tool stack, or expect AI to replace their team.
 
@@ -79,11 +79,12 @@ Service and About page text lives in `src/content/site/` (slugs in `slugs.ts`, p
   | Ticket Routing & Categorization | $775 |
   | Automated Reports | $700 |
 
-  - Prices are shown in USD (en), EUR (de, fr, es, it, nl), PLN (pl) and SEK (sv), converted at the ECB rates of 16 October 2026.
+  - Prices are shown in USD (en), EUR (de, fr, es, nl), PLN (pl) and SEK (sv), converted at the ECB rates of 16 October 2026.
   - Every package includes 30 days of support after delivery and basic documentation. Delivery takes 1–3 weeks.
   - Running costs are charged by the vendors and are not included in the package price.
-- **Eight locales:**
-  - English sits at the root; de, fr, es, it, nl, pl and sv live under `/<code>/`.
+- **Seven locales:**
+  - English sits at the root; de, fr, es, nl, pl and sv live under `/<code>/`.
+  - Italian was removed in December 2026; its old URLs redirect to the English pages (`server/removed-locale-redirects.json`).
   - UI strings are in `src/i18n/<locale>.ts`, mirroring `en.ts`. SEO pages are in `src/content/pages/`.
   - Layouts must hold up with longer German, Dutch and Polish strings.
   - Package names and "Health Check" stay in English in every language.
