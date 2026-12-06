@@ -44,9 +44,9 @@ const en: SitePages = {
           {
             type: "ul",
             items: [
-              "Outreach reply handling: AI classifies every lemlist reply and logs it to the right deal in HubSpot and Attio, with Slack alerts, for a B2B sales team that used to log replies by hand.",
+              "[Outreach reply handling](case:crm-call-meeting-reply-logging): AI classifies every lemlist reply and logs it to the right deal in HubSpot and Attio, with Slack alerts, for a B2B sales team that used to log replies by hand.",
               "Website visitor scoring: each identified company is scored against the client's ideal customer profile and logged to HubSpot, with a weekly recap ranked by score.",
-              "Automation platform migration: when a team's automation platform announced it was shutting down, I moved 20+ production workflows to n8n. Everything was live before the deadline.",
+              "[Automation platform migration](case:crm-call-meeting-reply-logging): when a team's automation platform announced it was shutting down, I moved 20+ production workflows to n8n. Everything was live before the deadline.",
             ],
           },
         ],

@@ -12,6 +12,8 @@ import { SITE_PAGE_IDS, SITE_SLUGS } from "./site/slugs";
 import { SERVICE_IDS, type SiteSection } from "./site/types";
 import { BLOG_PATH } from "@/i18n/config";
 import { hasBrokenLinkSyntax, inlineLinkTargets, linkableStrings } from "./inlineLinks";
+import { CASE_STUDIES, CASE_STUDY_INDEX } from "./caseStudies";
+import { CASE_STUDY_SLUGS, isCaseStudySlug } from "./caseStudyPaths";
 
 const priceTokens = (p: TranslatedPage) => (JSON.stringify(p).match(/\{\{price:\w+\}\}/g) ?? []).sort();
 
@@ -32,6 +34,7 @@ const blockShape = (b: Block) => {
 const linkTargetOk = (target: string, self?: string) => {
   if (target.startsWith("tool:")) return (TOOL_IDS as string[]).includes(target.slice(5));
   if (target.startsWith("site:")) return (SITE_PAGE_IDS as string[]).includes(target.slice(5));
+  if (target.startsWith("case:")) return isCaseStudySlug(target.slice(5)) && target !== self;
   return !!englishPage(target) && target !== self;
 };
 
@@ -41,7 +44,9 @@ const inlineLinkProblems = (blocks: Block[], self?: string): string[] => {
     for (const text of linkableStrings(b)) {
       for (const target of inlineLinkTargets(text))
         if (!linkTargetOk(target, self))
-          problems.push(`bad in-text link target: ${target} (use another page's English slug, tool:<id> or site:<about|lead|crm|support>)`);
+          problems.push(
+            `bad in-text link target: ${target} (use another page's English slug, tool:<id>, site:<about|lead|crm|support> or case:<slug>)`,
+          );
       if (hasBrokenLinkSyntax(text)) problems.push(`broken in-text link syntax: ${text.slice(0, 80)}`);
     }
     if (b.type === "table")
@@ -174,6 +179,32 @@ const sitePageProblems = (locale: Locale): string[] => {
   return problems;
 };
 
+// Case studies (English only): snippet-sized titles and descriptions, one page per slug in caseStudyPaths.ts,
+// and in-text links that resolve.
+const caseStudyProblems = (): string[] => {
+  const problems: string[] = [];
+  const slugs = CASE_STUDIES.map((c) => c.slug);
+  if (slugs.join() !== CASE_STUDY_SLUGS.join())
+    problems.push(`[case studies] slugs must match CASE_STUDY_SLUGS in caseStudyPaths.ts, in the same order: ${slugs.join(", ")}`);
+  const pages = [{ slug: "", ...CASE_STUDY_INDEX }, ...CASE_STUDIES];
+  for (const c of pages) {
+    const where = `[case-studies/${c.slug}]`;
+    if (c.title.length > 60) problems.push(`${where} title is ${c.title.length} chars (max 60)`);
+    if (c.description.length < 120 || c.description.length > 160)
+      problems.push(`${where} description is ${c.description.length} chars (want 120–160)`);
+    if (c.navLabel.length > 34) problems.push(`${where} navLabel is ${c.navLabel.length} chars (max 34)`);
+  }
+  for (const c of CASE_STUDIES) {
+    const where = `[case-studies/${c.slug}]`;
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(c.published)) problems.push(`${where} published must be "YYYY-MM-DD"`);
+    const blocks = [...c.sections.flatMap((s) => s.blocks), ...c.help];
+    for (const problem of inlineLinkProblems(blocks, `case:${c.slug}`)) problems.push(`${where} ${problem}`);
+    for (const text of [c.title, c.description, c.h1, c.intro, ...c.facts.flatMap((f) => [f.label, f.value]), ...c.sections.map((s) => s.heading)])
+      if (text.includes("](")) problems.push(`${where} in-text links only work in section blocks: ${text.slice(0, 60)}`);
+  }
+  return problems;
+};
+
 // Links in the service page config must point at English article slugs or calculators.
 const configProblems = (): string[] => {
   const ok = (link: string) => (link.startsWith("tool:") ? (TOOL_IDS as string[]).includes(link.slice(5)) : !!englishPage(link));
@@ -182,7 +213,7 @@ const configProblems = (): string[] => {
 };
 
 export const contentProblems = (only?: Locale): string[] => {
-  const problems: string[] = only ? [] : configProblems();
+  const problems: string[] = only ? [] : [...configProblems(), ...caseStudyProblems()];
   for (const locale of Object.keys(pagesByLocale) as Locale[]) {
     if (only && locale !== only) continue;
     problems.push(...toolProblems(locale));

@@ -8,9 +8,10 @@ import type { Locale } from "@/content/types";
 import { TOOL_SLUGS } from "@/tools/registry";
 import { SITE_SLUGS } from "@/content/site/slugs";
 import { SERVICE_IDS } from "@/content/site/types";
+import { CASE_STUDIES_PATH } from "@/content/caseStudyPaths";
 import { pages } from "./route-loading";
 
-const { Index, Blog, SeoPage, ToolsHub, ToolPage, Privacy, Terms, About, ServicePage } = pages;
+const { Index, Blog, SeoPage, ToolsHub, ToolPage, Privacy, Terms, About, ServicePage, CaseStudies, CaseStudy } = pages;
 
 const LocaleLayout = ({ locale }: { locale: Locale }) => {
   useEffect(() => {
@@ -41,6 +42,9 @@ export const AppRoutes = () => (
         {SERVICE_IDS.map((id) => (
           <Route key={id} path={SITE_SLUGS[code][id]} element={<ServicePage />} />
         ))}
+        {/* Case studies are English only */}
+        {code === DEFAULT_LOCALE && <Route path={CASE_STUDIES_PATH} element={<CaseStudies />} />}
+        {code === DEFAULT_LOCALE && <Route path={`${CASE_STUDIES_PATH}/:caseSlug`} element={<CaseStudy />} />}
         <Route path=":slug" element={<SeoPage />} />
       </Route>
     ))}

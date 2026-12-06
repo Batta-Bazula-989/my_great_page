@@ -4,7 +4,8 @@ import { ChevronDown } from "lucide-react";
 import { UPWORK_PROFILE_URL } from "@/lib/links";
 import { CATEGORY_IDS, pagesInCategory } from "@/content";
 import { useDict, useLocale } from "@/i18n";
-import { BLOG_PATH, localePath } from "@/i18n/config";
+import { BLOG_PATH, DEFAULT_LOCALE, localePath } from "@/i18n/config";
+import { CASE_STUDY_LINKS, caseStudyPath } from "@/content/caseStudyPaths";
 import { TOOL_IDS, toolPath } from "@/tools/registry";
 import { useBooking } from "@/hooks/use-booking";
 import { sitePagePath } from "@/content/site/slugs";
@@ -106,6 +107,13 @@ const Footer = () => {
           )}
           <span aria-hidden>·</span>
           <Link to={sitePagePath(locale, "about")} className="hover:text-footer-foreground transition-colors">{t.footer.about}</Link>
+          {/* Case studies are English only, so only English pages link them */}
+          {locale === DEFAULT_LOCALE && (
+            <>
+              <span aria-hidden>·</span>
+              <Link to={caseStudyPath()} className="hover:text-footer-foreground transition-colors">{CASE_STUDY_LINKS.index}</Link>
+            </>
+          )}
           <span aria-hidden>·</span>
           <Link to={localePath(locale, BLOG_PATH)} className="hover:text-footer-foreground transition-colors">{t.footer.allPosts}</Link>
           <span aria-hidden>·</span>

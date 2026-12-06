@@ -1224,7 +1224,7 @@ export const guidePages: SeoPageContent[] = [
           },
           {
             type: "p",
-            text: "A recent example from my own work: a team's automation platform announced it was shutting down. 20+ production workflows were migrated to n8n, and everything was live before the deadline.",
+            text: "[A recent example from my own work](case:crm-call-meeting-reply-logging): a team's automation platform announced it was shutting down. 20+ production workflows were migrated to n8n, and everything was live before the deadline.",
           },
         ],
       },

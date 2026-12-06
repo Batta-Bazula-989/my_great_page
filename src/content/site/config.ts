@@ -5,6 +5,7 @@ import type { PackageId } from "@/lib/pricing";
 import type { CategoryId } from "../types";
 import type { ToolId } from "@/tools/ids";
 import type { ServiceId } from "./types";
+import type { CaseStudySlug } from "../caseStudyPaths";
 
 export const MIGRATION_GUIDE = "migrate-zapier-make-to-n8n";
 export const LEMLIST_GUIDE = "lemlist-hubspot-attio-reply-sync";
@@ -56,6 +57,15 @@ export const SERVICE_CONFIG: Record<ServiceId, ServiceConfig> = {
 
 // Homepage "Recent work" cards: the guide that explains each build (same order as recentWork.cases).
 export const RECENT_WORK_GUIDES: string[] = [LEMLIST_GUIDE, "website-visitor-identification", MIGRATION_GUIDE];
+
+// The case study behind each "Recent work" card, where there is one (same order). The service pages link
+// it from their cards; the homepage cards don't (the menu has a Case studies tab). Case studies are in
+// English, so only English service pages link them.
+export const RECENT_WORK_CASE_STUDIES: (CaseStudySlug | undefined)[] = [
+  "crm-call-meeting-reply-logging",
+  undefined,
+  "crm-call-meeting-reply-logging",
+];
 
 // The service page an article's "packages and prices" link leads to: by category, with exceptions.
 const SERVICE_BY_CATEGORY: Record<CategoryId, ServiceId> = {

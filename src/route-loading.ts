@@ -7,6 +7,7 @@ import { loadPageIndex } from "@/content";
 import { loadSeoPage } from "@/content/load";
 import { loadSitePages } from "@/content/site";
 import { sitePageBySlug } from "@/content/site/slugs";
+import { CASE_STUDIES_PATH } from "@/content/caseStudyPaths";
 import type { Locale } from "@/content/types";
 import { TOOL_SLUGS } from "@/tools/registry";
 import { lazyPage } from "@/lib/lazy-page";
@@ -21,6 +22,8 @@ export const pages = {
   Terms: lazyPage(() => import("./pages/Terms")),
   About: lazyPage(() => import("./pages/About")),
   ServicePage: lazyPage(() => import("./pages/ServicePage")),
+  CaseStudies: lazyPage(() => import("./pages/CaseStudies")),
+  CaseStudy: lazyPage(() => import("./pages/CaseStudy")),
 };
 export type PageName = keyof typeof pages;
 
@@ -35,6 +38,8 @@ export const PAGE_FILES: Record<PageName, string> = {
   Terms: "src/pages/Terms.tsx",
   About: "src/pages/About.tsx",
   ServicePage: "src/pages/ServicePage.tsx",
+  CaseStudies: "src/pages/CaseStudies.tsx",
+  CaseStudy: "src/pages/CaseStudy.tsx",
 };
 
 // Which page component a URL shows, mirroring AppRoutes (routes.tsx). A single unknown segment counts as an
@@ -49,6 +54,9 @@ export const routeFor = (pathname: string): { page?: PageName; locale: Locale; a
   if (third !== undefined) return { locale };
   if (first === BLOG_PATH && second === undefined) return { page: "Blog", locale };
   if (first === TOOL_SLUGS[locale].hub) return { page: second === undefined ? "ToolsHub" : "ToolPage", locale };
+  // Case studies are English only (caseStudyPaths.ts).
+  if (locale === DEFAULT_LOCALE && first === CASE_STUDIES_PATH)
+    return { page: second === undefined ? "CaseStudies" : "CaseStudy", locale };
   if (second !== undefined) return { locale };
   const site = sitePageBySlug(locale, first);
   if (site) return { page: site === "about" ? "About" : "ServicePage", locale, site: true };

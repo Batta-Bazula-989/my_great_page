@@ -18,6 +18,8 @@ import { SERVICE_CONFIG } from "./content/site/config";
 import { SITE_PAGE_IDS, sitePagePath, type SitePageId } from "./content/site/slugs";
 import type { ServiceId } from "./content/site/types";
 import { withPrices } from "./content/prices";
+import { CASE_STUDIES, CASE_STUDY_INDEX } from "./content/caseStudies";
+import { CASE_STUDIES_PATH, caseStudyPath } from "./content/caseStudyPaths";
 
 export { contentProblems } from "./content/validate";
 
@@ -489,6 +491,78 @@ for (const [path, title, description] of [
     priority: "0.3",
     modules: modulesFor(path),
   });
+}
+
+// Case studies are English only: the list at /case-studies/ (a folder page, like /tools/) and one page each.
+{
+  const en = { locale: DEFAULT_LOCALE, htmlLang: DEFAULT_LOCALE, ogLocale: localeInfo(DEFAULT_LOCALE).ogLocale };
+  const home = dictionaries[DEFAULT_LOCALE].seo.home;
+  const indexPath = caseStudyPath();
+  routes.push({
+    ...en,
+    path: indexPath,
+    file: `${CASE_STUDIES_PATH}/index.html`,
+    title: CASE_STUDY_INDEX.title,
+    description: CASE_STUDY_INDEX.description,
+    lastmod: CASE_STUDIES.map((c) => c.published).sort().at(-1),
+    ogType: "website",
+    changefreq: "monthly",
+    priority: "0.7",
+    modules: modulesFor(indexPath),
+    alternates: [],
+    jsonLd: [
+      {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        name: CASE_STUDY_INDEX.h1,
+        inLanguage: DEFAULT_LOCALE,
+        url: url(indexPath),
+        publisher: business,
+        hasPart: CASE_STUDIES.map((c) => ({ "@type": "Article", headline: c.h1, url: url(caseStudyPath(c.slug)) })),
+      },
+    ],
+  });
+  for (const study of CASE_STUDIES) {
+    const path = caseStudyPath(study.slug);
+    routes.push({
+      ...en,
+      path,
+      file: `${CASE_STUDIES_PATH}/${study.slug}.html`,
+      title: study.title,
+      description: study.description,
+      lastmod: study.published,
+      ogType: "article",
+      changefreq: "monthly",
+      priority: "0.7",
+      modules: modulesFor(path),
+      alternates: [],
+      jsonLd: [
+        {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          headline: study.h1,
+          description: study.description,
+          inLanguage: DEFAULT_LOCALE,
+          url: url(path),
+          mainEntityOfPage: url(path),
+          datePublished: study.published,
+          dateModified: study.published,
+          author,
+          publisher: business,
+          image: `${SITE_URL}/og-image.png`,
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            { "@type": "ListItem", position: 1, name: home, item: url(localePath(DEFAULT_LOCALE)) },
+            { "@type": "ListItem", position: 2, name: CASE_STUDY_INDEX.navLabel, item: url(indexPath) },
+            { "@type": "ListItem", position: 3, name: study.navLabel, item: url(path) },
+          ],
+        },
+      ],
+    });
+  }
 }
 
 // One "page not found" page per language. The server sends it with a 404 status; it is not in the sitemap.

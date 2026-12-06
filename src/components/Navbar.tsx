@@ -8,7 +8,8 @@ import { LanguageList, LanguageSwitcher } from "@/components/LanguageSwitcher";
 import { ToolsList, ToolsMenu } from "@/components/ToolsMenu";
 import { useBooking } from "@/hooks/use-booking";
 import { useDict, useLocale } from "@/i18n";
-import { BLOG_PATH, localePath } from "@/i18n/config";
+import { BLOG_PATH, DEFAULT_LOCALE, localePath } from "@/i18n/config";
+import { CASE_STUDY_LINKS, caseStudyPath } from "@/content/caseStudyPaths";
 
 const Navbar = () => {
   const t = useDict();
@@ -22,6 +23,8 @@ const Navbar = () => {
     { href: `${home}#reviews`, label: t.nav.reviews },
     { href: `${home}#faq`, label: t.nav.faq },
     { href: localePath(locale, BLOG_PATH), label: t.nav.blog },
+    // Case studies are English only, so only English pages show the tab.
+    ...(locale === DEFAULT_LOCALE ? [{ href: caseStudyPath(), label: CASE_STUDY_LINKS.index }] : []),
   ];
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);

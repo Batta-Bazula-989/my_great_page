@@ -14,12 +14,13 @@ import NotFound from "@/pages/NotFound";
 import { headingId } from "@/content";
 import { withPrices } from "@/content/prices";
 import { sitePages } from "@/content/site";
-import { SERVICE_CONFIG } from "@/content/site/config";
+import { RECENT_WORK_CASE_STUDIES, SERVICE_CONFIG } from "@/content/site/config";
 import { sitePageBySlug, sitePagePath } from "@/content/site/slugs";
 import { SERVICE_IDS, type ServiceId } from "@/content/site/types";
+import { CASE_STUDY_LINKS, caseStudyPath } from "@/content/caseStudyPaths";
 import { usePageMeta } from "@/hooks/use-page-meta";
 import { useDict, useLocale } from "@/i18n";
-import { localePath } from "@/i18n/config";
+import { DEFAULT_LOCALE, localePath } from "@/i18n/config";
 import en from "@/i18n/en";
 
 // The page id from the URL's last segment ("/de/crm-automatisierung" → "crm").
@@ -122,6 +123,8 @@ const ServicePage = () => {
                   <div className="grid gap-5 md:grid-cols-2">
                     {config.cases.map((index) => {
                       const c = t.recentWork.cases[index];
+                      // Case studies are English only, so only English service pages link them.
+                      const caseStudy = locale === DEFAULT_LOCALE ? RECENT_WORK_CASE_STUDIES[index] : undefined;
                       return (
                         <article key={c.title} className="glass rounded-[24px] p-6">
                           <h3 className="font-display text-lg font-bold leading-snug">{c.title}</h3>
@@ -142,6 +145,15 @@ const ServicePage = () => {
                               <dd className="mt-1 font-semibold text-foreground">{c.result}</dd>
                             </div>
                           </dl>
+                          {caseStudy && (
+                            <Link
+                              to={caseStudyPath(caseStudy)}
+                              className="group mt-3 inline-flex min-h-11 items-center gap-1.5 text-sm font-semibold text-primary underline-offset-4 hover:underline"
+                            >
+                              {CASE_STUDY_LINKS.one}
+                              <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" aria-hidden />
+                            </Link>
+                          )}
                         </article>
                       );
                     })}

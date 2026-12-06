@@ -3,6 +3,7 @@
 //   - an English article slug, e.g. [routing rules](ticket-routing-automation)
 //   - "tool:<id>" for a calculator, e.g. [business hours](tool:sla)
 //   - "site:<id>" for the About page or a service page: site:about, site:lead, site:crm, site:support
+//   - "case:<slug>" for a case study (English only, so every language links to the English page)
 // Every language resolves the target to its own URL, the same way section links do. The content checks
 // (validate.ts) fail the build on a target that doesn't exist, and on link syntax outside these blocks.
 import type { Block } from "./types";
