@@ -100,7 +100,7 @@ export const crmPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "Attio has a Slack app for notifications and an official Zapier app. Zapier lists ready-made connections between Attio and helpdesks such as Zendesk and Intercom. For more control, connect a helpdesk to Attio's API and webhooks through n8n or Make. Here is a common pattern, described as steps. It shows how the pieces fit together. It isn't a TascaLab case study.",
+            text: "Attio has a Slack app for notifications and an official Zapier app. Zapier lists ready-made connections between Attio and helpdesks such as Zendesk and Intercom. For more control, connect a helpdesk to Attio's API and webhooks through [n8n or Make](n8n-vs-make-vs-zapier). Here is a common pattern, described as steps. It shows how the pieces fit together. It isn't a TascaLab case study.",
           },
           {
             type: "ol",
@@ -119,7 +119,7 @@ export const crmPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "TascaLab connects tools like Attio to the helpdesk and chat tools you already use, through APIs, webhooks, n8n and Make, with no platform switch. Custom Automation projects cost {{price:custom}}. Most setups take 1 to 3 weeks, and every project includes basic documentation and 30 days of post-launch support. You can start with a free 30-minute Health Check call.",
+            text: "TascaLab connects tools like Attio to the helpdesk and chat tools you already use, through APIs, webhooks, n8n and Make, with no platform switch. [Custom Automation projects](site:crm) cost {{price:custom}}. Most setups take 1 to 3 weeks, and every project includes basic documentation and 30 days of post-launch support. You can start with a free 30-minute Health Check call.",
           },
         ],
       },
@@ -234,7 +234,7 @@ export const crmPages: SeoPageContent[] = [
           },
           {
             type: "p",
-            text: "To reach another system from an Attio workflow, use the HTTP request block. The 'Execute code' block runs your own JavaScript with a 100-second timeout and a variable credit cost, and apps built with the Attio SDK can add their own workflow blocks.",
+            text: "To reach another system from an [Attio workflow](attio-workflows-automation), use the HTTP request block. The 'Execute code' block runs your own JavaScript with a 100-second timeout and a variable credit cost, and apps built with the Attio SDK can add their own workflow blocks.",
           },
         ],
       },
@@ -263,9 +263,9 @@ export const crmPages: SeoPageContent[] = [
           {
             type: "ul",
             items: [
-              "If your sales team logs outreach replies and calls, both take them through the API: HubSpot as notes, emails or communications associated with the contact and deal, Attio as notes on the deal or person record.",
+              "If your sales team logs [outreach replies](lemlist-hubspot-attio-reply-sync) and calls, both take them through the API: HubSpot as notes, emails or communications associated with the contact and deal, Attio as notes on the deal or person record.",
               "If your support team already works in HubSpot's help desk, tickets, SLAs and ticket workflows live in the same account as the CRM, and workflows are included from Professional.",
-              "If you use Attio as the CRM and a separate helpdesk, connect the two through the APIs and webhooks with n8n, Make or Zapier, which has an official Attio app.",
+              "If you use Attio as the CRM and a separate helpdesk, connect the two through the APIs and webhooks with [n8n, Make or Zapier](n8n-vs-make-vs-zapier), which has an official Attio app.",
               "If your automations call other systems, budget for Data Hub Professional in HubSpot, or plan around the HTTP request and 'Execute code' blocks in Attio.",
               "If volumes are high, check the API limits above against your peak ticket volume before you choose where the logic runs.",
             ],
@@ -277,7 +277,7 @@ export const crmPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "TascaLab builds automations on top of the CRM and helpdesk you already use, with APIs, webhooks, n8n and Make, so you don't have to switch platforms. Custom Automation projects cost {{price:custom}}. Most setups take 1 to 3 weeks, and every project includes basic documentation and 30 days of post-launch support. You can start with a free 30-minute Health Check call.",
+            text: "TascaLab builds automations on top of the CRM and helpdesk you already use, with APIs, webhooks, n8n and Make, so you don't have to switch platforms. [Custom Automation projects](site:crm) cost {{price:custom}}. Most setups take 1 to 3 weeks, and every project includes basic documentation and 30 days of post-launch support. You can start with a free 30-minute Health Check call.",
           },
         ],
       },
@@ -431,7 +431,7 @@ export const crmPages: SeoPageContent[] = [
           {
             type: "ol",
             items: [
-              "Trigger: a Zendesk trigger with the Notify by > Active webhook action sends the ticket ID and requester email to n8n or Make when a ticket is created or its status changes.",
+              "Trigger: a [Zendesk trigger](zendesk-automation) with the Notify by > Active webhook action sends the ticket ID and requester email to [n8n](n8n-zendesk-integration) or Make when a ticket is created or its status changes.",
               "Verify: the workflow checks the X-Zendesk-Webhook-Signature header, so only real Zendesk requests are processed.",
               "Look up: it finds the HubSpot contact by email through the CRM API, then the company the contact is associated with.",
               "Update: it writes the ticket count or latest status to a company property, which HubSpot lists, reports and workflows can use.",
@@ -449,7 +449,7 @@ export const crmPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "TascaLab connects Zendesk and HubSpot through APIs, webhooks, n8n and Make, on top of the tools you already use. Custom Automation projects cost {{price:custom}}. Most setups take 1 to 3 weeks, and every project includes basic documentation and 30 days of post-launch support. You can start with a free 30-minute Health Check call.",
+            text: "TascaLab connects Zendesk and HubSpot through APIs, webhooks, n8n and Make, on top of the tools you already use. [Custom Automation projects](site:crm) cost {{price:custom}}. Most setups take 1 to 3 weeks, and every project includes basic documentation and 30 days of post-launch support. You can start with a free 30-minute Health Check call.",
           },
         ],
       },
@@ -551,7 +551,7 @@ export const crmPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "Attio takes a different approach: there is no dedicated scoring tool and no score field type. On the Pro, Enterprise and Ultra plans, a formula attribute can calculate a points-based score from a record's own fields with if() conditions; a formula that returns a number becomes a number attribute, recalculates automatically when the fields it uses change, and uses no workspace credits. Otherwise a score is just an attribute you fill: Attio's own MQL Scoring workflow template scores leads with workflow blocks, and its automations page lists a \"Scoring Agent\" among the AI agents that run inside workflows — an agent step with instructions, not a separate scoring product. Three attribute types fit a score you fill yourself:",
+            text: "Attio takes a different approach: there is no dedicated scoring tool and no score field type. On the Pro, Enterprise and Ultra plans, a formula attribute can calculate a points-based score from a record's own fields with if() conditions; a formula that returns a number becomes a number attribute, recalculates automatically when the fields it uses change, and uses no workspace credits. Otherwise a score is just an attribute you fill: Attio's own MQL Scoring workflow template scores leads with [workflow blocks](attio-workflows-automation), and its automations page lists a \"Scoring Agent\" among the AI agents that run inside workflows — an agent step with instructions, not a separate scoring product. Three attribute types fit a score you fill yourself:",
           },
           {
             type: "ul",
@@ -605,7 +605,7 @@ export const crmPages: SeoPageContent[] = [
           {
             type: "ol",
             items: [
-              "Collect: a new lead arrives from a form, an outreach reply or a visitor-identification tool.",
+              "Collect: a new lead arrives from a form, an outreach reply or a [visitor-identification tool](website-visitor-identification).",
               "Classify: an AI model labels the reply or the lead (interested, not interested, wrong person, out of market).",
               "Score: the lead's firmographics are compared against your ICP and a fit score is computed.",
               "Write: the score lands in a custom number property in HubSpot or a number attribute in Attio, through the endpoints above.",
@@ -620,7 +620,7 @@ export const crmPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "Outreach replies are one of the strongest scoring signals, and lemlist exposes them in two ways. Webhooks send real-time POST callbacks for events such as emailsReplied, linkedinReplied and whatsappReplied, plus lead states such as interested and notInterested; a workspace can hold up to 200 webhooks, and each target URL must be unique — register a URL without an event type to receive every event and filter on your side. The activities API (GET /activities) retrieves the same history filtered by type, campaign and date, for polling instead of pushing. Authentication is HTTP Basic with an empty username and the API key as the password — not a Bearer token.",
+            text: "[Outreach replies](lemlist-hubspot-attio-reply-sync) are one of the strongest scoring signals, and lemlist exposes them in two ways. Webhooks send real-time POST callbacks for events such as emailsReplied, linkedinReplied and whatsappReplied, plus lead states such as interested and notInterested; a workspace can hold up to 200 webhooks, and each target URL must be unique — register a URL without an event type to receive every event and filter on your side. The activities API (GET /activities) retrieves the same history filtered by type, campaign and date, for polling instead of pushing. Authentication is HTTP Basic with an empty username and the API key as the password — not a Bearer token.",
           },
         ],
       },
@@ -629,7 +629,7 @@ export const crmPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "TascaLab builds exactly this pipeline: leads from one source classified and scored by AI against your ICP and logged to your CRM, as the Lead Capture & Scoring package ({{price:leadScoring}} one-time). Connecting outreach, calling or enrichment tools to HubSpot or Attio is the CRM Integration package ({{price:crmIntegration}} one-time). Most setups take 1–3 weeks, and every project includes basic documentation and 30 days of post-launch support. You can start with a free 30-minute Health Check call.",
+            text: "TascaLab builds exactly this pipeline: leads from one source classified and scored by AI against your ICP and logged to your CRM, as the [Lead Capture & Scoring package](site:lead) ({{price:leadScoring}} one-time). Connecting outreach, calling or enrichment tools to [HubSpot or Attio](attio-vs-hubspot-automation) is the CRM Integration package ({{price:crmIntegration}} one-time). Most setups take 1–3 weeks, and every project includes basic documentation and 30 days of post-launch support. You can start with a free 30-minute Health Check call.",
           },
         ],
       },
@@ -728,7 +728,7 @@ export const crmPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "Two separate rules apply in the EU. First, IP addresses can be personal data: GDPR Article 4(1) defines personal data to include online identifiers, Recital 30 names internet protocol addresses and cookie identifiers among them, and the Court of Justice held in Breyer (C-582/14, decided under the GDPR's predecessor directive) that a dynamic IP address constitutes personal data for a website operator that has legal means to link it to the visitor via the access provider.",
+            text: "Two separate rules apply in the EU. First, IP addresses can be personal data: [GDPR](gdpr-customer-support-automation) Article 4(1) defines personal data to include online identifiers, Recital 30 names internet protocol addresses and cookie identifiers among them, and the Court of Justice held in Breyer (C-582/14, decided under the GDPR's predecessor directive) that a dynamic IP address constitutes personal data for a website operator that has legal means to link it to the visitor via the access provider.",
           },
           {
             type: "p",
@@ -772,7 +772,7 @@ export const crmPages: SeoPageContent[] = [
             items: [
               "Identify: the tracker reports which companies visited and what they looked at.",
               "Enrich: each company is looked up for size, industry and country.",
-              "Score: the company is compared against your ideal customer profile and given a fit score.",
+              "Score: the company is compared against your ideal customer profile and given a [fit score](ai-lead-scoring).",
               "Log: the company and its score land in your CRM — a HubSpot company record or an Attio record.",
               "Recap: a scheduled summary, ranked by score, goes to email or Slack so sales sees the best accounts first.",
             ],
@@ -784,7 +784,7 @@ export const crmPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "TascaLab builds this as the Lead Capture & Scoring package ({{price:leadScoring}} one-time): leads from one source — website visitors, a form or outreach replies — classified and scored by AI and logged to your CRM, with alerts to email or Slack. Connecting the surrounding tools to HubSpot or Attio is the CRM Integration package ({{price:crmIntegration}} one-time). Most setups take 1–3 weeks, and every project includes basic documentation and 30 days of post-launch support. You can start with a free 30-minute Health Check call.",
+            text: "TascaLab builds this as the [Lead Capture & Scoring package](site:lead) ({{price:leadScoring}} one-time): leads from one source — website visitors, a form or [outreach replies](lemlist-hubspot-attio-reply-sync) — classified and scored by AI and logged to your CRM, with alerts to email or Slack. Connecting the surrounding tools to HubSpot or Attio is the CRM Integration package ({{price:crmIntegration}} one-time). Most setups take 1–3 weeks, and every project includes basic documentation and 30 days of post-launch support. You can start with a free 30-minute Health Check call.",
           },
         ],
       },
@@ -877,7 +877,7 @@ export const crmPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "Yes, two of them. The first is Attio's lemlist app, installed from Apps in Attio and connected with one workspace API key from lemlist's Settings, then Integrations. It adds people to campaigns from their record and adds lemlist steps to Attio workflows, but it doesn't copy activity by itself. Attio's help center says: \"No, lemlist activity reaches Attio through workflows.\" The app gives a workflow:",
+            text: "Yes, two of them. The first is Attio's lemlist app, installed from Apps in Attio and connected with one workspace API key from lemlist's Settings, then Integrations. It adds people to campaigns from their record and adds lemlist steps to [Attio workflows](attio-workflows-automation), but it doesn't copy activity by itself. Attio's help center says: \"No, lemlist activity reaches Attio through workflows.\" The app gives a workflow:",
           },
           {
             type: "ul",
@@ -923,7 +923,7 @@ export const crmPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "I built this for a B2B sales team that logged outreach replies to their CRM by hand. AI now classifies every lemlist reply and logs it to the right deal in HubSpot and Attio, with Slack alerts, and nothing gets missed. The steps below are the general pattern, not that team's exact setup, and they run in n8n, Make or a small service in your own accounts:",
+            text: "I built this for a B2B sales team that logged outreach replies to their CRM by hand. AI now classifies every lemlist reply and logs it to the right deal in [HubSpot and Attio](attio-vs-hubspot-automation), with Slack alerts, and nothing gets missed. The steps below are the general pattern, not that team's exact setup, and they run in n8n, Make or a small service in your own accounts:",
           },
           {
             type: "ol",
@@ -1049,7 +1049,7 @@ export const crmPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "TascaLab builds this inside the lemlist, HubSpot and Attio accounts you already have. Logging lemlist replies to the right deal is the CRM Integration package, {{price:crmIntegration}} at a fixed price, paid once. AI classification of every reply, with scoring and Slack alerts, is the Lead Capture & Scoring package, {{price:leadScoring}}, also paid once. Most setups take 1 to 3 weeks, with basic documentation and 30 days of post-launch support. You can start with a free 30-minute Health Check call, where I'll tell you if lemlist's native sync already covers what you need.",
+            text: "TascaLab builds this inside the lemlist, HubSpot and Attio accounts you already have. Logging lemlist replies to the right deal is the [CRM Integration package](site:crm), {{price:crmIntegration}} at a fixed price, paid once. [AI classification of every reply](ai-lead-scoring), with scoring and Slack alerts, is the [Lead Capture & Scoring package](site:lead), {{price:leadScoring}}, also paid once. Most setups take 1 to 3 weeks, with basic documentation and 30 days of post-launch support. You can start with a free 30-minute Health Check call, where I'll tell you if lemlist's native sync already covers what you need.",
           },
         ],
       },

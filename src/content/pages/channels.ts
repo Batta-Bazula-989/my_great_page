@@ -105,7 +105,7 @@ export const channelPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "Meta charges per delivered message and only for messages a business sends to users. The price depends on the message category and the recipient's country code. Rate cards are published per market and change from time to time, so check Meta's current pricing page instead of a number from a blog post.",
+            text: "[Meta charges per delivered message](tool:whatsapp) and only for messages a business sends to users. The price depends on the message category and the recipient's country code. Rate cards are published per market and change from time to time, so check Meta's current pricing page instead of a number from a blog post.",
           },
           {
             type: "p",
@@ -129,7 +129,7 @@ export const channelPages: SeoPageContent[] = [
             type: "ul",
             items: [
               "Zendesk: WhatsApp is added as a messaging channel in Admin Center (Channels > Messaging and social > Messaging). You need a Meta Business Manager that belongs to your business, and the person connecting the number must be an admin in it. Zendesk notes that agents can't respond more than 24 hours after the customer's last message, and that WhatsApp group messages are not supported.",
-              "Freshdesk: WhatsApp is a Freshdesk Omni channel with support for approved message templates. Per-number settings include linking an AI agent, routing to agent groups, template management, automations and SLA policies. Freshdesk's guide notes a limit of 250 business-initiated conversations per 24 hours until Meta's business verification is complete.",
+              "Freshdesk: WhatsApp is a Freshdesk Omni channel with support for approved message templates. Per-number settings include linking an AI agent, routing to agent groups, template management, automations and [SLA policies](sla-policies-explained). Freshdesk's guide notes a limit of 250 business-initiated conversations per 24 hours until Meta's business verification is complete.",
             ],
           },
           {
@@ -143,7 +143,7 @@ export const channelPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "TascaLab builds WhatsApp bots on top of the tools you already use, such as Zendesk, Freshdesk, Jira, Slack or internal systems, using APIs, webhooks, and Make or n8n. Chat bots with FAQs, info collection and handoff to your team are part of the Support Automation package ({{price:supportAutomation}} one-time). Every project includes 30 days of post-launch support and basic documentation, with no hidden fees, and most setups take 1–3 weeks. A free 30-minute Health Check call is a simple way to check whether WhatsApp fits your support volume.",
+            text: "TascaLab builds WhatsApp bots on top of the tools you already use, such as Zendesk, Freshdesk, Jira, Slack or internal systems, using APIs, webhooks, and Make or n8n. Chat bots with FAQs, info collection and [handoff to your team](chatbot-to-human-handoff) are part of the [Support Automation package](site:support) ({{price:supportAutomation}} one-time). Every project includes 30 days of post-launch support and basic documentation, with no hidden fees, and most setups take 1–3 weeks. A free 30-minute Health Check call is a simple way to check whether WhatsApp fits your support volume.",
           },
         ],
       },
@@ -324,7 +324,7 @@ export const channelPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "For bot-to-human handoff, the usual pattern is for the bot to open a ticket and relay agent replies back to the chat. Zendesk supports Telegram as a Sunshine Conversations channel in the Agent Workspace, which requires Suite Professional or above. Messages become tickets, and an agent's reply in Zendesk appears in the customer's messaging app.",
+            text: "For [bot-to-human handoff](chatbot-to-human-handoff), the usual pattern is for the bot to open a ticket and relay agent replies back to the chat. Zendesk supports Telegram as a Sunshine Conversations channel in the Agent Workspace, which requires Suite Professional or above. Messages become tickets, and an agent's reply in Zendesk appears in the customer's messaging app.",
           },
           {
             type: "p",
@@ -337,7 +337,7 @@ export const channelPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "TascaLab builds Telegram support bots that connect to the tools you already use, such as Zendesk, Freshdesk, Jira, Slack or internal systems, through APIs, webhooks, and Make or n8n. A Telegram bot with FAQs and basic info collection — alone or alongside a website widget — is part of the Support Automation package ({{price:supportAutomation}} one-time). Every project includes 30 days of post-launch support and basic documentation, and most setups take 1–3 weeks. You can start with a free 30-minute Health Check call.",
+            text: "TascaLab builds Telegram support bots that connect to the tools you already use, such as Zendesk, Freshdesk, Jira, Slack or internal systems, through APIs, webhooks, and Make or n8n. A Telegram bot with FAQs and basic info collection — alone or alongside a [website widget](website-chatbot-for-support) — is part of the [Support Automation package](site:support) ({{price:supportAutomation}} one-time). Every project includes 30 days of post-launch support and basic documentation, and most setups take 1–3 weeks. You can start with a free 30-minute Health Check call.",
           },
         ],
       },
@@ -536,7 +536,7 @@ export const channelPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "TascaLab builds Messenger bots that work on top of Zendesk, Freshdesk, Jira, Slack or your internal tools, using APIs, webhooks, and Make or n8n. Bots across Messenger, Instagram and WhatsApp, with handoff to your team, are part of the Support Automation package ({{price:supportAutomation}} one-time). Each project includes 30 days of post-launch support and basic documentation, and most setups take 1–3 weeks. Book a free 30-minute Health Check call to map your current Messenger flow.",
+            text: "TascaLab builds Messenger bots that work on top of Zendesk, Freshdesk, Jira, Slack or your internal tools, using APIs, webhooks, and Make or n8n. Bots across Messenger, [Instagram](instagram-dm-automation) and WhatsApp, with [handoff to your team](chatbot-to-human-handoff), are part of the [Support Automation package](site:support) ({{price:supportAutomation}} one-time). Each project includes 30 days of post-launch support and basic documentation, and most setups take 1–3 weeks. Book a free 30-minute Health Check call to map your current Messenger flow.",
           },
         ],
       },
@@ -714,7 +714,7 @@ export const channelPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "TascaLab sets up Instagram DM bots that answer common questions, collect details and hand conversations to your team in Zendesk, Freshdesk, Jira, Slack or an internal tool, built on APIs, webhooks, and Make or n8n. Instagram bots — alone or together with Messenger and your website — are part of the Support Automation package ({{price:supportAutomation}} one-time). Every project includes 30 days of post-launch support and basic documentation, and most setups take 1–3 weeks. The free 30-minute Health Check call is the place to start.",
+            text: "TascaLab sets up Instagram DM bots that answer common questions, collect details and hand conversations to your team in Zendesk, Freshdesk, Jira, Slack or an internal tool, built on APIs, webhooks, and Make or n8n. Instagram bots — alone or together with [Messenger](facebook-messenger-bot-customer-service) and your website — are part of the [Support Automation package](site:support) ({{price:supportAutomation}} one-time). Every project includes 30 days of post-launch support and basic documentation, and most setups take 1–3 weeks. The free 30-minute Health Check call is the place to start.",
           },
         ],
       },
@@ -835,7 +835,7 @@ export const channelPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "The handoff is where most website bots fail. A good one moves the customer to a person without making them repeat themselves. Both major helpdesks support this pattern:",
+            text: "The [handoff](chatbot-to-human-handoff) is where most website bots fail. A good one moves the customer to a person without making them repeat themselves. Both major helpdesks support this pattern:",
           },
           {
             type: "ul",
@@ -899,7 +899,7 @@ export const channelPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "TascaLab sets up website chatbots on top of the helpdesk you already use, such as Zendesk or Freshdesk, or connects a custom bot to Jira, Slack or internal tools through APIs, webhooks, and Make or n8n. Website chatbots with FAQs, info collection and handoff to your team are part of the Support Automation package ({{price:supportAutomation}} one-time). Every project includes 30 days of post-launch support and basic documentation, with no hidden fees, and most setups take 1–3 weeks. Start with a free 30-minute Health Check call.",
+            text: "TascaLab sets up website chatbots on top of the helpdesk you already use, such as Zendesk or Freshdesk, or connects a custom bot to Jira, Slack or internal tools through APIs, webhooks, and Make or n8n. Website chatbots with FAQs, info collection and handoff to your team are part of the [Support Automation package](site:support) ({{price:supportAutomation}} one-time). Every project includes 30 days of post-launch support and basic documentation, with no hidden fees, and most setups take 1–3 weeks. Start with a free 30-minute Health Check call.",
           },
         ],
       },
@@ -1091,7 +1091,7 @@ export const channelPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "TascaLab's listed bot channels are website, phone, WhatsApp, Telegram, Facebook Messenger and Instagram. SMS isn't on that list, but other channels with an API can be scoped on the free 30-minute Health Check call. TascaLab builds on top of the tools you already use, such as Zendesk, Freshdesk, Jira and Slack, through APIs, webhooks and Make or n8n. Chat bots are part of the Support Automation package ({{price:supportAutomation}} one-time). Every project includes 30 days of post-launch support, basic documentation and no hidden fees, and most setups take 1–3 weeks.",
+            text: "TascaLab's listed bot channels are website, phone, WhatsApp, Telegram, Facebook Messenger and Instagram. SMS isn't on that list, but other channels with an API can be scoped on the free 30-minute Health Check call. TascaLab builds on top of the tools you already use, such as Zendesk, Freshdesk, Jira and Slack, through APIs, webhooks and Make or n8n. [Chat bots](ai-chatbot-for-customer-support) are part of the [Support Automation package](site:support) ({{price:supportAutomation}} one-time). Every project includes 30 days of post-launch support, basic documentation and no hidden fees, and most setups take 1–3 weeks.",
           },
         ],
       },
@@ -1284,7 +1284,7 @@ export const channelPages: SeoPageContent[] = [
           },
           {
             type: "p",
-            text: "For handoff to agents, Zendesk lists Viber among the channels available through Sunshine Conversations. Adding Sunshine Conversations channels to the Agent Workspace requires Suite Professional or above, and you must also use messaging and the Agent Workspace. Messages then become tickets, and agent replies go back to the customer. Without that, the usual pattern is a small service that creates tickets through your helpdesk API and sends agent replies with send_message.",
+            text: "For [handoff to agents](chatbot-to-human-handoff), Zendesk lists Viber among the channels available through Sunshine Conversations. Adding Sunshine Conversations channels to the Agent Workspace requires Suite Professional or above, and you must also use messaging and the Agent Workspace. Messages then become tickets, and agent replies go back to the customer. Without that, the usual pattern is a small service that creates tickets through your helpdesk API and sends agent replies with send_message.",
           },
         ],
       },
@@ -1293,7 +1293,7 @@ export const channelPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "TascaLab's listed bot channels are website, phone, WhatsApp, Telegram, Facebook Messenger and Instagram. Viber isn't on that list, but other channels with an API can be scoped on the free 30-minute Health Check call. TascaLab builds on top of the tools you already use, such as Zendesk, Freshdesk, Jira and Slack, through APIs, webhooks and Make or n8n. Chat bots are part of the Support Automation package ({{price:supportAutomation}} one-time). Every project includes 30 days of post-launch support, basic documentation and no hidden fees, and most setups take 1–3 weeks.",
+            text: "TascaLab's listed bot channels are website, phone, WhatsApp, Telegram, Facebook Messenger and Instagram. Viber isn't on that list, but other channels with an API can be scoped on the free 30-minute Health Check call. TascaLab builds on top of the tools you already use, such as Zendesk, Freshdesk, Jira and Slack, through APIs, webhooks and Make or n8n. [Chat bots](ai-chatbot-for-customer-support) are part of the [Support Automation package](site:support) ({{price:supportAutomation}} one-time). Every project includes 30 days of post-launch support, basic documentation and no hidden fees, and most setups take 1–3 weeks.",
           },
         ],
       },

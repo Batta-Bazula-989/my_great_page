@@ -109,12 +109,12 @@ export const helpdeskPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "Triggers can route tickets by setting a group, an assignee or skills, but Zendesk also has dedicated routing features:",
+            text: "Triggers can [route tickets](ticket-routing-automation) by setting a group, an assignee or skills, but Zendesk also has dedicated routing features:",
           },
           {
             type: "ul",
             items: [
-              "Omnichannel routing pushes tickets from email, calls and messaging to agents based on their availability and capacity, and can also consider priority and skills.",
+              "[Omnichannel routing](omnichannel-customer-support) pushes tickets from email, calls and messaging to agents based on their availability and capacity, and can also consider priority and skills.",
               "Skills can be added to tickets by triggers and marked required or optional. Required skills limit which agents are eligible; optional skills can time out so the ticket falls back to the normal routing model.",
               "Standalone skills-based routing is a pull model: tickets are sorted by skill and agents pick work from skill-based views. It can't be used with voice or messaging tickets.",
             ],
@@ -146,7 +146,7 @@ export const helpdeskPages: SeoPageContent[] = [
             items: [
               "Routing new tickets to the right group by channel, form, language or keywords.",
               "Reminders and escalations for tickets that have waited too long for a reply.",
-              "Posting high-priority or VIP tickets to a Slack channel through a webhook.",
+              "Posting high-priority or VIP tickets to a [Slack channel](slack-support-automation) through a webhook.",
               "Pulling order or account data into a ticket through the API before an agent opens it.",
             ],
           },
@@ -157,7 +157,7 @@ export const helpdeskPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "TascaLab works on top of your existing Zendesk account, with no platform switch, using the Zendesk API, webhooks and Make or n8n where they fit. Ticket routing and categorization is part of the Support Automation package ({{price:supportAutomation}} one-time); Custom Automation for flows that span several systems is {{price:custom}}. Every project includes 30 days of post-launch support, basic documentation and no hidden fees, and most setups take 1–3 weeks. You can start with a free 30-minute Health Check call.",
+            text: "TascaLab works on top of your existing Zendesk account, with no platform switch, using the Zendesk API, webhooks and Make or n8n where they fit. Ticket routing and categorization is part of the [Support Automation package](site:support) ({{price:supportAutomation}} one-time); Custom Automation for flows that span several systems is {{price:custom}}. Every project includes 30 days of post-launch support, basic documentation and no hidden fees, and most setups take 1–3 weeks. You can start with a free 30-minute Health Check call.",
           },
         ],
       },
@@ -316,7 +316,7 @@ export const helpdeskPages: SeoPageContent[] = [
             type: "ul",
             items: [
               "The time limit you set should be at least one hour, since the rule only runs hourly.",
-              "They count calendar hours, not business hours.",
+              "They count calendar hours, not [business hours](tool:sla).",
               "They only process tickets updated within the last 30 days.",
               "They work on ticket properties only, not contact or company properties.",
             ],
@@ -339,7 +339,7 @@ export const helpdeskPages: SeoPageContent[] = [
             type: "ul",
             items: [
               "Round-robin: rotates tickets among available agents in the group, skipping agents who are at full capacity and giving the ticket to the eligible agent who was assigned one longest ago.",
-              "Load-balanced: sends each new ticket to the least-loaded agent until every agent reaches the configured maximum. Only tickets with an active SLA timer count toward load, so resolving a ticket or moving it to an SLA-off status frees capacity.",
+              "Load-balanced: sends each new ticket to the least-loaded agent until every agent reaches the configured maximum. Only tickets with an active [SLA timer](sla-policies-explained) count toward load, so resolving a ticket or moving it to an SLA-off status frees capacity.",
               "Skill-based: agents have skills ranked by priority, and a new ticket goes to an agent with the first matching skill. Freshdesk recommends a fallback skill, using the group as the condition, mapped last for all agents so no ticket stays unassigned.",
             ],
           },
@@ -372,7 +372,7 @@ export const helpdeskPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "TascaLab builds on your existing Freshdesk account, with no platform switch, using automation rules, webhooks, the Freshdesk API and Make or n8n where they help. Ticket routing and categorization is part of the Support Automation package ({{price:supportAutomation}} one-time); Custom Automation is {{price:custom}}. Each project includes 30 days of post-launch support and basic documentation, and most setups take 1–3 weeks. A free 30-minute Health Check call is the first step.",
+            text: "TascaLab builds on your existing Freshdesk account, with no platform switch, using automation rules, webhooks, the Freshdesk API and Make or n8n where they help. [Ticket routing](ticket-routing-automation) and categorization is part of the [Support Automation package](site:support) ({{price:supportAutomation}} one-time); Custom Automation is {{price:custom}}. Each project includes 30 days of post-launch support and basic documentation, and most setups take 1–3 weeks. A free 30-minute Health Check call is the first step.",
           },
         ],
       },
@@ -504,7 +504,7 @@ export const helpdeskPages: SeoPageContent[] = [
             items: [
               "Queues are filtered sets of work items that give agents a focused view of their work. They filter on fields like status, work type, assignee and priority, or on JQL. Agents can't create or edit queues; space admins do.",
               "Request types are the forms customers use to raise requests on the portal. Each request type links to exactly one work type: the request type handles naming and portal settings, while the work type holds the workflow and fields. One work type can back many request types.",
-              "SLAs measure time against goals. Each SLA has its own start, pause and stop conditions; pause is optional and is typically used while waiting for the customer to respond, and measurement stops as soon as any stop condition is met.",
+              "[SLAs](sla-policies-explained) measure time against goals. Each SLA has its own start, pause and stop conditions; pause is optional and is typically used while waiting for the customer to respond, and measurement stops as soon as any stop condition is met.",
             ],
           },
           {
@@ -571,7 +571,7 @@ export const helpdeskPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "TascaLab works on top of your existing Jira Service Management site, with no platform switch, combining native automation with APIs, webhooks and Make or n8n where a flow needs to reach other tools. Ticket routing and categorization is part of the Support Automation package ({{price:supportAutomation}} one-time); Custom Automation is {{price:custom}}. Every project includes 30 days of post-launch support and basic documentation, and most setups take 1–3 weeks. Start with a free 30-minute Health Check call.",
+            text: "TascaLab works on top of your existing Jira Service Management site, with no platform switch, combining native automation with APIs, webhooks and Make or n8n where a flow needs to reach other tools. [Ticket routing](ticket-routing-automation) and categorization is part of the [Support Automation package](site:support) ({{price:supportAutomation}} one-time); Custom Automation is {{price:custom}}. Every project includes 30 days of post-launch support and basic documentation, and most setups take 1–3 weeks. Start with a free 30-minute Health Check call.",
           },
         ],
       },
@@ -703,8 +703,8 @@ export const helpdeskPages: SeoPageContent[] = [
             type: "ul",
             items: [
               "Zendesk: agents can create tickets with the /zendesk shortcut, a message action that converts a Slack message into a ticket, the Zendesk app in the sidebar, or an @zendesk mention in a Slack Connect channel. Tickets created this way get the created_from_slack tag. Admins use triggers to decide which events post to which channels, and the Zendesk app must be invited to each channel that receives notifications.",
-              "Freshdesk: the Slack app can turn a channel message into a ticket, with the message as the description, and tickets can also be created from scratch inside Slack. Slack members who are not Freshdesk agents can create tickets too.",
-              "Jira Service Management: chat in Slack connects request channels, where people ask for help, to an agent channel. Agents can create a work item by reacting to a message with the :ticket: emoji, and request types must be connected to a request channel to be available there.",
+              "[Freshdesk](freshdesk-automation): the Slack app can turn a channel message into a ticket, with the message as the description, and tickets can also be created from scratch inside Slack. Slack members who are not Freshdesk agents can create tickets too.",
+              "[Jira Service Management](jira-service-management-automation): chat in Slack connects request channels, where people ask for help, to an agent channel. Agents can create a work item by reacting to a message with the :ticket: emoji, and request types must be connected to a request channel to be available there.",
             ],
           },
           {
@@ -762,7 +762,7 @@ export const helpdeskPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "TascaLab connects Slack to the helpdesk you already use (Zendesk, Freshdesk, Jira or internal tools) through APIs, webhooks and Make or n8n, with no platform switch. Automated reports delivered to Slack or email are part of the Support Automation package ({{price:supportAutomation}} one-time); Custom Automation for two-way Slack flows is {{price:custom}}. Every project includes 30 days of post-launch support and basic documentation, and most setups take 1–3 weeks. Start with a free 30-minute Health Check call.",
+            text: "TascaLab connects Slack to the helpdesk you already use (Zendesk, Freshdesk, Jira or internal tools) through APIs, webhooks and Make or n8n, with no platform switch. [Automated reports](automated-support-reporting) delivered to Slack or email are part of the [Support Automation package](site:support) ({{price:supportAutomation}} one-time); Custom Automation for two-way Slack flows is {{price:custom}}. Every project includes 30 days of post-launch support and basic documentation, and most setups take 1–3 weeks. Start with a free 30-minute Health Check call.",
           },
         ],
       },
@@ -896,7 +896,7 @@ export const helpdeskPages: SeoPageContent[] = [
           },
           {
             type: "p",
-            text: "SLAs are applied with an action too, but only one SLA can be added to a conversation. If a later workflow tries to apply another SLA, that action is ignored, so decide which workflow owns SLAs before you build several of them.",
+            text: "[SLAs](sla-policies-explained) are applied with an action too, but only one SLA can be added to a conversation. If a later workflow tries to apply another SLA, that action is ignored, so decide which workflow owns SLAs before you build several of them.",
           },
           {
             type: "p",
@@ -922,7 +922,7 @@ export const helpdeskPages: SeoPageContent[] = [
           },
           {
             type: "p",
-            text: "Plan the handoff as carefully as the answers. Decide which team inbox an escalated conversation should go to, and build that path in the workflow so it never sits unassigned.",
+            text: "Plan the [handoff](chatbot-to-human-handoff) as carefully as the answers. Decide which team inbox an escalated conversation should go to, and build that path in the workflow so it never sits unassigned.",
           },
         ],
       },
@@ -974,7 +974,7 @@ export const helpdeskPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "TascaLab builds on top of the tools you already use, with no platform switch, using APIs, webhooks and Make or n8n. Intercom has both a REST API and webhooks, so it can almost certainly be connected; the specific setup is confirmed on a free 30-minute Health Check call. Ticket routing and categorization is part of the Support Automation package ({{price:supportAutomation}} one-time), and Custom Automation for flows across several systems is {{price:custom}}. Every project includes 30 days of post-launch support, basic documentation and no hidden fees, and most setups take 1–3 weeks.",
+            text: "TascaLab builds on top of the tools you already use, with no platform switch, using APIs, webhooks and Make or n8n. Intercom has both a REST API and webhooks, so it can almost certainly be connected; the specific setup is confirmed on a free 30-minute Health Check call. [Ticket routing](ticket-routing-automation) and categorization is part of the [Support Automation package](site:support) ({{price:supportAutomation}} one-time), and Custom Automation for flows across several systems is {{price:custom}}. Every project includes 30 days of post-launch support, basic documentation and no hidden fees, and most setups take 1–3 weeks.",
           },
         ],
       },
@@ -1149,7 +1149,7 @@ export const helpdeskPages: SeoPageContent[] = [
           },
           {
             type: "p",
-            text: "SLA goals in help desk set targets for time to first reply, time to next reply and time to close. A goal can apply to all tickets, to tickets with a specific property value, or to a combination of properties, and each rule can be limited to set hours and a time zone. HubSpot's own examples include a shorter reply goal for enterprise customers and a faster response goal for chat than for email. Snoozing a ticket does not affect its SLA.",
+            text: "[SLA goals](sla-policies-explained) in help desk set targets for time to first reply, time to next reply and time to close. A goal can apply to all tickets, to tickets with a specific property value, or to a combination of properties, and each rule can be limited to set hours and a time zone. HubSpot's own examples include a shorter reply goal for enterprise customers and a faster response goal for chat than for email. Snoozing a ticket does not affect its SLA.",
           },
         ],
       },
@@ -1209,7 +1209,7 @@ export const helpdeskPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "TascaLab builds on top of the tools you already use, with no platform switch, using APIs, webhooks and Make or n8n. HubSpot has a documented API and webhook support, so it can almost certainly be connected; the specific setup is confirmed on a free 30-minute Health Check call. Ticket routing, categorization and automated reports by email or Slack are part of the Support Automation package ({{price:supportAutomation}} one-time), and Custom Automation across several systems is {{price:custom}}. Every project includes 30 days of post-launch support, basic documentation and no hidden fees, and most setups take 1–3 weeks.",
+            text: "TascaLab builds on top of the tools you already use, with no platform switch, using APIs, webhooks and Make or n8n. HubSpot has a documented API and webhook support, so it can almost certainly be connected; the specific setup is confirmed on a free 30-minute Health Check call. Ticket routing, categorization and [automated reports](automated-support-reporting) by email or Slack are part of the [Support Automation package](site:support) ({{price:supportAutomation}} one-time), and Custom Automation across several systems is {{price:custom}}. Every project includes 30 days of post-launch support, basic documentation and no hidden fees, and most setups take 1–3 weeks.",
           },
         ],
       },

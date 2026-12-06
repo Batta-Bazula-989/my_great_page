@@ -149,7 +149,7 @@ export const guidePages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "For sales and RevOps work, the connectors that matter most are the CRM and the outreach tool. All three tools have ready-made apps for HubSpot and lemlist. Attio is where they differ: Make and Zapier have Attio apps, but n8n has no built-in Attio node. The table shows what each vendor's directory listed in December 2026, including who maintains the app where the vendor says so.",
+            text: "For sales and RevOps work, the connectors that matter most are the CRM and the outreach tool. All three tools have ready-made apps for [HubSpot and lemlist](lemlist-hubspot-attio-reply-sync). Attio is where they differ: Make and Zapier have Attio apps, but n8n has no built-in Attio node. The table shows what each vendor's directory listed in December 2026, including who maintains the app where the vendor says so.",
           },
           {
             type: "table",
@@ -213,7 +213,7 @@ export const guidePages: SeoPageContent[] = [
               "You want a hosted tool with EU data storage set per organization: Make's EU data center option covers this.",
               "Your team already uses Zapier and your flows are short: triggers and filters don't use tasks, so simple notifications stay cheap.",
               "Your workflows have many steps and run on every lead or ticket: compare n8n's per-run executions with per-step credits or tasks at your real volume.",
-              "Your CRM is Attio: Make and Zapier have ready-made Attio apps. In n8n you call Attio's API with the HTTP Request node.",
+              "Your CRM is Attio: Make and Zapier have ready-made Attio apps. In n8n you call [Attio's API](attio-workflows-automation) with the HTTP Request node.",
             ],
           },
           {
@@ -339,7 +339,7 @@ export const guidePages: SeoPageContent[] = [
           },
           {
             type: "p",
-            text: "The chatbot disclosure in Article 50(1) is a provider duty. The labelling duties in Article 50(3) and 50(4) are deployer duties. If your company builds a support assistant and runs it under its own brand, read both definitions carefully against how the system was built and who puts it in front of customers.",
+            text: "The chatbot disclosure in Article 50(1) is a provider duty. The labelling duties in Article 50(3) and 50(4) are deployer duties. If your company builds a [support assistant](ai-chatbot-for-customer-support) and runs it under its own brand, read both definitions carefully against how the system was built and who puts it in front of customers.",
           },
         ],
       },
@@ -439,7 +439,7 @@ export const guidePages: SeoPageContent[] = [
           },
           {
             type: "p",
-            text: "TascaLab builds chat and voice bots on top of the tools you already use (Zendesk, Freshdesk, Jira, Slack and internal tools). Chat and voice bots are part of the Support Automation package, {{price:supportAutomation}} one-time. Every project includes basic documentation and 30 days of post-launch support.",
+            text: "TascaLab builds chat and [voice bots](ai-voice-bot-for-customer-service) on top of the tools you already use (Zendesk, Freshdesk, Jira, Slack and internal tools). Chat and voice bots are part of the [Support Automation package](site:support), {{price:supportAutomation}} one-time. Every project includes basic documentation and 30 days of post-launch support.",
           },
         ],
       },
@@ -504,7 +504,7 @@ export const guidePages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "A support automation touches personal data at several points, often more than the team realises. Mapping them is the first practical step, because each one is a place where data minimisation, retention and vendor contracts come into play.",
+            text: "A [support automation](what-is-customer-support-automation) touches personal data at several points, often more than the team realises. Mapping them is the first practical step, because each one is a place where data minimisation, retention and vendor contracts come into play.",
           },
           {
             type: "ul",
@@ -594,7 +594,7 @@ export const guidePages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "Where your automation runs decides where its data is stored. Make offers two data center locations, the United States and the European Union. You choose one when you create an organization, it can't be changed later, and it decides where your data is stored and processed. If you self-host n8n, its execution settings control how much execution data is kept. The documented default is a maximum of 10,000 stored executions, and 0 means no limit.",
+            text: "Where your automation runs decides where its data is stored. Make offers two data center locations, the United States and the European Union. You choose one when you create an organization, it can't be changed later, and it decides where your data is stored and processed. If you [self-host n8n](n8n-vs-make-vs-zapier), its execution settings control how much execution data is kept. The documented default is a maximum of 10,000 stored executions, and 0 means no limit.",
           },
           {
             type: "p",
@@ -613,7 +613,7 @@ export const guidePages: SeoPageContent[] = [
               "Prune automation execution logs and turn off full payload logging where you don't need it.",
               "Design a way to find, export or delete one customer's data across the bot, the helpdesk and the logs, so individual requests don't need a manual search.",
               "Send sensitive or high-impact cases to a human agent instead of letting the bot decide.",
-              "Remember that chatbots also fall under the EU AI Act's separate transparency rules.",
+              "Remember that chatbots also fall under the [EU AI Act](eu-ai-act-chatbot-rules)'s separate transparency rules.",
             ],
           },
           {
@@ -771,7 +771,7 @@ export const guidePages: SeoPageContent[] = [
           },
           {
             type: "p",
-            text: "A chat widget or support bot that runs on your website or app is part of the interface customers use, so it makes sense to hold it to the same perceivable, operable, understandable and robust test. Your help desk, staffed by people or bots, should also be ready to answer questions about the accessibility of your service.",
+            text: "A [chat widget](website-chatbot-for-support) or support bot that runs on your website or app is part of the interface customers use, so it makes sense to hold it to the same perceivable, operable, understandable and robust test. Your help desk, staffed by people or bots, should also be ready to answer questions about the accessibility of your service.",
           },
         ],
       },
@@ -792,7 +792,7 @@ export const guidePages: SeoPageContent[] = [
               "Avoid short inactivity timeouts that close the chat, or warn before closing and let the customer continue.",
               "Keep bot replies short and plain, and give customers an easy way to reach a person, with the conversation history passed along.",
               "Teach the bot and your agents to answer questions about your service's accessibility and to point to your Article 13 information.",
-              "Offer more than one contact channel, such as chat and email, and give voice bot callers a text-based alternative.",
+              "Offer more than one contact channel, such as chat and email, and give [voice bot](ai-voice-bot-for-customer-service) callers a text-based alternative.",
             ],
           },
           {
@@ -805,7 +805,7 @@ export const guidePages: SeoPageContent[] = [
           },
           {
             type: "p",
-            text: "TascaLab builds chat and voice bots on top of the tools you already use, such as Zendesk, Freshdesk, Jira and Slack. Chat and voice bots are part of the Support Automation package, {{price:supportAutomation}} one-time. Every project includes basic documentation and 30 days of post-launch support. You can start with a free 30-minute Health Check call.",
+            text: "TascaLab builds chat and voice bots on top of the tools you already use, such as Zendesk, Freshdesk, Jira and Slack. Chat and voice bots are part of the [Support Automation package](site:support), {{price:supportAutomation}} one-time. Every project includes basic documentation and 30 days of post-launch support. You can start with a free 30-minute Health Check call.",
           },
         ],
       },
@@ -962,7 +962,7 @@ export const guidePages: SeoPageContent[] = [
           },
           {
             type: "p",
-            text: "You can extend the same pattern. Send urgent tickets to a separate Slack channel, or look up the customer's organization with the Organization resource before you choose a group.",
+            text: "You can extend the same pattern. Send urgent tickets to a separate [Slack channel](slack-support-automation), or look up the customer's organization with the Organization resource before you choose a group.",
           },
         ],
       },
@@ -993,7 +993,7 @@ export const guidePages: SeoPageContent[] = [
           },
           {
             type: "p",
-            text: "TascaLab builds Zendesk automations like this with n8n, Make, APIs and webhooks, on top of the tools you already use. Ticket routing and categorization is part of the Support Automation package ({{price:supportAutomation}} one-time), and Custom Automation projects are {{price:custom}}. Most setups take 1 to 3 weeks, and every project includes basic documentation and 30 days of post-launch support. You can start with a free 30-minute Health Check call.",
+            text: "TascaLab builds [Zendesk automations](zendesk-automation) like this with n8n, Make, APIs and webhooks, on top of the tools you already use. [Ticket routing](ticket-routing-automation) and categorization is part of the [Support Automation package](site:support) ({{price:supportAutomation}} one-time), and Custom Automation projects are {{price:custom}}. Most setups take 1 to 3 weeks, and every project includes basic documentation and 30 days of post-launch support. You can start with a free 30-minute Health Check call.",
           },
         ],
       },
@@ -1073,7 +1073,7 @@ export const guidePages: SeoPageContent[] = [
             items: [
               "Zapier counts tasks: one for each successful action. Triggers, Filter and Paths steps, built-in apps such as Formatter, Delay and Looping, and action steps that error or halt don't use tasks.",
               "Make counts operations and bills them as credits. An operation is a single module run to process data or check for new data, so each scheduled check by a polling trigger counts, even when it finds nothing.",
-              "n8n counts executions: one run of a whole workflow, regardless of how many steps it has. Only production executions count toward a paid plan's quota. Manual runs, error workflow runs and polls that find no new data don't.",
+              "[n8n counts executions](n8n-vs-make-vs-zapier): one run of a whole workflow, regardless of how many steps it has. Only production executions count toward a paid plan's quota. Manual runs, error workflow runs and polls that find no new data don't.",
             ],
           },
           {
@@ -1220,7 +1220,7 @@ export const guidePages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "TascaLab migrates Zapier and Make automations to n8n as a Custom Automation project ({{price:custom}}, fixed price). I inventory what you run, rebuild each Zap or scenario in your own n8n Cloud or self-hosted instance, set up credentials, webhooks and error alerts, and run old and new side by side before the switch. Most setups take 1–3 weeks, and every project includes basic documentation and 30 days of post-launch support. You can start with a free 30-minute Health Check call.",
+            text: "TascaLab migrates Zapier and Make automations to n8n as a [Custom Automation project](site:crm) ({{price:custom}}, fixed price). I inventory what you run, rebuild each Zap or scenario in your own n8n Cloud or self-hosted instance, set up credentials, webhooks and error alerts, and run old and new side by side before the switch. Most setups take 1–3 weeks, and every project includes basic documentation and 30 days of post-launch support. You can start with a free 30-minute Health Check call.",
           },
           {
             type: "p",

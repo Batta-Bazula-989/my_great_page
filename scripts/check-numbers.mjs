@@ -18,7 +18,9 @@ const numbers = (p) => {
   const text = [p.title, p.description, p.h1, p.intro, ...p.keyFacts,
     ...p.sections.flatMap((s) => [s.heading, ...s.blocks.flatMap((b) =>
       b.type === "table" ? [b.caption ?? "", ...b.head, ...b.rows.flat()] : "items" in b ? b.items : [b.text])]),
-    ...p.faqs.flatMap((f) => [f.q, f.a])].join(" \n ");
+    ...p.faqs.flatMap((f) => [f.q, f.a])].join(" \n ")
+    // In-text links: keep the anchor text, drop the target (see src/content/inlineLinks.ts).
+    .replace(/\[([^\]\n]+)\]\([A-Za-z0-9:-]+\)/g, "$1");
   const found = text.replace(/(\d)[.,   ](?=\d{3}\b)/g, "$1").match(/\d+/g) ?? [];
   const counts = {};
   for (const n of found) counts[n] = (counts[n] ?? 0) + 1;

@@ -3,6 +3,9 @@
 
 export type CategoryId = "services" | "helpdesks" | "channels" | "basics" | "guides" | "crm";
 
+// Paragraphs, list items, notes and table body cells can link to other pages inline:
+// [anchor text](target), with an English article slug, tool:<id> or site:<id> as the target.
+// See src/content/inlineLinks.ts.
 export type Block =
   | { type: "p"; text: string }
   | { type: "ul"; items: string[] }

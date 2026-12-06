@@ -131,7 +131,7 @@ export const servicesPages: SeoPageContent[] = [
           },
           {
             type: "p",
-            text: "Neither is better by default. A sensible order is to check what the native agent covers first, and build custom only for the specific gap: a channel, a lookup, or a handoff rule the native tool can't express.",
+            text: "Neither is better by default. A sensible order is to check what the native agent covers first, and build custom only for the specific gap: a channel, a lookup, or a [handoff rule](chatbot-to-human-handoff) the native tool can't express.",
           },
         ],
       },
@@ -166,7 +166,7 @@ export const servicesPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "If you serve customers in the EU, Article 50 of the AI Act applies from 2 August 2026. According to the European Commission's FAQ, providers must design systems such as chatbots so that people are informed they're interacting with AI from the start of the first interaction, in a clear and distinguishable way. The exception, where this is obvious to a reasonably well-informed person, should be interpreted restrictively, the Commission says.",
+            text: "If you serve customers in the EU, [Article 50 of the AI Act](eu-ai-act-chatbot-rules) applies from 2 August 2026. According to the European Commission's FAQ, providers must design systems such as chatbots so that people are informed they're interacting with AI from the start of the first interaction, in a clear and distinguishable way. The exception, where this is obvious to a reasonably well-informed person, should be interpreted restrictively, the Commission says.",
           },
           {
             type: "p",
@@ -195,7 +195,7 @@ export const servicesPages: SeoPageContent[] = [
           },
           {
             type: "p",
-            text: "Available channels: website, WhatsApp, Telegram, Facebook Messenger and Instagram, plus phone through the voice bot. Most setups take 1–3 weeks, and every project includes 30 days of post-launch support and basic documentation, with no hidden fees. A free 30-minute Health Check call is the starting point.",
+            text: "Available channels: website, WhatsApp, Telegram, Facebook Messenger and Instagram, plus phone through the [voice bot](ai-voice-bot-for-customer-service). Most setups take 1–3 weeks, and every project includes 30 days of post-launch support and basic documentation, with no hidden fees. A free 30-minute Health Check call is the starting point.",
           },
         ],
       },
@@ -379,7 +379,7 @@ export const servicesPages: SeoPageContent[] = [
           },
           {
             type: "p",
-            text: "European Union. Article 50 of the AI Act applies from 2 August 2026 and requires AI systems that interact directly with people to be designed so that those people know they're dealing with AI, unless it's obvious. The Commission's FAQ says people must be informed from the start of the first interaction. For a voice bot, the practical answer is a short disclosure in the greeting.",
+            text: "European Union. [Article 50 of the AI Act](eu-ai-act-chatbot-rules) applies from 2 August 2026 and requires AI systems that interact directly with people to be designed so that those people know they're dealing with AI, unless it's obvious. The Commission's FAQ says people must be informed from the start of the first interaction. For a voice bot, the practical answer is a short disclosure in the greeting.",
           },
           {
             type: "note",
@@ -408,7 +408,7 @@ export const servicesPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "TascaLab builds voice bots that cover inbound calls, triage and handover to your team, as part of the Support Automation package ({{price:supportAutomation}} one-time). The bot connects to the tools you already use — Zendesk, Freshdesk, Jira, Slack or internal systems — through APIs and webhooks, so call outcomes arrive as tickets or messages your team already watches. It's built as a filter in front of your team, not a replacement for it.",
+            text: "TascaLab builds voice bots that cover inbound calls, triage and [handover to your team](chatbot-to-human-handoff), as part of the [Support Automation package](site:support) ({{price:supportAutomation}} one-time). The bot connects to the tools you already use — Zendesk, Freshdesk, Jira, Slack or internal systems — through APIs and webhooks, so call outcomes arrive as tickets or messages your team already watches. It's built as a filter in front of your team, not a replacement for it.",
           },
           {
             type: "p",
@@ -591,15 +591,15 @@ export const servicesPages: SeoPageContent[] = [
           },
           {
             type: "p",
-            text: "Zendesk. Omnichannel routing only sends work to agents whose status makes them eligible for that channel, and capacity rules cap how many tickets per channel an agent holds at once. Skills can be marked required or optional: optional skills are dropped after a skills timeout so the ticket can reach a wider pool, while required skills never time out. Queue order depends on ticket age, priority or the nearest SLA breach, depending on your plan and configuration.",
+            text: "Zendesk. [Omnichannel routing](omnichannel-customer-support) only sends work to agents whose status makes them eligible for that channel, and capacity rules cap how many tickets per channel an agent holds at once. Skills can be marked required or optional: optional skills are dropped after a skills timeout so the ticket can reach a wider pool, while required skills never time out. Queue order depends on ticket age, priority or the nearest SLA breach, depending on your plan and configuration.",
           },
           {
             type: "p",
-            text: "Freshdesk. By default, ticket creation rules stop at the first enabled rule whose conditions match, so put specific rules above generic ones; you can switch to running all matching rules. Freshdesk advises assigning a group before an agent, because assigning an agent without a group can leave the ticket unassigned. In skill-based assignment, a ticket that matches no skill stays unassigned until someone assigns it, so create a fallback skill with the group as its condition. In round-robin, Omniroute skips agents at their limit and gives the next ticket to the agent whose last assignment is oldest.",
+            text: "[Freshdesk](freshdesk-automation). By default, ticket creation rules stop at the first enabled rule whose conditions match, so put specific rules above generic ones; you can switch to running all matching rules. Freshdesk advises assigning a group before an agent, because assigning an agent without a group can leave the ticket unassigned. In skill-based assignment, a ticket that matches no skill stays unassigned until someone assigns it, so create a fallback skill with the group as its condition. In round-robin, Omniroute skips agents at their limit and gives the next ticket to the agent whose last assignment is oldest.",
           },
           {
             type: "p",
-            text: "Jira Service Management. Routing is built with automation rules: a trigger such as a new work item, conditions on the request type or fields, and actions such as assign. With the balanced workload method, each person gets an equal share of work items within a scope you set with JQL; without a JQL restriction, the rule counts assigned items across the whole project. Round-robin cycles through the listed people in order.",
+            text: "[Jira Service Management](jira-service-management-automation). Routing is built with automation rules: a trigger such as a new work item, conditions on the request type or fields, and actions such as assign. With the balanced workload method, each person gets an equal share of work items within a scope you set with JQL; without a JQL restriction, the rule counts assigned items across the whole project. Round-robin cycles through the listed people in order.",
           },
         ],
       },
@@ -629,7 +629,7 @@ export const servicesPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "TascaLab sets up ticket routing and categorization as part of the Support Automation package ({{price:supportAutomation}} one-time), working on top of the helpdesk you already have — Zendesk, Freshdesk or Jira — using its native rules where they're enough, and APIs, webhooks or Make/n8n where they aren't, for example to categorize tickets before your native routing assigns them. There's no platform switch.",
+            text: "TascaLab sets up ticket routing and categorization as part of the [Support Automation package](site:support) ({{price:supportAutomation}} one-time), working on top of the helpdesk you already have — Zendesk, Freshdesk or Jira — using its native rules where they're enough, and APIs, webhooks or Make/n8n where they aren't, for example to categorize tickets before your native routing assigns them. There's no platform switch.",
           },
           {
             type: "p",
@@ -768,7 +768,7 @@ export const servicesPages: SeoPageContent[] = [
           },
           {
             type: "p",
-            text: "Definitions matter more than the dashboard. Decide whether you report medians or averages, business hours or calendar hours, and which tickets count (merged, spam, bot-only). Write the definitions down and keep them stable, or week-over-week comparisons stop meaning anything.",
+            text: "Definitions matter more than the dashboard. Decide whether you report medians or averages, [business hours](tool:sla) or calendar hours, and which tickets count (merged, spam, bot-only). Write the definitions down and keep them stable, or week-over-week comparisons stop meaning anything.",
           },
         ],
       },
@@ -862,8 +862,8 @@ export const servicesPages: SeoPageContent[] = [
             items: [
               "Tickets created, solved and still open, with the change in backlog.",
               "Median first reply time against your target.",
-              "Median full resolution time, plus the number of reopened tickets.",
-              "SLA achievement, with links to the tickets that breached.",
+              "Median full [resolution time](customer-support-metrics), plus the number of reopened tickets.",
+              "[SLA achievement](sla-policies-explained), with links to the tickets that breached.",
               "CSAT for the week and one notable comment, if your surveys collect them.",
             ],
           },
@@ -874,7 +874,7 @@ export const servicesPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "TascaLab sets up automated reporting as part of the Support Automation package ({{price:supportAutomation}} one-time), delivering your support metrics to email or Slack on a schedule. It works on top of Zendesk, Freshdesk, Jira and your internal tools through their APIs and Make or n8n, so nothing changes in how your team works day to day.",
+            text: "TascaLab sets up automated reporting as part of the [Support Automation package](site:support) ({{price:supportAutomation}} one-time), delivering your support metrics to email or Slack on a schedule. It works on top of Zendesk, Freshdesk, Jira and your internal tools through their APIs and Make or n8n, so nothing changes in how your team works day to day.",
           },
           {
             type: "p",
@@ -974,7 +974,7 @@ export const servicesPages: SeoPageContent[] = [
             type: "ul",
             items: [
               "Zendesk. Every account has a system support address, support@yoursubdomain.zendesk.com. You add your own address as a support address, set up forwarding in your email provider, then verify it. Zendesk recommends automatic forwarding at the server level, not manual forwarding or auto-forwarding from an email client, and notes that after you fix a failed setup it can take up to 48 hours to be recognized.",
-              "Freshdesk. Add the address under Admin > Channels > Email > New Support Email. With the default Freshworks mail server, you create a forwarding rule in your mailbox that sends mail to the address Freshdesk generates; emails become tickets only after that rule exists. Alternatively, connect a Gmail or Microsoft 365 mailbox directly by signing in.",
+              "[Freshdesk](freshdesk-automation). Add the address under Admin > Channels > Email > New Support Email. With the default Freshworks mail server, you create a forwarding rule in your mailbox that sends mail to the address Freshdesk generates; emails become tickets only after that rule exists. Alternatively, connect a Gmail or Microsoft 365 mailbox directly by signing in.",
             ],
           },
           {
@@ -1066,7 +1066,7 @@ export const servicesPages: SeoPageContent[] = [
           },
           {
             type: "p",
-            text: "Any AI reply is only as good as the articles it draws on, so fix the knowledge base before you switch on automatic answers. Then decide where automation stops. Hand the thread to a person when:",
+            text: "Any AI reply is only as good as the articles it draws on, so fix the [knowledge base](ai-knowledge-base-for-customer-support) before you switch on automatic answers. Then decide where automation stops. Hand the thread to a person when:",
           },
           {
             type: "ul",
@@ -1089,7 +1089,7 @@ export const servicesPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "TascaLab sets this up on top of the helpdesk you already use — Zendesk, Freshdesk or Jira — with native triggers and rules where they're enough, and APIs, webhooks or Make/n8n where they aren't. There's no platform switch. Classifying and routing incoming email fits the Support Automation package ({{price:supportAutomation}} one-time); multi-step workflows, such as reading an order number from an email and looking it up in another system, are Custom Automation ({{price:custom}}).",
+            text: "TascaLab sets this up on top of the helpdesk you already use — Zendesk, Freshdesk or Jira — with native triggers and rules where they're enough, and APIs, webhooks or Make/n8n where they aren't. There's no platform switch. Classifying and [routing incoming email](ticket-routing-automation) fits the [Support Automation package](site:support) ({{price:supportAutomation}} one-time); multi-step workflows, such as reading an order number from an email and looking it up in another system, are Custom Automation ({{price:custom}}).",
           },
           {
             type: "p",
@@ -1200,7 +1200,7 @@ export const servicesPages: SeoPageContent[] = [
           },
           {
             type: "p",
-            text: "The major helpdesks build this in. Zendesk's AI agents can use generative replies on messaging and email, connected to multiple knowledge sources, with search rules that control which sources are searched under specific conditions. In Jira Service Management, articles from a linked Confluence space show up in the help center, in knowledge base search and in the virtual service agent.",
+            text: "The major helpdesks build this in. Zendesk's AI agents can use generative replies on messaging and email, connected to multiple knowledge sources, with search rules that control which sources are searched under specific conditions. In [Jira Service Management](jira-service-management-automation), articles from a linked Confluence space show up in the help center, in knowledge base search and in the virtual service agent.",
           },
         ],
       },
@@ -1330,7 +1330,7 @@ export const servicesPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "TascaLab builds chatbots on top of the tools you already use — Zendesk, Freshdesk, Jira, Slack or internal systems — through APIs, webhooks and Make or n8n, so your knowledge base stays where it is. Chat bots are part of the Support Automation package ({{price:supportAutomation}} one-time), across your website, phone, WhatsApp, Telegram, Facebook Messenger and Instagram. Upkeep workflows, such as review reminders for stale articles, fit Custom Automation ({{price:custom}}).",
+            text: "TascaLab builds chatbots on top of the tools you already use — Zendesk, Freshdesk, Jira, Slack or internal systems — through APIs, webhooks and Make or n8n, so your knowledge base stays where it is. [Chat bots](ai-chatbot-for-customer-support) are part of the [Support Automation package](site:support) ({{price:supportAutomation}} one-time), across your website, phone, WhatsApp, Telegram, Facebook Messenger and Instagram. Upkeep workflows, such as review reminders for stale articles, fit Custom Automation ({{price:custom}}).",
           },
           {
             type: "p",

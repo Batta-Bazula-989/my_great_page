@@ -11,6 +11,7 @@ import { RECENT_WORK_GUIDES, SERVICE_CONFIG } from "./site/config";
 import { SITE_PAGE_IDS, SITE_SLUGS } from "./site/slugs";
 import { SERVICE_IDS, type SiteSection } from "./site/types";
 import { BLOG_PATH } from "@/i18n/config";
+import { hasBrokenLinkSyntax, inlineLinkTargets, linkableStrings } from "./inlineLinks";
 
 const priceTokens = (p: TranslatedPage) => (JSON.stringify(p).match(/\{\{price:\w+\}\}/g) ?? []).sort();
 
@@ -24,6 +25,30 @@ const blockShape = (b: Block) => {
     default:
       return b.type;
   }
+};
+
+// In-text links (src/content/inlineLinks.ts) must point at a page that exists, and appear only where the
+// renderer turns them into links; anywhere else the reader would see the raw brackets.
+const linkTargetOk = (target: string, self?: string) => {
+  if (target.startsWith("tool:")) return (TOOL_IDS as string[]).includes(target.slice(5));
+  if (target.startsWith("site:")) return (SITE_PAGE_IDS as string[]).includes(target.slice(5));
+  return !!englishPage(target) && target !== self;
+};
+
+const inlineLinkProblems = (blocks: Block[], self?: string): string[] => {
+  const problems: string[] = [];
+  for (const b of blocks) {
+    for (const text of linkableStrings(b)) {
+      for (const target of inlineLinkTargets(text))
+        if (!linkTargetOk(target, self))
+          problems.push(`bad in-text link target: ${target} (use another page's English slug, tool:<id> or site:<about|lead|crm|support>)`);
+      if (hasBrokenLinkSyntax(text)) problems.push(`broken in-text link syntax: ${text.slice(0, 80)}`);
+    }
+    if (b.type === "table")
+      for (const text of [b.caption ?? "", ...b.head])
+        if (text.includes("](")) problems.push(`links don't work in a table caption or header: ${text.slice(0, 60)}`);
+  }
+  return problems;
 };
 
 const pageProblems = (locale: Locale, p: TranslatedPage, slugs: Set<string>, keys: Set<string>): string[] => {
@@ -61,6 +86,11 @@ const pageProblems = (locale: Locale, p: TranslatedPage, slugs: Set<string>, key
 
   for (const token of priceTokens(p))
     if (!PACKAGES.some((pkg) => token === `{{price:${pkg.id}}}`)) problems.push(`${where} unknown price token ${token}`);
+
+  for (const problem of inlineLinkProblems(p.sections.flatMap((s) => s.blocks), p.key)) problems.push(`${where} ${problem}`);
+  const plainFields = [p.title, p.description, p.navLabel, p.h1, p.intro, ...p.keyFacts, ...p.sections.map((s) => s.heading), ...p.faqs.flatMap((f) => [f.q, f.a])];
+  for (const text of plainFields)
+    if (text.includes("](")) problems.push(`${where} in-text links only work in section blocks: ${text.slice(0, 60)}`);
 
   if (locale === "en") return problems;
 
@@ -127,6 +157,7 @@ const sitePageProblems = (locale: Locale): string[] => {
     if (page.description.length < 120 || page.description.length > 160)
       problems.push(`${where} description is ${page.description.length} chars (want 120–160)`);
     if (page.navLabel.length > 34) problems.push(`${where} navLabel is ${page.navLabel.length} chars (max 34)`);
+    for (const s of page.sections) for (const problem of inlineLinkProblems(s.blocks)) problems.push(`${where} ${problem}`);
     const tokens = (x: unknown) => (JSON.stringify(x).match(/\{\{price:\w+\}\}/g) ?? []).sort().join();
     for (const token of JSON.stringify(page).match(/\{\{price:\w+\}\}/g) ?? [])
       if (!PACKAGES.some((pkg) => token === `{{price:${pkg.id}}}`)) problems.push(`${where} unknown price token ${token}`);

@@ -52,6 +52,13 @@ copy; imperatives like "Zarezerwuj"), sv "du". Use the terms local support teams
 Plain text, no Markdown/HTML. Valid TypeScript strings with straight double quotes; escape inner `"` as `\"`
 (or use typographic quotes „…“ / « … » / “…” where natural for the language).
 
+The one exception is an in-text link, written `[anchor text](target)` in English block text (see
+`src/content/inlineLinks.ts`). Keep the brackets and the target exactly; translate only the anchor text, and put
+it around the words that mean the same in your sentence: `[routing rules](ticket-routing-automation)` →
+de `[Routing-Regeln](ticket-routing-automation)`. The target stays the English slug; every language resolves it
+to its own URL. English pages gained these links after most translations were made, so older translations may
+have none; add them when a language is reviewed for indexing.
+
 ## Check your work
 `node scripts/check-content.mjs <locale>` — fix every problem reported for YOUR pages. Lines saying
 "missing translation of <key>" for pages that another translator owns can be ignored.

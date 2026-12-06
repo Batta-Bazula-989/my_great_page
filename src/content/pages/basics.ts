@@ -82,7 +82,7 @@ export const basicsPages: SeoPageContent[] = [
           },
           {
             type: "p",
-            text: "Routing is often where automation pays off first, because it touches every ticket. Zendesk's intelligent triage, for example, classifies new tickets by topic, sentiment and language, and can route them through omnichannel routing, skills-based routing or triggers. Simpler setups use keyword or form-field rules to set the group and priority.",
+            text: "Routing is often where automation pays off first, because it touches every ticket. Zendesk's intelligent triage, for example, classifies new tickets by topic, sentiment and language, and can route them through [omnichannel routing](omnichannel-customer-support), skills-based routing or triggers. Simpler setups use keyword or form-field rules to set the group and priority.",
           },
         ],
       },
@@ -106,7 +106,7 @@ export const basicsPages: SeoPageContent[] = [
           },
           {
             type: "p",
-            text: "Whatever you automate, keep a visible way to reach a person and pass the conversation history along, so the customer doesn't have to repeat themselves. Our guide to chatbot-to-human handoff covers how to do that.",
+            text: "Whatever you automate, keep a visible way to reach a person and pass the conversation history along, so the customer doesn't have to repeat themselves. Our guide to [chatbot-to-human handoff](chatbot-to-human-handoff) covers how to do that.",
           },
         ],
       },
@@ -152,7 +152,7 @@ export const basicsPages: SeoPageContent[] = [
               "Fix routing and auto-replies first. They touch every ticket and are easy to verify.",
               "Turn repeated answers into macros or canned responses before you put them in a bot.",
               "Add a bot for the most common, low-risk questions, with a clear handoff to a person.",
-              "Measure first response time, resolution time and CSAT before and after each change, so you know what actually helped.",
+              "Measure [first response time](customer-support-metrics), resolution time and CSAT before and after each change, so you know what actually helped.",
             ],
           },
         ],
@@ -162,7 +162,7 @@ export const basicsPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "TascaLab is a one-person practice run by Roman Zakharenko that builds support automation on top of the tools you already use, including Zendesk, Freshdesk, Jira and Slack, with APIs, webhooks and Make or n8n. Chat and voice bots, ticket routing and categorization and automated reports are part of the Support Automation package ({{price:supportAutomation}} one-time). Most setups take 1–3 weeks and come with basic documentation, 30 days of post-launch support and no hidden fees. You can start with a free 30-minute Health Check call.",
+            text: "TascaLab is a one-person practice run by Roman Zakharenko that builds support automation on top of the tools you already use, including Zendesk, Freshdesk, Jira and Slack, with APIs, webhooks and Make or n8n. Chat and [voice bots](ai-voice-bot-for-customer-service), [ticket routing](ticket-routing-automation) and categorization and automated reports are part of the [Support Automation package](site:support) ({{price:supportAutomation}} one-time). Most setups take 1–3 weeks and come with basic documentation, 30 days of post-launch support and no hidden fees. You can start with a free 30-minute Health Check call.",
           },
         ],
       },
@@ -321,7 +321,7 @@ export const basicsPages: SeoPageContent[] = [
               "The reason for the handoff: customer request, no match, sensitive topic or business rule",
               "Identity details such as name, email or account ID, and whether they were verified",
               "Structured fields the bot collected, such as order number or product",
-              "Tags or a category, so routing rules send the conversation to the right group",
+              "Tags or a category, so [routing rules](ticket-routing-automation) send the conversation to the right group",
             ],
           },
           {
@@ -339,7 +339,7 @@ export const basicsPages: SeoPageContent[] = [
             items: [
               "Zendesk: escalation blocks in the AI agent dialogue builder decide where a conversation goes when the AI agent can't resolve it, for example forwarding it to an agent. An availability block can check business hours or agent availability before the escalation runs.",
               "Freshdesk: in the AI Agent's handover settings, you turn on Transfer conversation, list the trigger phrases that should cause an automatic transfer, and can have the AI Agent collect customer details first.",
-              "Messenger: when more than one app handles a Facebook Page's messages, such as your bot and a live-chat inbox, Meta's handover protocol decides which app owns the thread. The messaging_handovers webhook reports pass thread control, take thread control, request thread control and app role events. A pass_thread_control event includes the previous and new owner app IDs plus a metadata string set in the API request, which is a handy place to put the handoff reason.",
+              "[Messenger](facebook-messenger-bot-customer-service): when more than one app handles a Facebook Page's messages, such as your bot and a live-chat inbox, Meta's handover protocol decides which app owns the thread. The messaging_handovers webhook reports pass thread control, take thread control, request thread control and app role events. A pass_thread_control event includes the previous and new owner app IDs plus a metadata string set in the API request, which is a handy place to put the handoff reason.",
               "Instagram: Meta's changelog says it no longer supports the handover protocol for Instagram and has migrated all businesses to Conversation Routing, which lets you define which partners control customer conversations at a particular time. Meta describes Conversation Routing as backwards compatible with most handover protocol APIs.",
             ],
           },
@@ -372,7 +372,7 @@ export const basicsPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "TascaLab builds chat bots with handoff into your existing helpdesk or Slack as part of the Support Automation package ({{price:supportAutomation}} one-time), connected through APIs, webhooks and Make or n8n. Every project includes basic documentation and 30 days of post-launch support with no hidden fees, and most setups take 1–3 weeks. A free 30-minute Health Check call is a good place to map your handoff triggers.",
+            text: "TascaLab builds chat bots with handoff into your existing helpdesk or Slack as part of the [Support Automation package](site:support) ({{price:supportAutomation}} one-time), connected through APIs, webhooks and Make or n8n. Every project includes basic documentation and 30 days of post-launch support with no hidden fees, and most setups take 1–3 weeks. A free 30-minute Health Check call is a good place to map your handoff triggers.",
           },
         ],
       },
@@ -519,7 +519,7 @@ export const basicsPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "First response time is the gap between a ticket being created and the first reply from an agent: the time of the first reply minus the time the ticket was created. That's how Zendesk's first reply time metric measures it. It's the first wait a customer experiences, and it's usually the first target teams put into an SLA policy.",
+            text: "First response time is the gap between a ticket being created and the first reply from an agent: the time of the first reply minus the time the ticket was created. That's how Zendesk's first reply time metric measures it. It's the first wait a customer experiences, and it's usually the first target teams put into an [SLA policy](sla-policies-explained).",
           },
           {
             type: "p",
@@ -527,7 +527,7 @@ export const basicsPages: SeoPageContent[] = [
           },
           {
             type: "p",
-            text: "Two settings change these numbers a lot: whether you count business hours or calendar hours, and whether automatic replies count as a response. Decide once, write it down and keep it stable, so trends stay comparable from month to month.",
+            text: "Two settings change these numbers a lot: whether you count [business hours](tool:sla) or calendar hours, and whether automatic replies count as a response. Decide once, write it down and keep it stable, so trends stay comparable from month to month.",
           },
         ],
       },
@@ -593,7 +593,7 @@ export const basicsPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "TascaLab sets up automated reports as part of the Support Automation package ({{price:supportAutomation}} one-time), pulling these metrics from your helpdesk, such as Zendesk, Freshdesk or Jira, and delivers a scheduled summary to email or Slack. Each project includes basic documentation, 30 days of post-launch support and no hidden fees, and most setups take 1–3 weeks. A free 30-minute Health Check call helps decide which metrics are worth automating first.",
+            text: "TascaLab sets up [automated reports](automated-support-reporting) as part of the [Support Automation package](site:support) ({{price:supportAutomation}} one-time), pulling these metrics from your helpdesk, such as Zendesk, Freshdesk or Jira, and delivers a scheduled summary to email or Slack. Each project includes basic documentation, 30 days of post-launch support and no hidden fees, and most setups take 1–3 weeks. A free 30-minute Health Check call helps decide which metrics are worth automating first.",
           },
         ],
       },
@@ -689,7 +689,7 @@ export const basicsPages: SeoPageContent[] = [
             items: [
               "Conditions: which tickets the policy applies to, for example by customer, channel or request type",
               "Targets: time limits for the first reply, later replies and resolution, usually set per priority",
-              "Hours: whether the clock counts business hours or calendar hours",
+              "Hours: whether the clock counts [business hours](tool:sla) or calendar hours",
               "Pause rules: which statuses stop the clock",
               "Breach actions: reminders before a target is missed and escalations after",
             ],
@@ -733,11 +733,11 @@ export const basicsPages: SeoPageContent[] = [
           },
           {
             type: "p",
-            text: "Zendesk defines next reply time as the time between the oldest unanswered customer comment and the next public agent comment. It also offers a periodic update metric, which measures the time between public agent comments. For resolution, Zendesk has three metrics and recommends picking only one per policy: requester wait time (time in New, Open and On-hold), agent work time (time in New and Open) and total resolution time (the whole lifecycle from creation until the ticket is solved).",
+            text: "Zendesk defines next reply time as the time between the oldest unanswered customer comment and the next public agent comment. It also offers a periodic update metric, which measures the time between public agent comments. For resolution, Zendesk has three metrics and recommends picking only one per policy: requester wait time (time in New, Open and On-hold), agent work time (time in New and Open) and total [resolution time](customer-support-metrics) (the whole lifecycle from creation until the ticket is solved).",
           },
           {
             type: "p",
-            text: "Freshdesk sets first response, every response and resolution targets per priority inside each SLA policy. In Jira Service Management, each SLA is a named timer: you define when it starts, pauses and stops, then add goals that use JQL to choose which requests they apply to, with time targets written like 4h 30m.",
+            text: "Freshdesk sets first response, every response and resolution targets per priority inside each SLA policy. In [Jira Service Management](jira-service-management-automation), each SLA is a named timer: you define when it starts, pauses and stops, then add goals that use JQL to choose which requests they apply to, with time targets written like 4h 30m.",
           },
         ],
       },
@@ -779,7 +779,7 @@ export const basicsPages: SeoPageContent[] = [
             items: [
               "Zendesk: build an automation with the condition Hours until next SLA breach to notify a team or person when a ticket is close to breaching. Automations run once an hour, so the alert can arrive up to an hour before or after the threshold, never at the exact moment. Zendesk's example adds a tag in the same automation so it fires only once per ticket.",
               "Freshdesk: each SLA policy can remind agents from 5 minutes to 4 hours before a first response or resolution target is due, and escalate when a target is violated to the assigned agent or other people you choose, such as a team lead. Both are set in Admin > Workflows > SLA Policies.",
-              "Any tool: send breach alerts where your team actually looks, such as a Slack channel, and not only to email.",
+              "Any tool: send breach alerts where your team actually looks, such as a [Slack channel](slack-support-automation), and not only to email.",
             ],
           },
         ],
@@ -807,7 +807,7 @@ export const basicsPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "TascaLab sets up SLA-related automation on top of Zendesk, Freshdesk and Jira: routing that sets priority so the right policy applies, breach alerts to Slack, and scheduled SLA reports. Routing and reports are part of the Support Automation package ({{price:supportAutomation}} one-time); flows that span several systems are Custom Automation ({{price:custom}}). Projects include basic documentation, 30 days of post-launch support and no hidden fees, and most take 1–3 weeks. Start with a free 30-minute Health Check call.",
+            text: "TascaLab sets up SLA-related automation on top of Zendesk, Freshdesk and Jira: routing that sets priority so the right policy applies, breach alerts to Slack, and scheduled SLA reports. Routing and reports are part of the [Support Automation package](site:support) ({{price:supportAutomation}} one-time); flows that span several systems are Custom Automation ({{price:custom}}). Projects include basic documentation, 30 days of post-launch support and no hidden fees, and most take 1–3 weeks. Start with a free 30-minute Health Check call.",
           },
         ],
       },
@@ -1004,7 +1004,7 @@ export const basicsPages: SeoPageContent[] = [
               "Track repeat contacts. A customer who reaches you on another channel a day after a deflected session wasn't deflected.",
               "Watch contacts per customer or per order. If deflection rises but contacts per customer don't fall, the deflection exists only on paper.",
               "Read a sample of deflected bot transcripts every month to see how conversations really ended.",
-              "Pair deflection with a quality metric, such as CSAT on bot conversations or reopened tickets.",
+              "Pair deflection with a [quality metric](customer-support-metrics), such as CSAT on bot conversations or reopened tickets.",
             ],
           },
         ],
@@ -1034,7 +1034,7 @@ export const basicsPages: SeoPageContent[] = [
           },
           {
             type: "p",
-            text: "In practice, that means routing rules that send these requests straight to the right queue, and a bot-to-human handoff that passes the full conversation along so the customer doesn't have to repeat anything.",
+            text: "In practice, that means [routing rules](ticket-routing-automation) that send these requests straight to the right queue, and a [bot-to-human handoff](chatbot-to-human-handoff) that passes the full conversation along so the customer doesn't have to repeat anything.",
           },
         ],
       },
@@ -1043,7 +1043,7 @@ export const basicsPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "TascaLab builds AI chat bots that answer common questions on your website, WhatsApp, Telegram, Facebook Messenger or Instagram and hand everything else to your team in Zendesk, Freshdesk or your existing tools. Chat bots and automated reports — which can track deflection next to repeat contacts and reopens, so you see the real effect — are part of the Support Automation package ({{price:supportAutomation}} one-time). Every project includes basic documentation, 30 days of post-launch support and no hidden fees, and most setups take 1–3 weeks. A free 30-minute Health Check call is a good place to decide what to automate and what to keep human.",
+            text: "TascaLab builds AI chat bots that answer common questions on your website, WhatsApp, Telegram, Facebook Messenger or Instagram and hand everything else to your team in Zendesk, Freshdesk or your existing tools. Chat bots and automated reports — which can track deflection next to repeat contacts and reopens, so you see the real effect — are part of the [Support Automation package](site:support) ({{price:supportAutomation}} one-time). Every project includes basic documentation, 30 days of post-launch support and no hidden fees, and most setups take 1–3 weeks. A free 30-minute Health Check call is a good place to decide what to automate and what to keep human.",
           },
         ],
       },
@@ -1149,7 +1149,7 @@ export const basicsPages: SeoPageContent[] = [
           },
           {
             type: "p",
-            text: "Adding a channel doesn't make you omnichannel. If WhatsApp messages land in a separate app that your email agents can't see, you have one more silo. And customers do move between channels: a Gartner survey of 5,801 customers, published in July 2025, found that only 22% start, stay and resolve their issue entirely in a company's own channels, and that 51% of service journeys now begin on third-party platforms such as Google, YouTube and ChatGPT.",
+            text: "Adding a channel doesn't make you omnichannel. If [WhatsApp messages](whatsapp-customer-support-bot) land in a separate app that your email agents can't see, you have one more silo. And customers do move between channels: a Gartner survey of 5,801 customers, published in July 2025, found that only 22% start, stay and resolve their issue entirely in a company's own channels, and that 51% of service journeys now begin on third-party platforms such as Google, YouTube and ChatGPT.",
           },
         ],
       },
@@ -1238,8 +1238,8 @@ export const basicsPages: SeoPageContent[] = [
               "Bring the channels into one helpdesk, through native integrations where they exist and APIs or webhooks where they don't.",
               "Decide how you match identities across channels, such as by email address and phone number, and how you merge duplicates.",
               "Set up one routing configuration with capacity per channel, instead of separate queues per team.",
-              "Make bot-to-human handoffs carry the full conversation and customer details into the ticket.",
-              "Add channel-specific rules, such as template replies on WhatsApp after 24 hours and different SLA targets for live and asynchronous channels.",
+              "Make [bot-to-human handoffs](chatbot-to-human-handoff) carry the full conversation and customer details into the ticket.",
+              "Add channel-specific rules, such as template replies on WhatsApp after 24 hours and different [SLA targets](sla-policies-explained) for live and asynchronous channels.",
               "Report per customer and per issue across channels, not just per channel.",
             ],
           },
@@ -1250,7 +1250,7 @@ export const basicsPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "TascaLab connects channels to the helpdesk you already use, such as Zendesk or Freshdesk, using APIs, webhooks and Make or n8n. Chat bots across your website, WhatsApp, Telegram, Facebook Messenger and Instagram, plus ticket routing and categorization that sorts incoming conversations into the right queue, are part of the Support Automation package ({{price:supportAutomation}} one-time). Every project includes basic documentation, 30 days of post-launch support and no hidden fees, and most setups take 1–3 weeks. A free 30-minute Health Check call maps your current channels before anything is built.",
+            text: "TascaLab connects channels to the helpdesk you already use, such as Zendesk or Freshdesk, using APIs, webhooks and Make or n8n. Chat bots across your website, WhatsApp, Telegram, Facebook Messenger and Instagram, plus [ticket routing](ticket-routing-automation) and categorization that sorts incoming conversations into the right queue, are part of the [Support Automation package](site:support) ({{price:supportAutomation}} one-time). Every project includes basic documentation, 30 days of post-launch support and no hidden fees, and most setups take 1–3 weeks. A free 30-minute Health Check call maps your current channels before anything is built.",
           },
         ],
       },

@@ -3,6 +3,7 @@ import type { Locale } from "@/content/types";
 import { useDict } from "@/i18n";
 import { localePath } from "@/i18n/config";
 import { TOOL_IDS, toolPath, type ToolId } from "@/tools/registry";
+import { SITE_PAGE_IDS, sitePagePath, type SitePageId } from "@/content/site/slugs";
 import type { ReadNextLink } from "./ReadNext";
 
 // A recommended link: another article (by English slug) or a calculator ("tool:<id>"), in the page's
@@ -20,6 +21,19 @@ export const useResolveLink = (locale: Locale) => {
     return target
       ? { to: localePath(locale, target.slug), title: target.h1, label: target.navLabel, meta: t.categories[target.category].label }
       : undefined;
+  };
+};
+
+// Where a link inside article text points (see src/content/inlineLinks.ts): an article or calculator as
+// above, or the About page and the service pages ("site:<id>"). Undefined for a target that doesn't exist.
+export const useInlineHref = (locale: Locale) => {
+  const resolve = useResolveLink(locale);
+  return (target: string): string | undefined => {
+    if (target.startsWith("site:")) {
+      const id = target.slice(5) as SitePageId;
+      return SITE_PAGE_IDS.includes(id) ? sitePagePath(locale, id) : undefined;
+    }
+    return resolve(target)?.to;
   };
 };
 

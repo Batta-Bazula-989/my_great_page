@@ -1,7 +1,38 @@
-import { useEffect, useRef, useState, type CSSProperties } from "react";
+import { Fragment, useEffect, useRef, useState, type CSSProperties } from "react";
+import { Link } from "react-router-dom";
 import { Info } from "lucide-react";
 import type { Block } from "@/content/types";
+import { splitInlineLinks } from "@/content/inlineLinks";
+import { useLocale } from "@/i18n";
 import { MEASURE } from "./measure";
+import { useInlineHref } from "./useResolveLink";
+
+// Text with its in-text links ("[anchor](target)", see src/content/inlineLinks.ts) turned into real links.
+// Underlined, not only coloured, so a link stands out from the prose without relying on colour.
+// A target that doesn't exist in this language shows as plain text.
+const InlineText = ({ text }: { text: string }) => {
+  const href = useInlineHref(useLocale());
+  if (!text.includes("](")) return <>{text}</>;
+  return (
+    <>
+      {splitInlineLinks(text).map((part, i) => {
+        if (typeof part === "string") return <Fragment key={i}>{part}</Fragment>;
+        const to = href(part.target);
+        return to ? (
+          <Link
+            key={i}
+            to={to}
+            className="font-medium text-primary underline decoration-primary/40 underline-offset-4 transition-colors hover:decoration-primary"
+          >
+            {part.text}
+          </Link>
+        ) : (
+          <Fragment key={i}>{part.text}</Fragment>
+        );
+      })}
+    </>
+  );
+};
 
 type TableBlock = Extract<Block, { type: "table" }>;
 
@@ -69,7 +100,7 @@ const ScrollTable = ({ block, nested }: { block: TableBlock; nested: boolean }) 
               <tr key={i} className="border-b border-border/60 last:border-0 align-top">
                 {row.map((cell, j) => (
                   <td key={j} className={`px-4 py-3 ${j === 0 ? "font-medium text-foreground" : "text-foreground/75"}`}>
-                    {cell}
+                    <InlineText text={cell} />
                   </td>
                 ))}
               </tr>
@@ -85,7 +116,11 @@ const ScrollTable = ({ block, nested }: { block: TableBlock; nested: boolean }) 
 const ContentBlock = ({ block, nested = false }: { block: Block; nested?: boolean }) => {
   switch (block.type) {
     case "p":
-      return <p className={`${MEASURE} text-foreground/80 leading-relaxed text-pretty`}>{block.text}</p>;
+      return (
+        <p className={`${MEASURE} text-foreground/80 leading-relaxed text-pretty`}>
+          <InlineText text={block.text} />
+        </p>
+      );
     case "ul":
     case "ol": {
       const List = block.type;
@@ -94,7 +129,9 @@ const ContentBlock = ({ block, nested = false }: { block: Block; nested?: boolea
           className={`${MEASURE} space-y-2 pl-5 text-foreground/80 leading-relaxed ${block.type === "ul" ? "list-disc" : "list-decimal"} marker:text-primary`}
         >
           {block.items.map((item) => (
-            <li key={item}>{item}</li>
+            <li key={item}>
+              <InlineText text={item} />
+            </li>
           ))}
         </List>
       );
@@ -106,7 +143,9 @@ const ContentBlock = ({ block, nested = false }: { block: Block; nested?: boolea
       return (
         <div className="glass-chip max-w-[37em] rounded-2xl p-4 flex gap-3 text-foreground/85">
           <Info className="w-5 h-5 text-primary shrink-0 mt-0.5" aria-hidden />
-          <p className="leading-relaxed text-pretty">{block.text}</p>
+          <p className="leading-relaxed text-pretty">
+            <InlineText text={block.text} />
+          </p>
         </div>
       );
   }

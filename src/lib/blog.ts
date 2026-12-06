@@ -1,4 +1,5 @@
 import type { CategoryId, TranslatedPage } from "@/content/types";
+import { stripInlineLinks } from "@/content/inlineLinks";
 
 export const formatDate = (iso: string, dateLocale: string) =>
   new Date(`${iso}T00:00:00Z`).toLocaleDateString(dateLocale, {
@@ -30,7 +31,7 @@ export const readingMinutes = (page: TranslatedPage) => {
       }),
     ]),
     ...page.faqs.flatMap((f) => [f.q, f.a]),
-  ].join(" ");
+  ].map(stripInlineLinks).join(" ");
   return Math.max(1, Math.round(text.split(/\s+/).filter(Boolean).length / WORDS_PER_MINUTE));
 };
 
