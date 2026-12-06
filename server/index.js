@@ -195,4 +195,11 @@ function notFound(req, res) {
 app.use(notFound);
 
 const PORT = process.env.PORT || 3001;
-app.listen(PORT, () => console.log(`Server listening on port ${PORT}`));
+const server = app.listen(PORT, () => console.log(`Server listening on port ${PORT}`));
+
+// Node closes an idle keep-alive connection after 5 seconds by default. A proxy in front of the app (Railway's
+// edge, then Cloudflare) can reuse a connection at the moment Node closes it; that request then fails, and
+// Cloudflare shows the visitor or Googlebot a 502. Keep idle connections open longer than the usual 60-second
+// proxy idle timeout, and give request headers a little longer still (Node requires headersTimeout to be larger).
+server.keepAliveTimeout = 65_000;
+server.headersTimeout = 66_000;

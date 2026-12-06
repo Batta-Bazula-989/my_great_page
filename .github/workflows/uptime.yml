@@ -1,0 +1,38 @@
+# Checks every 30 minutes that the live site serves complete pages, not just a 200 status.
+# The SEO audit of 2026-12-04 caught pages answering "200 OK" with an empty body, and a Cloudflare 502;
+# Googlebot can drop an empty page from the index as a soft 404. A failed run means at least one page
+# came back with another status, no closing </html>, or no answer within 20 seconds. GitHub emails a
+# failed scheduled run to whoever last changed the schedule below. Run it by hand from the Actions tab.
+name: Uptime check
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Fetch key pages and a random sample from the sitemap
+        run: |
+          site=https://www.tascalab.com
+          fixed="/ /blog /lead-automation /crm-automation /support-automation /tools/sla-calculator"
+          sample=$(curl -s --max-time 20 "$site/sitemap.xml" | grep -o '<loc>[^<]*' | sed "s#<loc>$site##" | shuf -n 10)
+          fail=0
+          for path in $fixed $sample; do
+            code=$(curl -s -o page.html -w '%{http_code}' --max-time 20 -A 'tascalab-uptime-check' "$site$path") || code=timeout
+            size=$(wc -c < page.html 2>/dev/null || echo 0)
+            if [ "$code" = "200" ] && grep -q '</html>' page.html; then
+              echo "ok   $code ${size}B $path"
+            else
+              echo "::error::$site$path answered $code with ${size} bytes and no closing </html>"
+              fail=1
+            fi
+            rm -f page.html
+          done
+          exit $fail
