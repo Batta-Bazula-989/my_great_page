@@ -461,6 +461,9 @@ const nl: Dictionary = {
     translatedNote: "Met AI vertaald uit het Engels",
     readOriginal: "Lees het origineel",
     howIWrite: "Hoe ik de gidsen schrijf",
+    aboutAuthor: "Over de auteur",
+    authorBio:
+      "Ik run TascaLab in mijn eentje: ik bouw en onderhoud lead-, CRM- en supportautomatisering voor kleine B2B-teams, in de tools die ze al gebruiken. De automatiseringsplatforms waarmee ik werk zijn n8n (self-hosted of cloud) en Make. Ik heb zelf in support gewerkt, tickets afgehandeld en rapportages met de hand gemaakt, dus ik weet welke delen van de dag van een team automatisering moet overnemen.",
     atAGlance: "In één oogopslag",
     faqTitle: "Veelgestelde vragen",
     faqShort: "FAQ",

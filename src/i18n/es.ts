@@ -461,6 +461,9 @@ const es: Dictionary = {
     translatedNote: "Traducido del inglés con IA",
     readOriginal: "Leer el original",
     howIWrite: "Cómo escribo las guías",
+    aboutAuthor: "Sobre el autor",
+    authorBio:
+      "Llevo TascaLab yo solo: construyo y mantengo automatizaciones de leads, CRM y soporte para equipos B2B pequeños, dentro de las herramientas que ya usan. Las plataformas de automatización con las que trabajo son n8n (autoalojado o en la nube) y Make. Yo mismo he trabajado en soporte, gestionando tickets y preparando informes a mano, así que sé qué partes del día de un equipo debería asumir la automatización.",
     atAGlance: "De un vistazo",
     faqTitle: "Preguntas frecuentes",
     faqShort: "FAQ",

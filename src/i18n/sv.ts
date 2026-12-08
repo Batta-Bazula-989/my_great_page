@@ -461,6 +461,9 @@ const sv: Dictionary = {
     translatedNote: "Översatt från engelska med AI",
     readOriginal: "Läs originalet",
     howIWrite: "Så skriver jag guiderna",
+    aboutAuthor: "Om författaren",
+    authorBio:
+      "Jag driver TascaLab på egen hand: jag bygger och underhåller automatisering av leads, CRM och support för små B2B-team, i de verktyg de redan använder. Automatiseringsplattformarna jag arbetar med är n8n (i egen drift eller i molnet) och Make. Jag har själv jobbat i support, hanterat ärenden och tagit fram rapporter för hand, så jag vet vilka delar av ett teams dag som automatiseringen bör ta över.",
     atAGlance: "I korthet",
     faqTitle: "Vanliga frågor",
     faqShort: "FAQ",

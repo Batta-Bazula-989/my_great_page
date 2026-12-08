@@ -60,6 +60,9 @@ const guideAlternates = (locale: Locale, alternates: { hreflang: string; href: s
 // ProfessionalService is already an Organization in schema.org, but saying so outright lets parsers
 // that don't follow the type hierarchy (E-E-A-T and AI-search checkers) recognise the publisher.
 const business = { "@type": ["Organization", "ProfessionalService"], "@id": `${SITE_URL}/#business`, name: "TascaLab", url: `${SITE_URL}/` };
+// The publisher as every page names it: the logo and profiles travel with each reference, like the author's
+// sameAs, so a checker reading one article sees them without following @id to the homepage.
+const publisher = { ...business, logo: `${SITE_URL}/icon-512.png`, sameAs: [UPWORK_PROFILE, INSTAGRAM_URL] };
 // The founder's page is the About page; every byline and author reference points there. sameAs travels
 // with every reference (the homepage's `founder`, each article's `author`), not only the full Person.
 const author = {
@@ -70,29 +73,36 @@ const author = {
   sameAs: [UPWORK_PROFILE],
 };
 
+const KNOWS_ABOUT = [
+  "Lead automation",
+  "CRM automation",
+  "Customer support automation",
+  "HubSpot",
+  "Attio",
+  "Zendesk",
+  "Freshdesk",
+  "Jira Service Management",
+  "Intercom",
+  "Slack",
+  "n8n",
+  "Make",
+  "AI chatbots",
+  "Voice bots",
+];
+
+// The author as each article and case study names it: the role and topics too, not only the name and profiles.
+const credentialedAuthor = (locale: Locale) => ({
+  ...author,
+  jobTitle: dictionaries[locale].whyMe.role,
+  worksFor: { "@id": business["@id"] },
+  knowsAbout: KNOWS_ABOUT,
+});
+
 // The founder in full, on every homepage: who writes the articles and builds the work.
 const founder = (locale: Locale) => ({
   "@context": "https://schema.org",
-  ...author,
-  jobTitle: dictionaries[locale].whyMe.role,
+  ...credentialedAuthor(locale),
   description: sitePagesByLocale[locale].about.description,
-  worksFor: { "@id": business["@id"] },
-  knowsAbout: [
-    "Lead automation",
-    "CRM automation",
-    "Customer support automation",
-    "HubSpot",
-    "Attio",
-    "Zendesk",
-    "Freshdesk",
-    "Jira Service Management",
-    "Intercom",
-    "Slack",
-    "n8n",
-    "Make",
-    "AI chatbots",
-    "Voice bots",
-  ],
 });
 
 // Files each kind of page loads, so the pre-rendered HTML can ask for them right away.
@@ -113,14 +123,12 @@ const homeJsonLd = (locale: Locale): object[] => {
   return [
     {
       "@context": "https://schema.org",
-      ...business,
-      logo: `${SITE_URL}/icon-512.png`,
+      ...publisher,
       image: `${SITE_URL}/og-image.png`,
       description: t.meta.homeDescription,
       priceRange: format(t.pricing.from, { price: formatMoney(locale, lowest) }),
       areaServed: "Worldwide",
       founder: author,
-      sameAs: [UPWORK_PROFILE, INSTAGRAM_URL],
       hasOfferCatalog: {
         "@type": "OfferCatalog",
         name: t.services.title,
@@ -181,8 +189,8 @@ const pageJsonLd = (locale: Locale, page: TranslatedPage): object[] => {
       mainEntityOfPage: url(path),
       datePublished: englishPage(page.key)?.published ?? page.updated,
       dateModified: page.updated,
-      author,
-      publisher: business,
+      author: credentialedAuthor(locale),
+      publisher,
       image: `${SITE_URL}/og-image.png`,
       about: page.primaryKeyword,
       citation: page.sources.map((s) => s.url),
@@ -231,7 +239,7 @@ const toolJsonLd = (locale: Locale, id: ToolId): object[] => {
       isAccessibleForFree: true,
       offers: { "@type": "Offer", price: 0, priceCurrency: CURRENCY[locale] },
       dateModified: TOOL_UPDATED[id],
-      publisher: business,
+      publisher,
     },
     {
       "@context": "https://schema.org",
@@ -376,7 +384,7 @@ export const routes: PrerenderRoute[] = LOCALES.flatMap(({ code: locale }) => {
         name: t.blog.title,
         inLanguage: locale,
         url: url(localePath(locale, BLOG_PATH)),
-        publisher: business,
+        publisher,
         hasPart: pagesByLocale[locale].map((p) => ({
           "@type": "Article",
           headline: p.h1,
@@ -427,7 +435,7 @@ export const routes: PrerenderRoute[] = LOCALES.flatMap(({ code: locale }) => {
         name: t.tools.hub.title,
         inLanguage: locale,
         url: url(toolsPath(locale)),
-        publisher: business,
+        publisher,
         hasPart: TOOL_IDS.map((id) => ({ "@type": "WebApplication", name: t.tools[id].h1, url: url(toolPath(locale, id)) })),
       },
     ],
@@ -523,7 +531,7 @@ for (const [path, title, description] of [
         name: CASE_STUDY_INDEX.h1,
         inLanguage: DEFAULT_LOCALE,
         url: url(indexPath),
-        publisher: business,
+        publisher,
         hasPart: CASE_STUDIES.map((c) => ({ "@type": "Article", headline: c.h1, url: url(caseStudyPath(c.slug)) })),
       },
     ],
@@ -553,8 +561,8 @@ for (const [path, title, description] of [
           mainEntityOfPage: url(path),
           datePublished: study.published,
           dateModified: study.published,
-          author,
-          publisher: business,
+          author: credentialedAuthor(DEFAULT_LOCALE),
+          publisher,
           image: `${SITE_URL}/og-image.png`,
         },
         {

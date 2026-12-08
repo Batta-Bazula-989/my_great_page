@@ -462,6 +462,9 @@ const fr: Dictionary = {
     translatedNote: "Traduit de l'anglais avec l'IA",
     readOriginal: "Lire l'original",
     howIWrite: "Comment j'écris les guides",
+    aboutAuthor: "À propos de l'auteur",
+    authorBio:
+      "Je gère TascaLab seul : je construis et maintiens des automatisations de leads, de CRM et de support pour de petites équipes B2B, dans les outils qu'elles utilisent déjà. Les plateformes d'automatisation avec lesquelles je travaille sont n8n (auto-hébergé ou cloud) et Make. J'ai moi-même travaillé dans le support, à traiter des tickets et à construire des rapports à la main : je sais donc quelles parties de la journée d'une équipe l'automatisation doit prendre en charge.",
     atAGlance: "En bref",
     faqTitle: "Questions fréquentes",
     faqShort: "FAQ",

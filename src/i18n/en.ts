@@ -464,6 +464,10 @@ const en = {
     translatedNote: "Translated from English with AI",
     readOriginal: "Read the original",
     howIWrite: "How I write the guides",
+    aboutAuthor: "About the author",
+    // The author box at the end of every guide, under the name and role (whyMe.role). Only claims the About page makes.
+    authorBio:
+      "I run TascaLab alone: I build and support lead, CRM and support automation for small B2B teams, inside the tools they already use. The automation platforms I work with are n8n (self-hosted or cloud) and Make. I've worked in support myself, handling tickets and building reports by hand, so I know which parts of a team's day automation should take over.",
     atAGlance: "At a glance",
     faqTitle: "Frequently asked questions",
     faqShort: "FAQ",

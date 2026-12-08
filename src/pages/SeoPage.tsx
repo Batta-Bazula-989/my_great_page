@@ -3,6 +3,7 @@ import { ChevronDown, ChevronRight } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import NotFound from "@/pages/NotFound";
+import AuthorBox from "@/components/seo/AuthorBox";
 import ContentBlock from "@/components/seo/ContentBlock";
 import HandoffPanel from "@/components/seo/HandoffPanel";
 import ReadNext from "@/components/seo/ReadNext";
@@ -167,6 +168,8 @@ const SeoPage = () => {
                       ))}
                     </ol>
                   </section>
+
+                  <AuthorBox />
                 </div>
               </article>
 

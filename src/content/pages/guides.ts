@@ -1167,7 +1167,7 @@ export const guidePages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "This order keeps the old automations running until the new ones have handled real events.",
+            text: "This order keeps the old automations running until the new ones have handled real events. For scale: when I moved 20+ production workflows to n8n from Relay.app, an automation platform that was shutting down, the work was estimated at 30 hours and took 35 ([case study](case:crm-call-meeting-reply-logging)). Leave that kind of margin before a deadline. The first real production run on that project went end to end on 10 August 2026, five weeks before Relay.app deleted paid accounts.",
           },
           {
             type: "ol",
@@ -1207,7 +1207,7 @@ export const guidePages: SeoPageContent[] = [
             items: [
               "Polling versus instant triggers: Zapier's Classic Zap polling triggers check every 15 minutes on Free, every 2 minutes on Professional and every minute on Team and Enterprise. Make's follow the scenario's schedule. In n8n, polling triggers such as the Gmail Trigger set their own poll mode. Check each trigger's timing instead of assuming it carries over.",
               "Data shape: each n8n item keeps its content under a json key. A Zapier line-item field or a Make array often needs Split Out, or Aggregate to group items back, before the next node gets what it expects.",
-              "Deduplication: Zapier's polling triggers only run for records whose unique ID the Zap hasn't seen before. A rebuild as a schedule plus an API call loses that check unless you add it: n8n's Remove Duplicates node can drop items processed in previous executions.",
+              "Deduplication: Zapier's polling triggers only run for records whose unique ID the Zap hasn't seen before. A rebuild as a schedule plus an API call loses that check unless you add it: n8n's Remove Duplicates node can drop items processed in previous executions. Polling with an overlap needs the same check. On the Relay.app project, Fireflies' webhook delivered nothing while 29 transcripts were created in 10 days. I replaced it with a poll every 15 minutes that overlaps the previous run by 5 minutes, a 10-day backfill on the first run, and deduplication, so each meeting is logged once.",
               "Rate limits: a parallel run can double the calls to the same API. n8n's docs suggest Retry On Fail (up to five tries, at most 5 seconds apart), Loop Over Items with a Wait node, or the HTTP Request node's Batching option.",
               "Timezones: the Schedule Trigger uses the workflow's timezone setting, or the instance timezone if none is set. Set it on each migrated workflow so a 9:00 job still runs at 9:00.",
               "Secrets: exported n8n workflow JSON includes credential names and IDs, and HTTP Request nodes imported from cURL can contain authentication headers, so clean files before sharing them. On a self-hosted instance, back up the encryption key: if you lose it, n8n can't decrypt your stored credentials. External secret stores need the Enterprise plan.",
@@ -1224,7 +1224,7 @@ export const guidePages: SeoPageContent[] = [
           },
           {
             type: "p",
-            text: "[A recent example from my own work](case:crm-call-meeting-reply-logging): a team's automation platform announced it was shutting down. 20+ production workflows were migrated to n8n, and everything was live before the deadline.",
+            text: "[The Relay.app case study](case:crm-call-meeting-reply-logging) has the rest of that migration: I moved 20+ production workflows to n8n and had everything live before the platform's deadline. When the team switched its CRM from Attio to HubSpot, I rebuilt the workflows on HubSpot with the same logic.",
           },
         ],
       },

@@ -461,6 +461,9 @@ const pl: Dictionary = {
     translatedNote: "Przetłumaczone z angielskiego przy użyciu AI",
     readOriginal: "Przeczytaj oryginał",
     howIWrite: "Jak piszę poradniki",
+    aboutAuthor: "O autorze",
+    authorBio:
+      "Prowadzę TascaLab sam: buduję i utrzymuję automatyzacje leadów, CRM i obsługi klienta dla małych zespołów B2B, w narzędziach, których już używają. Platformy automatyzacji, z którymi pracuję, to n8n (na własnym serwerze lub w chmurze) i Make. Sam pracowałem w obsłudze klienta: obsługiwałem zgłoszenia i ręcznie przygotowywałem raporty, więc wiem, które części dnia pracy zespołu powinna przejąć automatyzacja.",
     atAGlance: "W skrócie",
     faqTitle: "Najczęściej zadawane pytania",
     faqShort: "FAQ",
