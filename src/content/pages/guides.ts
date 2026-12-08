@@ -11,7 +11,7 @@ export const guidePages: SeoPageContent[] = [
       "n8n vs Make vs Zapier for sales and support teams: hosting, how each counts usage, HubSpot, Attio, lemlist and helpdesk connectors, webhooks and code steps.",
     h1: "n8n vs Make vs Zapier for sales and support automation",
     intro:
-      "The biggest differences between n8n, Make and Zapier are where they run and how they count usage. n8n can be self-hosted under its Sustainable Use License or used as n8n Cloud, while Make and Zapier run as hosted services. All three connect to HubSpot, lemlist, Zendesk, Freshdesk, Jira and Slack, accept webhooks and have a code step, though only Make and Zapier have an Attio app, so the choice usually comes down to data location, volume and how much custom logic you need.",
+      "The biggest differences between n8n, Make and Zapier are where they run and how they count usage. n8n can be self-hosted under its Sustainable Use License or used as n8n Cloud, while Make and Zapier run as hosted services. All three connect to HubSpot, lemlist, Zendesk, Freshdesk, Jira and Slack, accept webhooks and have a code step, though only Make and Zapier have an Attio app. So the choice usually comes down to data location, volume and how much custom logic you need.",
     keyFacts: [
       "n8n's self-hosted software uses the Sustainable Use License, a fair-code license n8n created in 2022. n8n does not call itself open source.",
       "As of December 2026, n8n counts executions (one workflow run), Make counts credits (operations converted 1:1) and Zapier counts tasks (successful action steps).",
@@ -92,7 +92,7 @@ export const guidePages: SeoPageContent[] = [
           },
           {
             type: "p",
-            text: "Make runs your scenarios in its own data centers. When you create an organization, you choose the United States or the European Union. That setting decides where your data is stored and processed, and it can't be changed afterward.",
+            text: "Make runs your scenarios in its own data centers. When you create an organization, you choose the United States or the European Union. That setting decides [where your data is stored and processed](gdpr-customer-support-automation), and it can't be changed afterward.",
           },
           {
             type: "p",
@@ -136,9 +136,9 @@ export const guidePages: SeoPageContent[] = [
           {
             type: "ul",
             items: [
-              "n8n: there's a Zendesk node with a separate Zendesk Trigger node. The Freshdesk node covers tickets and contacts. The Jira Software node covers issues, comments and attachments. The Slack node covers messages, channels, files and reactions, and its \"Send and Wait for Response\" operation supports approval flows. If a node doesn't support an operation, the docs suggest calling the API with the HTTP Request node, reusing the same credential.",
-              "Make: the Zendesk app includes modules that watch tickets and ticket activity, and its instant modules run through a webhook that you create in Zendesk. The Freshdesk app covers tickets, conversations, contacts and companies, and also offers webhook-based instant triggers. Make also lists a Jira Cloud Platform app and a Slack app.",
-              "Zapier: the Jira Service Management app has triggers for new and updated requests and an action that creates requests. Zapier lists ready-made Zaps that link it to Zendesk and Slack. The Freshdesk app links to Slack and Jira Software Cloud.",
+              "n8n: there's a [Zendesk node](n8n-zendesk-integration) with a separate Zendesk Trigger node. The Freshdesk node covers tickets and contacts. The Jira Software node covers issues, comments and attachments. The Slack node covers messages, channels, files and reactions, and its \"Send and Wait for Response\" operation supports approval flows. If a node doesn't support an operation, the docs suggest calling the API with the HTTP Request node, reusing the same credential.",
+              "Make: the Zendesk app includes modules that watch tickets and ticket activity, and its instant modules run through a webhook that you create in Zendesk. The [Freshdesk](freshdesk-automation) app covers tickets, conversations, contacts and companies, and also offers webhook-based instant triggers. Make also lists a Jira Cloud Platform app and a Slack app.",
+              "Zapier: the [Jira Service Management](jira-service-management-automation) app has triggers for new and updated requests and an action that creates requests. Zapier lists ready-made Zaps that link it to Zendesk and Slack. The Freshdesk app links to Slack and Jira Software Cloud.",
             ],
           },
         ],
