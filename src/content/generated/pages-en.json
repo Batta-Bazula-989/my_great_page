@@ -859,7 +859,7 @@
   "minutes": 7,
   "keyFacts": [
    "HubSpot's lead scoring tool needs Marketing Hub or Sales Hub Professional or Enterprise; AI-built contact scores need Marketing Hub Enterprise.",
-   "HubSpot's AI lead scores need a minimum sample of 50 contacts — 25 converted and 25 non-converted — before a score can be generated.",
+   "HubSpot's AI lead scores need a minimum sample of 50 contacts (25 converted and 25 non-converted) before a score can be generated.",
    "Attio has no dedicated scoring tool: on Pro, Enterprise and Ultra a formula attribute can add up points automatically; on other plans a workflow or the API fills a number attribute."
   ],
   "sectionLinks": {
@@ -889,7 +889,7 @@
   "updated": "2026-11-12",
   "minutes": 5,
   "keyFacts": [
-   "Identification combines a tracking script, tracking cookies, reverse IP lookup, private databases and machine learning — matching visits to companies, not to individual people.",
+   "Identification combines a tracking script, tracking cookies, reverse IP lookup, private databases and machine learning. It matches visits to companies, not to individual people.",
    "Dealfront's Leadfeeder explicitly refuses to publish a typical identification rate: coverage varies by audience, and visits from consumer ISPs are filtered out and not shown.",
    "Remote workers are mainly identifiable when they browse through a company VPN."
   ],

@@ -500,12 +500,12 @@ export const crmPages: SeoPageContent[] = [
       "AI lead scoring explained: scoring leads against your ideal customer profile, HubSpot's lead scoring tool and limits, and writing scores to Attio via API.",
     h1: "AI lead scoring: how scoring against your ICP works",
     intro:
-      "Lead scoring turns raw leads into a ranked list by giving each one points for how well it fits your ideal customer profile (ICP) and how it behaves. AI enters in two ways: platform-native scoring, such as HubSpot's AI-built lead scores, and external classification, where a model reads a reply or an enrichment record, computes a fit score and writes it back to your CRM through the API.",
+      "Lead scoring turns raw leads into a ranked list by giving each one points for how well it fits your ideal customer profile (ICP) and how it behaves. AI enters in two ways. The first is platform-native scoring, such as HubSpot's AI-built lead scores. The second is external classification: a model reads a reply or an enrichment record, computes a fit score and writes it back to your CRM through the API.",
     keyFacts: [
       "HubSpot's lead scoring tool needs Marketing Hub or Sales Hub Professional or Enterprise; AI-built contact scores need Marketing Hub Enterprise.",
-      "HubSpot's AI lead scores need a minimum sample of 50 contacts — 25 converted and 25 non-converted — before a score can be generated.",
+      "HubSpot's AI lead scores need a minimum sample of 50 contacts (25 converted and 25 non-converted) before a score can be generated.",
       "Attio has no dedicated scoring tool: on Pro, Enterprise and Ultra a formula attribute can add up points automatically; on other plans a workflow or the API fills a number attribute.",
-      "Attio number attributes store floating-point numbers with up to four decimal places — enough for a 0–100 fit score.",
+      "Attio number attributes store floating-point numbers with up to four decimal places, enough for a 0–100 fit score.",
       "An external score is written to HubSpot with a PATCH to /crm/v3/objects/contacts/{contactId}, and to Attio with a PATCH to /v2/objects/{object}/records/{record_id}.",
     ],
     sections: [
@@ -514,11 +514,11 @@ export const crmPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "AI lead scoring uses a model, rather than a points table written by hand, to rate each lead: either a CRM's machine-learning score trained on your past conversions, or a language model that reads a reply or an enrichment record and rates how well the lead fits your ideal customer profile. Scoring models usually combine two kinds of signal. Engagement signals measure what a lead does: opens, clicks, replies, page visits, meetings booked. Fit signals measure who the lead is, compared with your ideal customer profile: industry, company size, country, role, tools in use. A fit score answers \"should we want this lead?\", an engagement score answers \"does this lead want us?\".",
+            text: "AI lead scoring uses a model, rather than a points table written by hand, to rate each lead. Either the CRM scores leads with machine learning trained on your past conversions, or a language model reads a reply or an enrichment record and rates how well the lead fits your ideal customer profile. Scoring models usually combine two kinds of signal. Engagement signals measure what a lead does: opens, clicks, replies, page visits, meetings booked. Fit signals measure who the lead is, compared with your ideal customer profile: industry, company size, country, role, tools in use. A fit score answers \"should we want this lead?\", an engagement score answers \"does this lead want us?\".",
           },
           {
             type: "p",
-            text: "AI shows up in two places. CRMs ship native machine-learning scores that learn from your historical conversions, like HubSpot's AI-built lead scores. And teams run their own classification outside the CRM: a language model reads an outreach reply or an enrichment record, labels it (interested, not now, wrong person) or rates ICP fit, and the result is written into a CRM field through the API. The second pattern works with any CRM that has an API, and it is the one this page focuses on.",
+            text: "AI shows up in two places. CRMs ship native machine-learning scores that learn from your historical conversions, like HubSpot's AI-built lead scores. Teams also run their own classification outside the CRM. A language model reads an outreach reply or an enrichment record and labels it (interested, not now, wrong person) or rates ICP fit. The result is written into a CRM field through the API. The second pattern works with any CRM that has an API, and it is the one this page focuses on.",
           },
         ],
       },
@@ -536,7 +536,7 @@ export const crmPages: SeoPageContent[] = [
               "The default maximum for a score is 100 points; the score limit can be set to ±100, ±200, ±300, ±400, ±500, ±1,000 or ±10,000.",
               "Score decay can reduce engagement points over time, with intervals of every 1, 3, 6 or 12 months, each month counted as 30 days.",
               "Thresholds split a score into High, Medium and Low bands; combined scores use an A1–C3 matrix of fit and engagement.",
-              "AI-built contact scores (Marketing Hub Enterprise) learn from contacts that moved between two lifecycle stages and need at least 50 contacts — 25 converted and 25 non-converted.",
+              "AI-built contact scores (Marketing Hub Enterprise) learn from contacts that moved between two lifecycle stages and need at least 50 contacts: 25 converted and 25 non-converted.",
             ],
           },
           {
@@ -551,19 +551,19 @@ export const crmPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "Attio takes a different approach: there is no dedicated scoring tool and no score field type. On the Pro, Enterprise and Ultra plans, a formula attribute can calculate a points-based score from a record's own fields with if() conditions; a formula that returns a number becomes a number attribute, recalculates automatically when the fields it uses change, and uses no workspace credits. Otherwise a score is just an attribute you fill: Attio's own MQL Scoring workflow template scores leads with [workflow blocks](attio-workflows-automation), and its automations page lists a \"Scoring Agent\" among the AI agents that run inside workflows — an agent step with instructions, not a separate scoring product. Three attribute types fit a score you fill yourself:",
+            text: "Attio takes a different approach: there is no dedicated scoring tool and no score field type. On the Pro, Enterprise and Ultra plans, a formula attribute can calculate a points-based score from a record's own fields with if() conditions. A formula that returns a number becomes a number attribute. It recalculates automatically when the fields it uses change, and it uses no workspace credits. Otherwise a score is just an attribute you fill. Attio's own MQL Scoring workflow template scores leads with [workflow blocks](attio-workflows-automation), and its automations page lists a \"Scoring Agent\" among the AI agents that run inside workflows. That is an agent step with instructions, not a separate scoring product. Three attribute types fit a score you fill yourself:",
           },
           {
             type: "ul",
             items: [
-              "A number attribute stores floating-point numbers with up to four decimal places and can be filtered with comparisons such as greater-than-or-equal — a natural home for a 0–100 fit score.",
+              "A number attribute stores floating-point numbers with up to four decimal places and can be filtered with comparisons such as greater-than-or-equal, which makes it a natural home for a 0–100 fit score.",
               "A select attribute holds predefined options, good for bands such as A, B and C. Writing a value whose option doesn't exist returns an error instead of creating the option.",
               "A rating attribute is a numeric value from 0 to 5, shown as stars.",
             ],
           },
           {
             type: "p",
-            text: "Workflows are available on all Attio plans. A workflow can start from a record change, a schedule or a \"Webhook received\" trigger, so an external scorer can start one directly; a \"Custom agent\" block can run an AI step with structured output, followed by an update-record block to save it. Outbound webhooks are signed with an HMAC-SHA256 of the body in the Attio-Signature header, so your scorer can also react to Attio events safely.",
+            text: "Workflows are available on all Attio plans. A workflow can start from a record change, a schedule or a \"Webhook received\" trigger, so an external scorer can start one directly. A \"Custom agent\" block can run an AI step with structured output, followed by an update-record block to save it. Outbound webhooks are signed with an HMAC-SHA256 of the body in the Attio-Signature header, so your scorer can also react to Attio events safely.",
           },
         ],
       },
@@ -600,7 +600,7 @@ export const crmPages: SeoPageContent[] = [
           },
           {
             type: "p",
-            text: "A typical pipeline, described as steps — it shows how the pieces fit together, not a TascaLab case study:",
+            text: "Here is a typical pipeline, step by step. It shows how the pieces fit together and isn't a TascaLab case study:",
           },
           {
             type: "ol",
@@ -620,7 +620,7 @@ export const crmPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "[Outreach replies](lemlist-hubspot-attio-reply-sync) are one of the strongest scoring signals, and lemlist exposes them in two ways. Webhooks send real-time POST callbacks for events such as emailsReplied, linkedinReplied and whatsappReplied, plus lead states such as interested and notInterested; a workspace can hold up to 200 webhooks, and each target URL must be unique — register a URL without an event type to receive every event and filter on your side. The activities API (GET /activities) retrieves the same history filtered by type, campaign and date, for polling instead of pushing. Authentication is HTTP Basic with an empty username and the API key as the password — not a Bearer token.",
+            text: "[Outreach replies](lemlist-hubspot-attio-reply-sync) are one of the strongest scoring signals, and lemlist exposes them in two ways. Webhooks send real-time POST callbacks for events such as emailsReplied, linkedinReplied and whatsappReplied, plus lead states such as interested and notInterested. A workspace can hold up to 200 webhooks, and each target URL must be unique. Register a URL without an event type to receive every event and filter on your side. The activities API (GET /activities) retrieves the same history filtered by type, campaign and date, for polling instead of pushing. Authentication is HTTP Basic with an empty username and the API key as the password, not a Bearer token.",
           },
         ],
       },
@@ -637,15 +637,15 @@ export const crmPages: SeoPageContent[] = [
     faqs: [
       {
         q: "How does AI lead scoring rank leads?",
-        a: "Ranking leads by combining engagement signals (what a lead does) with fit signals (how well it matches your ideal customer profile), with AI either built into the CRM — like HubSpot's AI lead scores — or run outside it, classifying replies and computing a fit score that is written back through the API.",
+        a: "By combining engagement signals (what a lead does) with fit signals (how well it matches your ideal customer profile). The AI is either built into the CRM, like HubSpot's AI lead scores, or runs outside it, classifying replies and computing a fit score that is written back through the API.",
       },
       {
         q: "What does HubSpot's lead scoring tool require?",
-        a: "Marketing Hub or Sales Hub Professional or Enterprise. AI-built contact scores need Marketing Hub Enterprise and at least 50 contacts — 25 converted and 25 non-converted — to generate a score.",
+        a: "Marketing Hub or Sales Hub Professional or Enterprise. AI-built contact scores need Marketing Hub Enterprise and at least 50 contacts (25 converted and 25 non-converted) to generate a score.",
       },
       {
         q: "Does Attio have built-in lead scoring?",
-        a: "No dedicated scoring tool and no score field type. On Pro, Enterprise and Ultra, a formula attribute can calculate a points-based score automatically; otherwise scores live in number or select attributes, filled by workflows — including AI agent steps, which Attio markets as a Scoring Agent — or by an external tool through the API.",
+        a: "No dedicated scoring tool and no score field type. On Pro, Enterprise and Ultra, a formula attribute can calculate a points-based score automatically. Otherwise scores live in number or select attributes, filled by an external tool through the API or by workflows, including AI agent steps, which Attio markets as a Scoring Agent.",
       },
       {
         q: "How do I write a score into HubSpot or Attio from outside?",
@@ -687,9 +687,9 @@ export const crmPages: SeoPageContent[] = [
       "How website visitor identification works: reverse IP lookup and trackers, what it can and can't see, GDPR and cookie consent rules, and HubSpot buyer intent.",
     h1: "Website visitor identification: how it works and its limits",
     intro:
-      "Visitor identification tools match the anonymous traffic on your website to companies, using a tracking script, reverse IP lookup and company databases. They identify companies, not people, their coverage depends on the networks your visitors browse from, and in the EU they sit squarely inside GDPR and cookie consent rules.",
+      "Visitor identification tools match the anonymous traffic on your website to companies, using a tracking script, reverse IP lookup and company databases. They identify companies, not people, and their coverage depends on the networks your visitors browse from. In the EU they sit squarely inside GDPR and cookie consent rules.",
     keyFacts: [
-      "Identification combines a tracking script, tracking cookies, reverse IP lookup, private databases and machine learning — matching visits to companies, not to individual people.",
+      "Identification combines a tracking script, tracking cookies, reverse IP lookup, private databases and machine learning. It matches visits to companies, not to individual people.",
       "Dealfront's Leadfeeder explicitly refuses to publish a typical identification rate: coverage varies by audience, and visits from consumer ISPs are filtered out and not shown.",
       "Remote workers are mainly identifiable when they browse through a company VPN.",
       "The CJEU held in Breyer (C-582/14) that a dynamic IP address can be personal data for a website operator, and GDPR Recital 30 names IP addresses among online identifiers.",
@@ -705,7 +705,7 @@ export const crmPages: SeoPageContent[] = [
           },
           {
             type: "p",
-            text: "Traffic that can't be matched to a company is left out: Leadfeeder says it doesn't charge for — or even show — visits from consumer internet service providers. What you see is the identified slice of your traffic, not all of it.",
+            text: "Traffic that can't be matched to a company is left out: Leadfeeder says it doesn't charge for, or even show, visits from consumer internet service providers. What you see is the identified slice of your traffic, not all of it.",
           },
         ],
       },
@@ -717,7 +717,7 @@ export const crmPages: SeoPageContent[] = [
             items: [
               "Individual people. Leadfeeder states it isn't possible to know exactly who visited without the visitor self-identifying through a form or sign-up, and that identifying individual visitors is deemed illegal in many countries.",
               "Most home traffic. Remote workers are identifiable mainly when they browse through a company VPN; on a consumer connection they appear as ISP traffic and are filtered out.",
-              "A guaranteed percentage. Leadfeeder's own help centre says there is no honest way to promise an identification rate, because it varies with each site's audience — and warns that services promising a fixed percentage are likely extrapolating from a few accounts.",
+              "A guaranteed percentage. Leadfeeder's own help centre says there is no honest way to promise an identification rate, because it varies with each site's audience. It also warns that services promising a fixed percentage are likely extrapolating from a few accounts.",
             ],
           },
         ],
@@ -728,11 +728,11 @@ export const crmPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "Two separate rules apply in the EU. First, IP addresses can be personal data: [GDPR](gdpr-customer-support-automation) Article 4(1) defines personal data to include online identifiers, Recital 30 names internet protocol addresses and cookie identifiers among them, and the Court of Justice held in Breyer (C-582/14, decided under the GDPR's predecessor directive) that a dynamic IP address constitutes personal data for a website operator that has legal means to link it to the visitor via the access provider.",
+            text: "Two separate rules apply in the EU. First, IP addresses can be personal data. [GDPR](gdpr-customer-support-automation) Article 4(1) defines personal data to include online identifiers, and Recital 30 names internet protocol addresses and cookie identifiers among them. The Court of Justice held in Breyer (C-582/14, decided under the GDPR's predecessor directive) that a dynamic IP address constitutes personal data for a website operator that has legal means to link it to the visitor via the access provider.",
           },
           {
             type: "p",
-            text: "Second, the ePrivacy Directive's Article 5(3) requires consent for storing information on, or reading information from, a visitor's device — with narrow exceptions for what is strictly necessary to provide the service the visitor asked for. A visitor-identification tracker that sets or reads cookies falls under that rule regardless of whether the data counts as personal, which is why these tools belong behind a cookie consent banner in the EU.",
+            text: "Second, the ePrivacy Directive's Article 5(3) requires consent for storing information on, or reading information from, a visitor's device, with narrow exceptions for what is strictly necessary to provide the service the visitor asked for. A visitor-identification tracker that sets or reads cookies falls under that rule regardless of whether the data counts as personal, which is why these tools belong behind a cookie consent banner in the EU.",
           },
           {
             type: "note",
@@ -765,7 +765,7 @@ export const crmPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "Identification on its own just produces a list. The value comes from what happens next — a common pattern, described as steps; it shows how the pieces fit together, not a TascaLab case study:",
+            text: "Identification on its own just produces a list. The value comes from what happens next. Here is a common pattern, step by step. It shows how the pieces fit together and isn't a TascaLab case study:",
           },
           {
             type: "ol",
@@ -773,7 +773,7 @@ export const crmPages: SeoPageContent[] = [
               "Identify: the tracker reports which companies visited and what they looked at.",
               "Enrich: each company is looked up for size, industry and country.",
               "Score: the company is compared against your ideal customer profile and given a [fit score](ai-lead-scoring).",
-              "Log: the company and its score land in your CRM — a HubSpot company record or an Attio record.",
+              "Log: the company and its score land in your CRM, as a HubSpot company record or an Attio record.",
               "Recap: a scheduled summary, ranked by score, goes to email or Slack so sales sees the best accounts first.",
             ],
           },
@@ -784,7 +784,7 @@ export const crmPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "TascaLab builds this as the [Lead Capture & Scoring package](site:lead) ({{price:leadScoring}} one-time): leads from one source — website visitors, a form or [outreach replies](lemlist-hubspot-attio-reply-sync) — classified and scored by AI and logged to your CRM, with alerts to email or Slack. Connecting the surrounding tools to HubSpot or Attio is the CRM Integration package ({{price:crmIntegration}} one-time). Most setups take 1–3 weeks, and every project includes basic documentation and 30 days of post-launch support. You can start with a free 30-minute Health Check call.",
+            text: "TascaLab builds this as the [Lead Capture & Scoring package](site:lead) ({{price:leadScoring}} one-time). Leads from one source (website visitors, a form or [outreach replies](lemlist-hubspot-attio-reply-sync)) are classified and scored by AI and logged to your CRM, with alerts to email or Slack. Connecting the surrounding tools to HubSpot or Attio is the CRM Integration package ({{price:crmIntegration}} one-time). Most setups take 1–3 weeks, and every project includes basic documentation and 30 days of post-launch support. You can start with a free 30-minute Health Check call.",
           },
         ],
       },
@@ -792,7 +792,7 @@ export const crmPages: SeoPageContent[] = [
     faqs: [
       {
         q: "Can visitor identification tell me who visited my website?",
-        a: "It identifies companies, through their networks — not people. Vendors state that knowing exactly who visited requires the visitor to self-identify through a form or sign-up, and that identifying individuals is deemed illegal in many countries.",
+        a: "It identifies companies through their networks, not people. Vendors state that knowing exactly who visited requires the visitor to self-identify through a form or sign-up, and that identifying individuals is deemed illegal in many countries.",
       },
       {
         q: "What share of visitors can be identified?",
