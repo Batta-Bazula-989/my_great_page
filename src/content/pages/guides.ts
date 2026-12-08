@@ -490,7 +490,7 @@ export const guidePages: SeoPageContent[] = [
       "GDPR and customer support automation: lawful bases, data minimisation, retention and processor agreements, applied to chatbots and helpdesk workflows.",
     h1: "GDPR and customer support automation: a practical guide",
     intro:
-      "GDPR applies to support automation like any other processing of personal data. You need a lawful basis under Article 6, you process only what you need (Article 5(1)(c)) and keep it only as long as you need it (Article 5(1)(e)), and vendors that process data for you need an Article 28 contract. For chatbots and helpdesk workflows, most of this comes down to design choices: which fields you send, where they go and how long the logs are kept.",
+      "GDPR applies to support automation like any other processing of personal data. You need a lawful basis under Article 6. You process only what you need (Article 5(1)(c)) and keep it only as long as you need it (Article 5(1)(e)). And vendors that process data for you need an Article 28 contract. For chatbots and helpdesk workflows, most of this comes down to design choices: which fields you send, where they go and how long the logs are kept.",
     keyFacts: [
       "Article 5(1)(c): personal data must be adequate, relevant and limited to what is necessary for the purposes.",
       "Article 6(1) lists six lawful bases. The EU Court of Justice treats the list as exhaustive.",
@@ -560,7 +560,7 @@ export const guidePages: SeoPageContent[] = [
           },
           {
             type: "p",
-            text: "Two bases come up most often in support work. The contract basis covers processing necessary to perform a contract with the person, or to take steps they asked for before entering into one. In Case C-621/22, the Court of Justice said legitimate interests needs three cumulative conditions: the controller or a third party pursues a legitimate interest, the processing is necessary for that interest, and the person's interests or fundamental rights don't override it. Public authorities can't rely on legitimate interests for processing in the performance of their tasks.",
+            text: "Two bases come up most often in support work. The contract basis covers processing necessary to perform a contract with the person, or to take steps they asked for before entering into one. In Case C-621/22, the Court of Justice said legitimate interests needs three cumulative conditions. First, the controller or a third party pursues a legitimate interest. Second, the processing is necessary for that interest. Third, the person's interests or fundamental rights don't override it. Public authorities can't rely on legitimate interests for processing in the performance of their tasks.",
           },
           {
             type: "p",
@@ -673,7 +673,7 @@ export const guidePages: SeoPageContent[] = [
       "European Accessibility Act customer service guide: which services are in scope, key dates, the microenterprise exemption and what Annex I asks of support.",
     h1: "European Accessibility Act and customer service: what support teams need to know",
     intro:
-      "The European Accessibility Act (Directive (EU) 2019/882) has applied since 28 June 2025 to a list of consumer services that includes e-commerce, consumer banking, e-books and electronic communications. For services in scope, Annex I asks that websites and mobile apps be accessible and that support services such as help desks and call centres, where you have them, give information on the service's accessibility in accessible modes of communication. Microenterprises that provide services are exempt.",
+      "The European Accessibility Act (Directive (EU) 2019/882) has applied since 28 June 2025 to a list of consumer services that includes e-commerce, consumer banking, e-books and electronic communications. For services in scope, Annex I asks that websites and mobile apps be accessible. It also asks that support services such as help desks and call centres, where you have them, give information on the service's accessibility in accessible modes of communication. Microenterprises that provide services are exempt.",
     keyFacts: [
       "Article 31: Member States had to adopt their national laws by 28 June 2022 and apply them from 28 June 2025.",
       "Article 2(2) covers services to consumers such as electronic communications, consumer banking, e-books and e-commerce.",
@@ -746,7 +746,7 @@ export const guidePages: SeoPageContent[] = [
           },
           {
             type: "p",
-            text: "For everyone else, Article 14 says the accessibility requirements apply only to the extent that compliance doesn't require a significant change that fundamentally alters the basic nature of the service, and doesn't impose a disproportionate burden. A business that relies on this has to make an assessment using the criteria in Annex VI. Service providers must renew it when the service is altered, when an authority asks, and at least every five years. The recitals add that lack of priority, time or knowledge should not be considered legitimate reasons.",
+            text: "For everyone else, Article 14 limits the accessibility requirements in two ways. They apply only to the extent that compliance doesn't require a significant change that fundamentally alters the basic nature of the service, and doesn't impose a disproportionate burden. A business that relies on this has to make an assessment using the criteria in Annex VI. Service providers must renew it when the service is altered, when an authority asks, and at least every five years. The recitals add that lack of priority, time or knowledge should not be considered legitimate reasons.",
           },
         ],
       },
@@ -767,7 +767,7 @@ export const guidePages: SeoPageContent[] = [
           },
           {
             type: "p",
-            text: "Article 13 adds a transparency duty. Service providers prepare information, following Annex V, that explains how the service meets the accessibility requirements, and make it available to the public in written and oral format, including in a way that is accessible to persons with disabilities. AccessibleEU's guidance adds that this information must be kept for as long as the service is in operation.",
+            text: "Article 13 adds a transparency duty. Service providers prepare information, following Annex V, that explains how the service meets the accessibility requirements. They make it available to the public in written and oral format, including in a way that is accessible to persons with disabilities. AccessibleEU's guidance adds that this information must be kept for as long as the service is in operation.",
           },
           {
             type: "p",
@@ -797,7 +797,7 @@ export const guidePages: SeoPageContent[] = [
           },
           {
             type: "p",
-            text: "For technical detail, look at EN 301 549, the European standard on accessibility requirements for ICT products and services. Commission Implementing Decision (EU) 2021/1339 references EN 301 549 V3.2.1 as a harmonised standard under the Web Accessibility Directive, which covers public sector websites and apps. ETSI adopted EN 301 549 V4.1.1 on 24 August 2026. It moves to WCAG 2.2 and adds an annex that maps its requirements to the EAA. AccessibleEU says V4.1.1 is not yet the legal reference for showing compliance with the EAA or the Web Accessibility Directive, and that the reference remains V3.2.1, based on WCAG 2.1 level AA, until the Commission cites V4.1.1 in the Official Journal.",
+            text: "For technical detail, look at EN 301 549, the European standard on accessibility requirements for ICT products and services. Commission Implementing Decision (EU) 2021/1339 references EN 301 549 V3.2.1 as a harmonised standard under the Web Accessibility Directive, which covers public sector websites and apps. ETSI adopted EN 301 549 V4.1.1 on 24 August 2026. It moves to WCAG 2.2 and adds an annex that maps its requirements to the EAA. AccessibleEU says V4.1.1 is not yet the legal reference for showing compliance with the EAA or the Web Accessibility Directive. Until the Commission cites V4.1.1 in the Official Journal, the reference remains V3.2.1, based on WCAG 2.1 level AA.",
           },
           {
             type: "note",
@@ -821,7 +821,7 @@ export const guidePages: SeoPageContent[] = [
       },
       {
         q: "Does the European Accessibility Act cover customer support?",
-        a: "Annex I, Section III, point (d) says that, where available, support services such as help desks, call centres, technical support, relay services and training services must provide information on the accessibility of the service and its compatibility with assistive technologies, in accessible modes of communication.",
+        a: "Annex I, Section III, point (d) covers support services such as help desks, call centres, technical support, relay services and training services. Where they are available, they must provide information on the accessibility of the service and its compatibility with assistive technologies, in accessible modes of communication.",
       },
       {
         q: "Is EN 301 549 the harmonised standard for the EAA?",

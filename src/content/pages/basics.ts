@@ -1132,7 +1132,7 @@ export const basicsPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "Both models offer several channels. The difference is whether those channels share context. Freshworks defines multichannel support as offering multiple independent channels, each operating autonomously, and notes that it typically involves dedicated teams for each channel. Omnichannel systems, by contrast, make sure all the channels are interconnected. Zendesk draws the same line: in multichannel support, conversations don't carry over from one channel to the next, while omnichannel support connects interactions into one continuous conversation and gives agents a complete view of the customer's history.",
+            text: "Both models offer several channels. The difference is whether those channels share context. Freshworks defines multichannel support as offering multiple independent channels, each operating autonomously, and notes that it typically involves dedicated teams for each channel. Omnichannel systems, by contrast, make sure all the channels are interconnected. Zendesk draws the same line. In multichannel support, conversations don't carry over from one channel to the next, while omnichannel support connects interactions into one continuous conversation and gives agents a complete view of the customer's history.",
           },
           {
             type: "table",
@@ -1149,7 +1149,7 @@ export const basicsPages: SeoPageContent[] = [
           },
           {
             type: "p",
-            text: "Adding a channel doesn't make you omnichannel. If [WhatsApp messages](whatsapp-customer-support-bot) land in a separate app that your email agents can't see, you have one more silo. And customers do move between channels: a Gartner survey of 5,801 customers, published in July 2025, found that only 22% start, stay and resolve their issue entirely in a company's own channels, and that 51% of service journeys now begin on third-party platforms such as Google, YouTube and ChatGPT.",
+            text: "Adding a channel doesn't make you omnichannel. If [WhatsApp messages](whatsapp-customer-support-bot) land in a separate app that your email agents can't see, you have one more silo. And customers do move between channels. A Gartner survey of 5,801 customers, published in July 2025, found that only 22% start, stay and resolve their issue entirely in a company's own channels. It also found that 51% of service journeys now begin on third-party platforms such as Google, YouTube and ChatGPT.",
           },
         ],
       },
