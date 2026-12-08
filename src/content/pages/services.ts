@@ -11,7 +11,7 @@ export const servicesPages: SeoPageContent[] = [
     primaryKeyword: "AI chatbot for customer support",
     title: "AI Chatbot for Customer Support: How It Works | TascaLab",
     description:
-      "How an AI chatbot for customer support answers FAQs, collects details and hands off to agents — and how it connects to Zendesk or Freshdesk via API.",
+      "How an AI chatbot for customer support answers FAQs, collects details and hands off to agents, and how it connects to Zendesk or Freshdesk via API.",
     h1: "AI chatbot for customer support: what it does and how it connects to your helpdesk",
     intro:
       "An AI chatbot for customer support answers routine questions from your help content, collects the details an agent will need, and hands the conversation to a person when it can't help or the customer asks. It works best as a layer on top of your existing helpdesk: the bot handles the first exchange, and anything it can't resolve becomes a ticket with the full context attached.",
@@ -85,7 +85,7 @@ export const servicesPages: SeoPageContent[] = [
           },
           {
             type: "p",
-            text: "Whatever the trigger, the agent should receive the transcript and the collected fields so the customer doesn't have to repeat anything. When a third-party bot passes control to Zendesk's Agent Workspace through the Sunshine Conversations switchboard, the conversation becomes eligible for assignment to an agent, and the bot can include metadata that fills in fields on the resulting ticket.",
+            text: "Whatever the trigger, the agent should receive the transcript and the collected fields so the customer doesn't have to repeat anything. When a third-party bot passes control to Zendesk's Agent Workspace through the Sunshine Conversations switchboard, the conversation becomes eligible for assignment to an agent. The bot can include metadata that fills in fields on the resulting ticket.",
           },
         ],
       },
@@ -152,7 +152,7 @@ export const servicesPages: SeoPageContent[] = [
           },
           {
             type: "p",
-            text: "Webhooks handle the return trip. A Zendesk trigger can call an external endpoint through a Notify by > Active webhook action — for example, to tell the bot that an agent has solved the ticket so it can close the loop on the original channel.",
+            text: "Webhooks handle the return trip. A Zendesk trigger can call an external endpoint through a Notify by > Active webhook action. For example, it can tell the bot that an agent has solved the ticket, so the bot can close the loop on the original channel.",
           },
           {
             type: "note",
@@ -179,7 +179,7 @@ export const servicesPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "TascaLab builds chatbots on top of the tools you already use — Zendesk, Freshdesk, Jira, Slack or internal systems — through their APIs, webhooks and Make or n8n, so there's no platform switch. The bot is designed as a filter in front of your team, not a replacement for it: it answers what it can, collects the details, and hands the rest over with context.",
+            text: "TascaLab builds chatbots on top of the tools you already use (Zendesk, Freshdesk, Jira, Slack or internal systems) through their APIs, webhooks and Make or n8n, so there's no platform switch. The bot is designed as a filter in front of your team, not a replacement for it: it answers what it can, collects the details, and hands the rest over with context.",
           },
           {
             type: "table",
@@ -188,7 +188,7 @@ export const servicesPages: SeoPageContent[] = [
             rows: [
               [
                 "Support Automation",
-                "Chat and voice bots, ticket routing and categorization, automated reports — connected to your helpdesk",
+                "Chat and voice bots, ticket routing and categorization, and automated reports, connected to your helpdesk",
                 "{{price:supportAutomation}}",
               ],
             ],
@@ -207,7 +207,7 @@ export const servicesPages: SeoPageContent[] = [
       },
       {
         q: "Does the chatbot need its own knowledge base?",
-        a: "Usually not. AI support bots typically answer from your existing help center or an approved Q&A list — Zendesk's AI agents, for example, generate replies from connected knowledge sources. Keeping one source avoids contradictory answers.",
+        a: "Usually not. AI support bots typically answer from your existing help center or an approved Q&A list. Zendesk's AI agents, for example, generate replies from connected knowledge sources. Keeping one source avoids contradictory answers.",
       },
       {
         q: "Can a custom chatbot create tickets in Zendesk or Freshdesk?",
@@ -270,7 +270,7 @@ export const servicesPages: SeoPageContent[] = [
       "How an AI voice bot for customer service works: telephony, speech-to-text, AI logic and text-to-speech, plus call transfer, IVR vs. bot and FCC rules.",
     h1: "AI voice bot for customer service: how inbound voice automation works",
     intro:
-      "An AI voice bot for customer service answers inbound calls, works out what the caller needs, handles simple requests or collects details, and transfers the call to a person when it should. Technically it chains four parts — telephony, speech-to-text, a language model or dialog logic, and text-to-speech — and the handoff to your team matters as much as how natural the voice sounds.",
+      "An AI voice bot for customer service answers inbound calls, works out what the caller needs, handles simple requests or collects details, and transfers the call to a person when it should. Technically it chains four parts: telephony, speech-to-text, a language model or dialog logic, and text-to-speech. The handoff to your team matters as much as how natural the voice sounds.",
     keyFacts: [
       "A traditional IVR works with keypresses (DTMF); Twilio's Gather verb defaults to DTMF and must be set to accept speech to transcribe callers.",
       "Twilio's bidirectional Media Streams carry call audio as 8 kHz, single-channel mu-law, base64-encoded over a WebSocket.",
@@ -288,7 +288,7 @@ export const servicesPages: SeoPageContent[] = [
           {
             type: "ol",
             items: [
-              "Telephony. The call reaches a phone number or SIP trunk, and the telephony provider hands it to your application — either by requesting call instructions from your server or by streaming the audio to it.",
+              "Telephony. The call reaches a phone number or SIP trunk, and the telephony provider hands it to your application, either by requesting call instructions from your server or by streaming the audio to it.",
               "Speech-to-text. The caller's words are transcribed. With Twilio's Gather verb set to accept speech, Twilio posts the transcription (SpeechResult) together with a Confidence score to your action URL.",
               "Understanding and logic. A language model or rule-based dialog decides what the caller wants and what to do next: answer, ask a follow-up question, look something up through an API, or transfer.",
               "Text-to-speech. The reply is synthesized into audio and played to the caller.",
@@ -297,7 +297,7 @@ export const servicesPages: SeoPageContent[] = [
           },
           {
             type: "p",
-            text: "There are two main ways to wire this up. In a turn-based setup, the platform collects one utterance at a time and your server answers with new instructions; Twilio, for example, continues the call using the TwiML your action URL returns. In a streaming setup, audio flows continuously over a WebSocket: Twilio's bidirectional Media Streams, started with TwiML's Connect and Stream instructions, deliver base64-encoded mu-law audio at 8,000 Hz in a single channel, and your server sends audio back in the same format.",
+            text: "There are two main ways to wire this up. In a turn-based setup, the platform collects one utterance at a time and your server answers with new instructions; Twilio, for example, continues the call using the TwiML your action URL returns. In a streaming setup, audio flows continuously over a WebSocket. Twilio's bidirectional Media Streams, started with TwiML's Connect and Stream instructions, deliver base64-encoded mu-law audio at 8,000 Hz in a single channel. Your server sends audio back in the same format.",
           },
           {
             type: "p",
@@ -352,12 +352,12 @@ export const servicesPages: SeoPageContent[] = [
           },
           {
             type: "p",
-            text: "For a bot, the useful version of a warm transfer is passing context rather than talking: create or update a ticket with the transcript, the detected intent and the collected details before the agent picks up, so they don't start from zero. Good moments to transfer:",
+            text: "For a bot, the useful version of a warm transfer is passing context rather than talking. Before the agent picks up, create or update a ticket with the transcript, the detected intent and the collected details, so they don't start from zero. Good moments to transfer:",
           },
           {
             type: "ul",
             items: [
-              "The caller asks for a person — honor it immediately, not after two more questions.",
+              "The caller asks for a person. Honor it immediately, not after two more questions.",
               "The bot has misunderstood the caller twice in a row.",
               "The request involves payments, complaints or anything the bot isn't allowed to decide.",
               "The caller is a known high-priority customer, if your routing distinguishes them.",
@@ -375,7 +375,7 @@ export const servicesPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "United States. In February 2024 the FCC issued a Declaratory Ruling (FCC 24-17) confirming that the TCPA's restrictions on calls using an “artificial or prerecorded voice” cover current AI technologies that generate human voices. Calls made with them therefore generally require the called party's prior express consent, unless an emergency purpose or an exemption applies. The ruling concerns calls placed to consumers, such as robocalls. A bot answering calls your customers place to you is a different situation, but any outbound calls the bot makes — callbacks, reminders, surveys — fall under these rules.",
+            text: "United States. In February 2024 the FCC issued a Declaratory Ruling (FCC 24-17) confirming that the TCPA's restrictions on calls using an “artificial or prerecorded voice” cover current AI technologies that generate human voices. Calls made with them therefore generally require the called party's prior express consent, unless an emergency purpose or an exemption applies. The ruling concerns calls placed to consumers, such as robocalls. A bot answering calls your customers place to you is a different situation, but any outbound calls the bot makes, such as callbacks, reminders and surveys, fall under these rules.",
           },
           {
             type: "p",
@@ -408,7 +408,7 @@ export const servicesPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "TascaLab builds voice bots that cover inbound calls, triage and [handover to your team](chatbot-to-human-handoff), as part of the [Support Automation package](site:support) ({{price:supportAutomation}} one-time). The bot connects to the tools you already use — Zendesk, Freshdesk, Jira, Slack or internal systems — through APIs and webhooks, so call outcomes arrive as tickets or messages your team already watches. It's built as a filter in front of your team, not a replacement for it.",
+            text: "TascaLab builds voice bots that cover inbound calls, triage and [handover to your team](chatbot-to-human-handoff), as part of the [Support Automation package](site:support) ({{price:supportAutomation}} one-time). The bot connects to the tools you already use (Zendesk, Freshdesk, Jira, Slack or internal systems) through APIs and webhooks, so call outcomes arrive as tickets or messages your team already watches. It's built as a filter in front of your team, not a replacement for it.",
           },
           {
             type: "p",
@@ -487,7 +487,7 @@ export const servicesPages: SeoPageContent[] = [
       "Ticket routing automation explained: rule-based, round-robin, load-based and skills-based routing, AI triage, and how Zendesk, Freshdesk and Jira do it.",
     h1: "Ticket routing automation: methods, tools and setup",
     intro:
-      "Ticket routing automation assigns each incoming ticket to the right group or agent without someone triaging the queue by hand. It involves two decisions — what the ticket is about (topic, language, priority, customer) and who should handle it — made with methods such as rules, round-robin, load-based or skills-based routing. Zendesk, Freshdesk and Jira Service Management all support this natively.",
+      "Ticket routing automation assigns each incoming ticket to the right group or agent without someone triaging the queue by hand. It involves two decisions: what the ticket is about (topic, language, priority, customer) and who should handle it. Teams make them with methods such as rules, round-robin, load-based or skills-based routing. Zendesk, Freshdesk and Jira Service Management all support this natively.",
     keyFacts: [
       "Zendesk omnichannel routing assigns by default to the agent with the most spare capacity; round robin is the alternative method.",
       "Freshdesk's Omniroute engine powers its round-robin, load-based and skill-based ticket assignment.",
@@ -500,7 +500,7 @@ export const servicesPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "Routing usually fails at the first step. If tickets arrive without a reliable category, even a good assignment method sends them to the wrong people. So treat routing as two separate decisions: what is this ticket, and who should handle it — the group first, then the agent. Signals you can use to categorize a ticket:",
+            text: "Routing usually fails at the first step. If tickets arrive without a reliable category, even a good assignment method sends them to the wrong people. So treat routing as two separate decisions: what is this ticket, and who should handle it (the group first, then the agent). Signals you can use to categorize a ticket:",
           },
           {
             type: "ul",
@@ -612,7 +612,7 @@ export const servicesPages: SeoPageContent[] = [
             items: [
               "Review a few weeks of recent tickets: list the main categories and note who actually resolved each one.",
               "Define groups before agents. Route to the right team first; picking the agent is a second step.",
-              "Use your most dependable signals first — entry points and form fields — and add keyword or AI classification for the rest.",
+              "Use your most dependable signals first, such as entry points and form fields, and add keyword or AI classification for the rest.",
               "Choose an assignment method per group: round-robin for uniform work, load-based where ticket effort varies, skills where expertise matters.",
               "Add a fallback so nothing sits unassigned: a catch-all rule, a fallback skill or a triage queue someone owns.",
               "Tag routing decisions so you can report on them, and review misrouted tickets every month.",
@@ -629,7 +629,7 @@ export const servicesPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "TascaLab sets up ticket routing and categorization as part of the [Support Automation package](site:support) ({{price:supportAutomation}} one-time), working on top of the helpdesk you already have — Zendesk, Freshdesk or Jira — using its native rules where they're enough, and APIs, webhooks or Make/n8n where they aren't, for example to categorize tickets before your native routing assigns them. There's no platform switch.",
+            text: "TascaLab sets up ticket routing and categorization as part of the [Support Automation package](site:support) ({{price:supportAutomation}} one-time). The setup works on top of the helpdesk you already have (Zendesk, Freshdesk or Jira) and uses its native rules where they're enough. Where they aren't, it uses APIs, webhooks or Make/n8n, for example to categorize tickets before your native routing assigns them. There's no platform switch.",
           },
           {
             type: "p",
@@ -708,7 +708,7 @@ export const servicesPages: SeoPageContent[] = [
       "Automated customer support reporting: which metrics to track and how to schedule reports from Zendesk, Freshdesk or Jira to email, Slack or Google Sheets.",
     h1: "Automated customer support reporting: metrics, schedules and delivery",
     intro:
-      "Automated customer support reporting gets your key numbers — ticket volume, reply and resolution times, SLA performance, backlog — to the right people on a schedule, without anyone exporting data by hand. Start with your helpdesk's built-in scheduled reports; when they don't fit, pull data through the API into Google Sheets, Slack or email.",
+      "Automated customer support reporting gets your key numbers (ticket volume, reply and resolution times, SLA performance, backlog) to the right people on a schedule, without anyone exporting data by hand. Start with your helpdesk's built-in scheduled reports; when they don't fit, pull data through the API into Google Sheets, Slack or email.",
     keyFacts: [
       "Zendesk Explore can email a shared dashboard on a recurring schedule set up to 12 months ahead.",
       "In Freshdesk Analytics, custom reports can be scheduled; curated reports must be cloned first.",
@@ -808,7 +808,7 @@ export const servicesPages: SeoPageContent[] = [
           },
           {
             type: "p",
-            text: "Two Zendesk details trip people up: recipients are grouped by language and time zone, with one email sent to each group, and if a dashboard should cover the whole previous day, Zendesk advises scheduling it for 2 AM or later.",
+            text: "Two Zendesk details trip people up. Recipients are grouped by language and time zone, with one email sent to each group. And if a dashboard should cover the whole previous day, Zendesk advises scheduling it for 2 AM or later.",
           },
           {
             type: "p",
@@ -831,7 +831,7 @@ export const servicesPages: SeoPageContent[] = [
               "Extract. The workflow calls the helpdesk API for tickets changed since the last run. Zendesk's Incremental Exports API is built for this: it returns tickets updated since a given start time, and Zendesk recommends its cursor-based version for more consistent performance.",
               "Calculate. Compute the metrics using your written definitions and compare them with the previous period or your targets.",
               "Store. Append a row per day or week to Google Sheets. The Sheets API's spreadsheets.values.append method finds the table in the range you pass and adds the new rows after its last row, which gives you a running history to chart.",
-              "Deliver. Post a short summary to Slack through an incoming webhook — a unique URL that accepts a JSON payload with the message text and optional Block Kit blocks — or send it by email with a link to the full sheet or dashboard.",
+              "Deliver. Post a short summary to Slack through an incoming webhook (a unique URL that accepts a JSON payload with the message text and optional Block Kit blocks), or send it by email with a link to the full sheet or dashboard.",
             ],
           },
           {
@@ -953,7 +953,7 @@ export const servicesPages: SeoPageContent[] = [
       "Customer support email automation: forward your support address into Zendesk or Freshdesk, set up SPF and DKIM, then acknowledge, route and escalate emails.",
     h1: "Customer support email automation: from inbox to answered ticket",
     intro:
-      "Customer support email automation turns every message sent to your support address into a ticket, confirms receipt, sends it to the right team and, where it's safe, answers it — while people keep the threads that need judgment. You don't need a new inbox: forward your existing address into Zendesk or Freshdesk, set up your sending domain so replies are delivered, then add triggers, classification and AI on top.",
+      "Customer support email automation turns every message sent to your support address into a ticket, confirms receipt, sends it to the right team and, where it's safe, answers it. People keep the threads that need judgment. You don't need a new inbox: forward your existing address into Zendesk or Freshdesk, set up your sending domain so replies are delivered, then add triggers, classification and AI on top.",
     keyFacts: [
       "Every Zendesk account has a system support address in the form support@yoursubdomain.zendesk.com.",
       "Zendesk recommends automatic forwarding at the mail server level rather than forwarding from an email client.",
@@ -979,7 +979,7 @@ export const servicesPages: SeoPageContent[] = [
           },
           {
             type: "p",
-            text: "Use one address per purpose — for example support@, billing@ and partners@ — rather than a single catch-all. Each address becomes a free routing signal later on.",
+            text: "Use one address per purpose, for example support@, billing@ and partners@, rather than a single catch-all. Each address becomes a free routing signal later on.",
           },
           {
             type: "note",
@@ -1037,18 +1037,18 @@ export const servicesPages: SeoPageContent[] = [
             type: "ul",
             items: [
               "The ticket reference, so the customer can quote it.",
-              "When to expect a reply — only if you can meet it.",
+              "When to expect a reply, but only if you can meet it.",
               "Links to help center articles for your most common questions.",
               "What to include for faster help, such as an order number or account email.",
             ],
           },
           {
             type: "p",
-            text: "Next, route. The simplest signal is the address the email was sent to. Zendesk's documented workflow is a trigger with the conditions Ticket Is Created and Ticket Received at Is your billing address, plus an action that sets the group — paired with a view that shows that group its tickets.",
+            text: "Next, route. The simplest signal is the address the email was sent to. Zendesk's documented workflow is a trigger with the conditions Ticket Is Created and Ticket Received at Is your billing address, plus an action that sets the group. Zendesk pairs it with a view that shows that group its tickets.",
           },
           {
             type: "p",
-            text: "Content-based routing comes next. Keyword rules on the subject line work for a while, then break as customers phrase things differently. A classification step — an AI model or a set of rules run through the helpdesk API — reads the subject and body, writes the category, language and urgency to ticket fields, and pulls out details such as order numbers so agents don't have to search for them. Your triggers or automation rules then route on those fields.",
+            text: "Content-based routing comes next. Keyword rules on the subject line work for a while, then break as customers phrase things differently. A classification step, either an AI model or a set of rules run through the helpdesk API, reads the subject and body. It writes the category, language and urgency to ticket fields, and pulls out details such as order numbers so agents don't have to search for them. Your triggers or automation rules then route on those fields.",
           },
           {
             type: "note",
@@ -1089,7 +1089,7 @@ export const servicesPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "TascaLab sets this up on top of the helpdesk you already use — Zendesk, Freshdesk or Jira — with native triggers and rules where they're enough, and APIs, webhooks or Make/n8n where they aren't. There's no platform switch. Classifying and [routing incoming email](ticket-routing-automation) fits the [Support Automation package](site:support) ({{price:supportAutomation}} one-time); multi-step workflows, such as reading an order number from an email and looking it up in another system, are Custom Automation ({{price:custom}}).",
+            text: "TascaLab sets this up on top of the helpdesk you already use (Zendesk, Freshdesk or Jira), with native triggers and rules where they're enough, and APIs, webhooks or Make/n8n where they aren't. There's no platform switch. Classifying and [routing incoming email](ticket-routing-automation) fits the [Support Automation package](site:support) ({{price:supportAutomation}} one-time); multi-step workflows, such as reading an order number from an email and looking it up in another system, are Custom Automation ({{price:custom}}).",
           },
           {
             type: "p",
@@ -1188,7 +1188,7 @@ export const servicesPages: SeoPageContent[] = [
           {
             type: "ol",
             items: [
-              "Your documents are converted into embeddings — numeric representations of the text — and stored in a vector database. This is a one-time setup step.",
+              "Your documents are converted into embeddings (numeric representations of the text) and stored in a vector database. This is a one-time setup step.",
               "A customer asks a question in natural language.",
               "The system runs a similarity search on the vector database and adds the passages it finds to the prompt as context.",
               "The language model writes its answer using that context.",
@@ -1257,7 +1257,7 @@ export const servicesPages: SeoPageContent[] = [
           },
           {
             type: "p",
-            text: "Add a few habits of your own. Title articles with the words customers actually use, not internal product names. Put the answer in the first lines, then the steps. Keep exact values — limits, deadlines, prices — in one place and link to it, so a change doesn't leave two different numbers for the AI to choose between. And start where the tickets are: a few weeks of tickets grouped by topic shows which articles to write or repair first.",
+            text: "Add a few habits of your own. Title articles with the words customers actually use, not internal product names. Put the answer in the first lines, then the steps. Keep exact values such as limits, deadlines and prices in one place and link to it, so a change doesn't leave two different numbers for the AI to choose between. And start where the tickets are: a few weeks of tickets grouped by topic shows which articles to write or repair first.",
           },
         ],
       },
@@ -1266,7 +1266,7 @@ export const servicesPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "An outdated article turns into a confident, wrong AI answer, so give every article an owner and a review rhythm. Zendesk supports this with article verification: knowledge admins set verification rules that flag articles for review based on filters and intervals — for example, every three months for articles with a specific label, in a certain category, or not updated in a while — and article owners get email reminders to verify them. Check whether your plan includes it before you count on it.",
+            text: "An outdated article turns into a confident, wrong AI answer, so give every article an owner and a review rhythm. Zendesk supports this with article verification. Knowledge admins set verification rules that flag articles for review based on filters and intervals, for example every three months for articles with a specific label, in a certain category, or not updated in a while. Article owners then get email reminders to verify them. Check whether your plan includes it before you count on it.",
           },
           {
             type: "p",
@@ -1330,7 +1330,7 @@ export const servicesPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "TascaLab builds chatbots on top of the tools you already use — Zendesk, Freshdesk, Jira, Slack or internal systems — through APIs, webhooks and Make or n8n, so your knowledge base stays where it is. [Chat bots](ai-chatbot-for-customer-support) are part of the [Support Automation package](site:support) ({{price:supportAutomation}} one-time), across your website, phone, WhatsApp, Telegram, Facebook Messenger and Instagram. Upkeep workflows, such as review reminders for stale articles, fit Custom Automation ({{price:custom}}).",
+            text: "TascaLab builds chatbots on top of the tools you already use (Zendesk, Freshdesk, Jira, Slack or internal systems) through APIs, webhooks and Make or n8n, so your knowledge base stays where it is. [Chat bots](ai-chatbot-for-customer-support) are part of the [Support Automation package](site:support) ({{price:supportAutomation}} one-time), across your website, phone, WhatsApp, Telegram, Facebook Messenger and Instagram. Upkeep workflows, such as review reminders for stale articles, fit Custom Automation ({{price:custom}}).",
           },
           {
             type: "p",
