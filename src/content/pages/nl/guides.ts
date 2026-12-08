@@ -412,7 +412,7 @@ export const guidePages: TranslatedPage[] = [
           },
           {
             type: "p",
-            text: "Op 20 juli 2026 publiceerde de Commissie richtsnoeren over de transparantieplichten van artikel 50. Een aparte, vrijwillige praktijkcode, de Code of Practice on Transparency of AI-generated Content, behandelt artikel 50(2), (4) en (5). Volgens de Commissie betekent het niet ondertekenen ervan niet dat je niet aan de regels voldoet. Voor de chatbotplicht in artikel 50(1) zegt de FAQ dat aanbieders en gebruiksverantwoordelijken zelf passende maatregelen kunnen kiezen, met inachtneming van de richtsnoeren.",
+            text: "Op 20 juli 2026 publiceerde de Commissie richtsnoeren over de transparantieplichten van artikel 50. Een aparte, vrijwillige praktijkcode, de Code of Practice on Transparency of AI-generated Content, behandelt artikel 50(2), (4) en (5). Volgens de Commissie moeten aanbieders en gebruiksverantwoordelijken die de code niet ondertekenen op een andere passende manier aantonen dat ze aan de regels voldoen. Voor de chatbotplicht in artikel 50(1) zegt de FAQ dat aanbieders en gebruiksverantwoordelijken zelf passende maatregelen kunnen kiezen, met inachtneming van de richtsnoeren.",
           },
           {
             type: "note",

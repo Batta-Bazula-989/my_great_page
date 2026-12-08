@@ -412,7 +412,7 @@ export const guidePages: TranslatedPage[] = [
           },
           {
             type: "p",
-            text: "Le 20 juillet 2026, la Commission a publié des lignes directrices sur les obligations de transparence de l'article 50. Un code de bonnes pratiques distinct et volontaire sur la transparence des contenus générés par l'IA (Code of Practice on Transparency of AI-generated Content) couvre l'article 50(2), (4) et (5). La Commission précise que ne pas le signer ne signifie pas être en situation de non-conformité. Pour l'obligation relative aux chatbots de l'article 50(1), la FAQ indique que les fournisseurs et les déployeurs peuvent décider eux-mêmes des mesures appropriées, en tenant compte des lignes directrices.",
+            text: "Le 20 juillet 2026, la Commission a publié des lignes directrices sur les obligations de transparence de l'article 50. Un code de bonnes pratiques distinct et volontaire sur la transparence des contenus générés par l'IA (Code of Practice on Transparency of AI-generated Content) couvre l'article 50(2), (4) et (5). La Commission précise que les fournisseurs et les déployeurs qui ne le signent pas doivent démontrer leur conformité par d'autres moyens appropriés. Pour l'obligation relative aux chatbots de l'article 50(1), la FAQ indique que les fournisseurs et les déployeurs peuvent décider eux-mêmes des mesures appropriées, en tenant compte des lignes directrices.",
           },
           {
             type: "note",

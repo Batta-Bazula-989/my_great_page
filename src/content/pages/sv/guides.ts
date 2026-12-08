@@ -412,7 +412,7 @@ export const guidePages: TranslatedPage[] = [
           },
           {
             type: "p",
-            text: "Den 20 juli 2026 publicerade kommissionen riktlinjer om transparensskyldigheterna i artikel 50. En separat, frivillig uppförandekod för transparens i AI-genererat innehåll (Code of Practice on Transparency of AI-generated Content) omfattar artikel 50.2, 50.4 och 50.5. Kommissionen säger att det inte innebär bristande efterlevnad att låta bli att underteckna den. För chattbotskyldigheten i artikel 50.1 säger FAQ:n att leverantörer och tillhandahållare själva kan besluta om lämpliga åtgärder, med hänsyn till riktlinjerna.",
+            text: "Den 20 juli 2026 publicerade kommissionen riktlinjer om transparensskyldigheterna i artikel 50. En separat, frivillig uppförandekod för transparens i AI-genererat innehåll (Code of Practice on Transparency of AI-generated Content) omfattar artikel 50.2, 50.4 och 50.5. Kommissionen säger att leverantörer och tillhandahållare som inte undertecknar den måste visa efterlevnad på annat lämpligt sätt. För chattbotskyldigheten i artikel 50.1 säger FAQ:n att leverantörer och tillhandahållare själva kan besluta om lämpliga åtgärder, med hänsyn till riktlinjerna.",
           },
           {
             type: "note",

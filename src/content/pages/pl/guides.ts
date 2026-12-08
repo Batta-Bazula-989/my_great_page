@@ -412,7 +412,7 @@ export const guidePages: TranslatedPage[] = [
           },
           {
             type: "p",
-            text: "20 lipca 2026 Komisja opublikowała wytyczne dotyczące obowiązków w zakresie przejrzystości z art. 50. Osobny, dobrowolny kodeks praktyk (Code of Practice on Transparency of AI-generated Content) obejmuje art. 50 ust. 2, 4 i 5. Komisja podkreśla, że niepodpisanie go nie oznacza niezgodności z przepisami. W przypadku obowiązku dotyczącego chatbotów z art. 50 ust. 1 FAQ mówi, że dostawcy i podmioty stosujące mogą sami zdecydować o odpowiednich środkach, biorąc pod uwagę wytyczne.",
+            text: "20 lipca 2026 Komisja opublikowała wytyczne dotyczące obowiązków w zakresie przejrzystości z art. 50. Osobny, dobrowolny kodeks praktyk (Code of Practice on Transparency of AI-generated Content) obejmuje art. 50 ust. 2, 4 i 5. Komisja podkreśla, że dostawcy i podmioty stosujące, którzy go nie podpiszą, muszą wykazać zgodność z przepisami w inny odpowiedni sposób. W przypadku obowiązku dotyczącego chatbotów z art. 50 ust. 1 FAQ mówi, że dostawcy i podmioty stosujące mogą sami zdecydować o odpowiednich środkach, biorąc pod uwagę wytyczne.",
           },
           {
             type: "note",

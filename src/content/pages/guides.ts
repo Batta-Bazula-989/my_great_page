@@ -416,7 +416,7 @@ export const guidePages: SeoPageContent[] = [
           },
           {
             type: "p",
-            text: "On 20 July 2026, the Commission published guidelines on the Article 50 transparency obligations. A separate, voluntary Code of Practice on Transparency of AI-generated Content covers Article 50(2), (4) and (5). The Commission says not signing it doesn't mean non-compliance. For the chatbot duty in Article 50(1), the FAQ says providers and deployers can decide on suitable measures themselves, taking the guidelines into account.",
+            text: "On 20 July 2026, the Commission published guidelines on the Article 50 transparency obligations. A separate, voluntary Code of Practice on Transparency of AI-generated Content covers Article 50(2), (4) and (5). The Commission says providers and deployers who don't sign up to it must show compliance through other adequate means. For the chatbot duty in Article 50(1), the FAQ says providers and deployers can decide on suitable measures themselves, taking the guidelines into account.",
           },
           {
             type: "note",

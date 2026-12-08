@@ -412,7 +412,7 @@ export const guidePages: TranslatedPage[] = [
           },
           {
             type: "p",
-            text: "Am 20. Juli 2026 veröffentlichte die Kommission Leitlinien zu den Transparenzpflichten nach Artikel 50. Ein separater, freiwilliger Verhaltenskodex zur Transparenz KI-generierter Inhalte (Code of Practice on Transparency of AI-generated Content) deckt Artikel 50 Absatz 2, 4 und 5 ab. Laut Kommission bedeutet eine Nichtunterzeichnung keine Nichteinhaltung. Für die Chatbot-Pflicht nach Artikel 50 Absatz 1 können Anbieter und Betreiber laut den FAQ selbst über geeignete Maßnahmen entscheiden und dabei die Leitlinien berücksichtigen.",
+            text: "Am 20. Juli 2026 veröffentlichte die Kommission Leitlinien zu den Transparenzpflichten nach Artikel 50. Ein separater, freiwilliger Verhaltenskodex zur Transparenz KI-generierter Inhalte (Code of Practice on Transparency of AI-generated Content) deckt Artikel 50 Absatz 2, 4 und 5 ab. Laut Kommission müssen Anbieter und Betreiber, die ihn nicht unterzeichnen, die Einhaltung auf anderem geeignetem Weg nachweisen. Für die Chatbot-Pflicht nach Artikel 50 Absatz 1 können Anbieter und Betreiber laut den FAQ selbst über geeignete Maßnahmen entscheiden und dabei die Leitlinien berücksichtigen.",
           },
           {
             type: "note",

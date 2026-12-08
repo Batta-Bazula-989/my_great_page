@@ -412,7 +412,7 @@ export const guidePages: TranslatedPage[] = [
           },
           {
             type: "p",
-            text: "El 20 de julio de 2026, la Comisión publicó directrices sobre las obligaciones de transparencia del artículo 50. Un código de buenas prácticas voluntario y separado sobre la transparencia del contenido generado por IA (Code of Practice on Transparency of AI-generated Content) cubre los apartados 2, 4 y 5 del artículo 50. La Comisión afirma que no firmarlo no implica incumplimiento. Para la obligación sobre chatbots del artículo 50(1), las FAQ indican que los proveedores y los responsables del despliegue pueden decidir por sí mismos las medidas adecuadas, teniendo en cuenta las directrices.",
+            text: "El 20 de julio de 2026, la Comisión publicó directrices sobre las obligaciones de transparencia del artículo 50. Un código de buenas prácticas voluntario y separado sobre la transparencia del contenido generado por IA (Code of Practice on Transparency of AI-generated Content) cubre los apartados 2, 4 y 5 del artículo 50. La Comisión afirma que los proveedores y los responsables del despliegue que no lo firmen deberán demostrar el cumplimiento por otros medios adecuados. Para la obligación sobre chatbots del artículo 50(1), las FAQ indican que los proveedores y los responsables del despliegue pueden decidir por sí mismos las medidas adecuadas, teniendo en cuenta las directrices.",
           },
           {
             type: "note",
