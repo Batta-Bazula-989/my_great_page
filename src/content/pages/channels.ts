@@ -109,7 +109,7 @@ export const channelPages: SeoPageContent[] = [
           },
           {
             type: "p",
-            text: "Two points matter for support teams. Conversations that start from a Click to WhatsApp ad, in WhatsApp's Android or iOS app, can open a free entry point window: if you reply within the customer service window, your messages aren't charged, and Meta's current pricing page says that window can stay open for up to 7 days (the older conversation-based pricing gave 72 hours). And helpdesk vendors can add their own fees: Freshworks' documentation, for example, states that it adds a markup on top of Meta's WhatsApp charges.",
+            text: "Two points matter for support teams. Conversations that start from a Click to WhatsApp ad, in WhatsApp's Android or iOS app, can open a free entry point window. If you reply within the customer service window, your messages aren't charged. Meta's current pricing page says that window can stay open for up to 7 days (the older conversation-based pricing gave 72 hours). And helpdesk vendors can add their own fees: Freshworks' documentation, for example, states that it adds a markup on top of Meta's WhatsApp charges.",
           },
           {
             type: "note",
@@ -244,7 +244,7 @@ export const channelPages: SeoPageContent[] = [
           },
           {
             type: "p",
-            text: "Bots can't start conversations. A user has to message the bot first or add it to a group. Every bot has a link in the form t.me/ followed by the bot's username that opens a chat with it, and the first time someone opens that chat they see a Start button that sends the /start command. Save the user's chat ID at that moment: you need it to send any later message, such as a ticket update.",
+            text: "Bots can't start conversations. A user has to message the bot first or add it to a group. Every bot has a link in the form t.me/ followed by the bot's username, which opens a chat with it. The first time someone opens that chat, they see a Start button that sends the /start command. Save the user's chat ID at that moment: you need it to send any later message, such as a ticket update.",
           },
           {
             type: "ol",
@@ -337,7 +337,7 @@ export const channelPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "TascaLab builds Telegram support bots that connect to the tools you already use, such as Zendesk, Freshdesk, Jira, Slack or internal systems, through APIs, webhooks, and Make or n8n. A Telegram bot with FAQs and basic info collection — alone or alongside a [website widget](website-chatbot-for-support) — is part of the [Support Automation package](site:support) ({{price:supportAutomation}} one-time). Every project includes 30 days of post-launch support and basic documentation, and most setups take 1–3 weeks. You can start with a free 30-minute Health Check call.",
+            text: "TascaLab builds Telegram support bots that connect to the tools you already use, such as Zendesk, Freshdesk, Jira, Slack or internal systems, through APIs, webhooks, and Make or n8n. A Telegram bot with FAQs and basic info collection, alone or alongside a [website widget](website-chatbot-for-support), is part of the [Support Automation package](site:support) ({{price:supportAutomation}} one-time). Every project includes 30 days of post-launch support and basic documentation, and most setups take 1–3 weeks. You can start with a free 30-minute Health Check call.",
           },
         ],
       },
@@ -705,7 +705,7 @@ export const channelPages: SeoPageContent[] = [
           },
           {
             type: "p",
-            text: "Two quirks are worth knowing. Replies sent through a third-party app move the thread to the General folder, and messages delivered through the platform don't include the folder information shown in the Instagram app. In Zendesk's Instagram Direct channel, replies made directly in Instagram aren't added to the ticket, so agents should answer from Zendesk.",
+            text: "Two quirks are worth knowing. Replies sent through a third-party app move the thread to the General folder, and messages delivered through the platform don't include the folder information shown in the Instagram app. In [Zendesk's](zendesk-automation) Instagram Direct channel, replies made directly in Instagram aren't added to the ticket, so agents should answer from Zendesk.",
           },
         ],
       },
@@ -714,7 +714,7 @@ export const channelPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "TascaLab sets up Instagram DM bots that answer common questions, collect details and hand conversations to your team in Zendesk, Freshdesk, Jira, Slack or an internal tool, built on APIs, webhooks, and Make or n8n. Instagram bots — alone or together with [Messenger](facebook-messenger-bot-customer-service) and your website — are part of the [Support Automation package](site:support) ({{price:supportAutomation}} one-time). Every project includes 30 days of post-launch support and basic documentation, and most setups take 1–3 weeks. The free 30-minute Health Check call is the place to start.",
+            text: "TascaLab sets up Instagram DM bots that answer common questions, collect details and hand conversations to your team in Zendesk, Freshdesk, Jira, Slack or an internal tool, built on APIs, webhooks, and Make or n8n. Instagram bots, alone or together with [Messenger](facebook-messenger-bot-customer-service) and your [website](website-chatbot-for-support), are part of the [Support Automation package](site:support) ({{price:supportAutomation}} one-time). Every project includes 30 days of post-launch support and basic documentation, and most setups take 1–3 weeks. The free 30-minute Health Check call is the place to start.",
           },
         ],
       },
@@ -813,8 +813,8 @@ export const channelPages: SeoPageContent[] = [
           {
             type: "ul",
             items: [
-              "Zendesk Web Widget (messaging): in Admin Center, go to Channels > Messaging and social > Messaging, open the widget and copy the code from the Installation section. Add it to the source of every page where the widget should appear, and make sure your firewall allows the widget.",
-              "Freshchat web widget (Freshdesk): copy the embed code from the web chat channel settings and add it to every page where the widget should appear. Freshworks also documents installing it on WordPress, Shopify, Squarespace, and in iOS and Android apps.",
+              "[Zendesk](zendesk-automation) Web Widget (messaging): in Admin Center, go to Channels > Messaging and social > Messaging, open the widget and copy the code from the Installation section. Add it to the source of every page where the widget should appear, and make sure your firewall allows the widget.",
+              "Freshchat web widget ([Freshdesk](freshdesk-automation)): copy the embed code from the web chat channel settings and add it to every page where the widget should appear. Freshworks also documents installing it on WordPress, Shopify, Squarespace, and in iOS and Android apps.",
             ],
           },
           {
@@ -860,7 +860,7 @@ export const channelPages: SeoPageContent[] = [
           {
             type: "ul",
             items: [
-              "Set business hours: Zendesk messaging channels can use a business hours schedule and show different responses during and outside those hours.",
+              "Set [business hours](tool:sla): Zendesk messaging channels can use a business hours schedule and show different responses during and outside those hours.",
               "Turn chats into tickets: in Zendesk's recipe, the AI agent escalates to a live agent during business hours, and outside them it collects the customer's details and escalates the request as an email ticket for follow-up.",
               "Let the bot answer what it can: FAQ answers, order status lookups and help center links work at any hour.",
               "Say when you'll reply: tell the customer your hours and where the answer will arrive, such as by email.",
@@ -1004,7 +1004,7 @@ export const channelPages: SeoPageContent[] = [
               "The customer texts your support number.",
               "Twilio sends the message to your webhook.",
               "Your bot answers a common question straight away or asks for details such as an order number.",
-              "Anything the bot can't resolve becomes a ticket in your helpdesk, keyed to the customer's phone number.",
+              "Anything the bot can't resolve [becomes a ticket in your helpdesk](chatbot-to-human-handoff), keyed to the customer's phone number.",
               "Agent replies go back to the customer as SMS from the same number.",
             ],
           },
@@ -1042,7 +1042,7 @@ export const channelPages: SeoPageContent[] = [
           },
           {
             type: "p",
-            text: "Make sure your bot sends nothing further to a customer who has opted out. US rules also cover this. The FCC's 2024 order (FCC 24-24) says consumers can revoke consent to robocalls and robotexts by any reasonable means, that a reply such as stop, quit, end, revoke, opt out, cancel or unsubscribe counts as reasonable, and that revocations must be honored within a reasonable time of no more than ten business days. In 2026 the FCC adopted a further order (FCC 26-67) that lets callers designate one automated revocation method, such as a reply text with standard words like stop, quit or unsubscribe, provided the method is clearly disclosed, and it asks for comment on shortening the time limit. Check which version of the rules is in effect when you launch.",
+            text: "Make sure your bot sends nothing further to a customer who has opted out. US rules also cover this. The FCC's 2024 order (FCC 24-24) says consumers can revoke consent to robocalls and robotexts by any reasonable means. Under that order, a reply such as stop, quit, end, revoke, opt out, cancel or unsubscribe counts as reasonable, and revocations must be honored within a reasonable time of no more than ten business days. In 2026 the FCC adopted a further order (FCC 26-67). It lets callers designate one automated revocation method, such as a reply text with standard words like stop, quit or unsubscribe, provided the method is clearly disclosed. It also asks for comment on shortening the time limit. Check which version of the rules is in effect when you launch.",
           },
           {
             type: "note",
@@ -1078,7 +1078,7 @@ export const channelPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "Zendesk offers SMS as Zendesk Text. A text sent to your Text number creates a ticket automatically, and public replies on that ticket go back to the customer as texts. Zendesk also says that texts to US consumers from unregistered numbers will be blocked, so A2P 10DLC registration applies there too.",
+            text: "[Zendesk](zendesk-automation) offers SMS as Zendesk Text. A text sent to your Text number creates a ticket automatically, and public replies on that ticket go back to the customer as texts. Zendesk also says that texts to US consumers from unregistered numbers will be blocked, so A2P 10DLC registration applies there too.",
           },
           {
             type: "p",
@@ -1254,7 +1254,7 @@ export const channelPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "A send_message request names the receiver (the user ID), the message type and a sender object whose name is required and limited to 28 characters. Text messages can be up to 7,000 characters. Two optional fields are useful for support: tracking_data (up to 4,096 characters), which Viber passes back with the user's reply, so it can hold a ticket ID or the current step in a flow; and min_api_version, the minimum client API version needed for the message, which defaults to 1.",
+            text: "A send_message request names the receiver (the user ID), the message type and a sender object whose name is required and limited to 28 characters. Text messages can be up to 7,000 characters. Two optional fields are useful for support. The first is tracking_data (up to 4,096 characters), which Viber passes back with the user's reply, so it can hold a ticket ID or the current step in a flow. The second is min_api_version, the minimum client API version needed for the message, which defaults to 1.",
           },
           {
             type: "p",
