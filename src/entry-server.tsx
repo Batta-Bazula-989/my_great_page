@@ -20,6 +20,7 @@ import type { ServiceId } from "./content/site/types";
 import { withPrices } from "./content/prices";
 import { CASE_STUDIES, CASE_STUDY_INDEX } from "./content/caseStudies";
 import { CASE_STUDIES_PATH, caseStudyPath } from "./content/caseStudyPaths";
+import { INSTAGRAM_URL, UPWORK_PROFILE } from "./lib/links";
 
 export { contentProblems } from "./content/validate";
 
@@ -56,9 +57,18 @@ const guideAlternates = (locale: Locale, alternates: { hreflang: string; href: s
   return guidesIndexed(locale) && indexed.length > 1 ? withXDefault(indexed) : [];
 };
 
-const business = { "@type": "ProfessionalService", "@id": `${SITE_URL}/#business`, name: "TascaLab", url: `${SITE_URL}/` };
-// The founder's page is the About page; every byline and author reference points there.
-const author = { "@type": "Person", "@id": `${SITE_URL}/#founder`, name: "Roman Zakharenko", url: `${SITE_URL}${sitePagePath(DEFAULT_LOCALE, "about")}` };
+// ProfessionalService is already an Organization in schema.org, but saying so outright lets parsers
+// that don't follow the type hierarchy (E-E-A-T and AI-search checkers) recognise the publisher.
+const business = { "@type": ["Organization", "ProfessionalService"], "@id": `${SITE_URL}/#business`, name: "TascaLab", url: `${SITE_URL}/` };
+// The founder's page is the About page; every byline and author reference points there. sameAs travels
+// with every reference (the homepage's `founder`, each article's `author`), not only the full Person.
+const author = {
+  "@type": "Person",
+  "@id": `${SITE_URL}/#founder`,
+  name: "Roman Zakharenko",
+  url: `${SITE_URL}${sitePagePath(DEFAULT_LOCALE, "about")}`,
+  sameAs: [UPWORK_PROFILE],
+};
 
 // The founder in full, on every homepage: who writes the articles and builds the work.
 const founder = (locale: Locale) => ({
@@ -83,7 +93,6 @@ const founder = (locale: Locale) => ({
     "AI chatbots",
     "Voice bots",
   ],
-  sameAs: ["https://www.upwork.com/freelancers/~01966ceb979589cb68"],
 });
 
 // Files each kind of page loads, so the pre-rendered HTML can ask for them right away.
@@ -111,10 +120,7 @@ const homeJsonLd = (locale: Locale): object[] => {
       priceRange: format(t.pricing.from, { price: formatMoney(locale, lowest) }),
       areaServed: "Worldwide",
       founder: author,
-      sameAs: [
-        "https://www.upwork.com/freelancers/~01966ceb979589cb68",
-        "https://www.instagram.com/tasca_lab/",
-      ],
+      sameAs: [UPWORK_PROFILE, INSTAGRAM_URL],
       hasOfferCatalog: {
         "@type": "OfferCatalog",
         name: t.services.title,
