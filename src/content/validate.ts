@@ -8,7 +8,7 @@ import { dictionaries } from "@/i18n/all";
 import { TOOL_IDS } from "@/tools/ids";
 import { sitePagesByLocale } from "./site/all";
 import { RECENT_WORK_GUIDES, SERVICE_CONFIG } from "./site/config";
-import { SITE_PAGE_IDS, SITE_SLUGS } from "./site/slugs";
+import { GUIDE_POLICY_ANCHOR, SITE_PAGE_IDS, SITE_SLUGS } from "./site/slugs";
 import { SERVICE_IDS, type SiteSection } from "./site/types";
 import { BLOG_PATH } from "@/i18n/config";
 import { hasBrokenLinkSyntax, inlineLinkTargets, linkableStrings } from "./inlineLinks";
@@ -142,7 +142,8 @@ const toolProblems = (locale: Locale): string[] => {
 
 // About and service pages: snippet-sized titles and descriptions, URL-safe slugs that don't clash with
 // articles, and translations that mirror the English structure (sections, block types, FAQs, prices).
-const sectionShape = (sections: SiteSection[]) => sections.map((s) => s.blocks.map(blockShape).join(" ")).join(" | ");
+const sectionShape = (sections: SiteSection[]) =>
+  sections.map((s) => `${s.anchor ? `#${s.anchor} ` : ""}${s.blocks.map(blockShape).join(" ")}`).join(" | ");
 const sitePageProblems = (locale: Locale): string[] => {
   const problems: string[] = [];
   const pages = sitePagesByLocale[locale];
@@ -163,6 +164,8 @@ const sitePageProblems = (locale: Locale): string[] => {
       problems.push(`${where} description is ${page.description.length} chars (want 120–160)`);
     if (page.navLabel.length > 34) problems.push(`${where} navLabel is ${page.navLabel.length} chars (max 34)`);
     for (const s of page.sections) for (const problem of inlineLinkProblems(s.blocks)) problems.push(`${where} ${problem}`);
+    if (id === "about" && !page.sections.some((s) => s.anchor === GUIDE_POLICY_ANCHOR))
+      problems.push(`${where} no section has the anchor "${GUIDE_POLICY_ANCHOR}", which every guide links to`);
     const tokens = (x: unknown) => (JSON.stringify(x).match(/\{\{price:\w+\}\}/g) ?? []).sort().join();
     for (const token of JSON.stringify(page).match(/\{\{price:\w+\}\}/g) ?? [])
       if (!PACKAGES.some((pkg) => token === `{{price:${pkg.id}}}`)) problems.push(`${where} unknown price token ${token}`);

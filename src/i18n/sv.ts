@@ -460,6 +460,7 @@ const sv: Dictionary = {
     factsChecked: "Faktagranskad",
     translatedNote: "Översatt från engelska med AI",
     readOriginal: "Läs originalet",
+    howIWrite: "Så skriver jag guiderna",
     atAGlance: "I korthet",
     faqTitle: "Vanliga frågor",
     faqShort: "FAQ",

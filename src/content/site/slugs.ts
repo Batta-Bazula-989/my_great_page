@@ -24,3 +24,8 @@ export const sitePageBySlug = (locale: Locale, slug: string | undefined): SitePa
   SITE_PAGE_IDS.find((id) => SITE_SLUGS[locale][id] === slug);
 
 export const sitePagePath = (locale: Locale, id: SitePageId) => localePath(locale, SITE_SLUGS[locale][id]);
+
+// The About section on how the guides are researched, drafted with AI and checked (its `anchor` in every
+// language). Every guide links to it next to the byline.
+export const GUIDE_POLICY_ANCHOR = "how-i-write-the-guides";
+export const guidePolicyPath = (locale: Locale) => `${sitePagePath(locale, "about")}#${GUIDE_POLICY_ANCHOR}`;

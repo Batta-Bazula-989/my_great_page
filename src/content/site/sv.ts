@@ -81,6 +81,7 @@ const sv: SitePages = {
       },
       {
         heading: "Så skriver jag guiderna",
+        anchor: "how-i-write-the-guides",
         blocks: [
           {
             type: "p",

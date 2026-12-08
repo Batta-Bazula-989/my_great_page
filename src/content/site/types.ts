@@ -9,6 +9,7 @@ export const SERVICE_IDS: ServiceId[] = ["lead", "crm", "support"];
 
 export interface SiteSection {
   heading: string; // rendered as <h2>
+  anchor?: string; // the <h2>'s id, the same in every language, for links from other pages; else derived from the heading
   blocks: Block[];
 }
 

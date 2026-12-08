@@ -460,6 +460,7 @@ const nl: Dictionary = {
     factsChecked: "Feiten gecontroleerd",
     translatedNote: "Met AI vertaald uit het Engels",
     readOriginal: "Lees het origineel",
+    howIWrite: "Hoe ik de gidsen schrijf",
     atAGlance: "In één oogopslag",
     faqTitle: "Veelgestelde vragen",
     faqShort: "FAQ",

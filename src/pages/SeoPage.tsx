@@ -18,7 +18,7 @@ import { useDict, useLocale } from "@/i18n";
 import { BLOG_PATH, DEFAULT_LOCALE, localeInfo, localePath } from "@/i18n/config";
 import { formatDate } from "@/lib/blog";
 import { serviceForPage } from "@/content/site/config";
-import { sitePagePath } from "@/content/site/slugs";
+import { guidePolicyPath, sitePagePath } from "@/content/site/slugs";
 
 const SeoPage = () => {
   const { slug } = useParams();
@@ -84,6 +84,11 @@ const SeoPage = () => {
                     <time dateTime={page.updated}>{formatDate(page.updated, localeInfo(locale).dateLocale)}</time>
                     {" · "}
                     {t.blog.minRead.replace("{n}", String(summary.minutes))}
+                    {" · "}
+                    {/* How the guide was researched, drafted with AI and checked: the editorial note on the About page */}
+                    <Link to={guidePolicyPath(locale)} className="underline underline-offset-4 hover:text-primary">
+                      {t.seo.howIWrite}
+                    </Link>
                   </p>
                   {/* Translations are AI-made: say so, and link the English original (its key is the English slug). */}
                   {locale !== DEFAULT_LOCALE && (

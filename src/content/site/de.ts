@@ -81,6 +81,7 @@ const de: SitePages = {
       },
       {
         heading: "Wie ich die Ratgeber schreibe",
+        anchor: "how-i-write-the-guides",
         blocks: [
           {
             type: "p",

@@ -87,6 +87,7 @@ const fr: SitePages = {
       },
       {
         heading: "Comment j'écris les guides",
+        anchor: "how-i-write-the-guides",
         blocks: [
           {
             type: "p",

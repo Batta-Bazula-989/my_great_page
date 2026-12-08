@@ -461,6 +461,7 @@ const fr: Dictionary = {
     factsChecked: "Faits vérifiés",
     translatedNote: "Traduit de l'anglais avec l'IA",
     readOriginal: "Lire l'original",
+    howIWrite: "Comment j'écris les guides",
     atAGlance: "En bref",
     faqTitle: "Questions fréquentes",
     faqShort: "FAQ",

@@ -460,6 +460,7 @@ const es: Dictionary = {
     factsChecked: "Datos verificados",
     translatedNote: "Traducido del inglés con IA",
     readOriginal: "Leer el original",
+    howIWrite: "Cómo escribo las guías",
     atAGlance: "De un vistazo",
     faqTitle: "Preguntas frecuentes",
     faqShort: "FAQ",

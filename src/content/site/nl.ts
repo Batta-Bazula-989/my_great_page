@@ -81,6 +81,7 @@ const nl: SitePages = {
       },
       {
         heading: "Hoe ik de gidsen schrijf",
+        anchor: "how-i-write-the-guides",
         blocks: [
           {
             type: "p",

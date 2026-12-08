@@ -923,7 +923,7 @@ export const crmPages: SeoPageContent[] = [
         blocks: [
           {
             type: "p",
-            text: "[I built this for a B2B sales team](case:crm-call-meeting-reply-logging) that logged outreach replies to their CRM by hand. AI now classifies every lemlist reply and logs it to the right deal in [HubSpot and Attio](attio-vs-hubspot-automation), with Slack alerts, and nothing gets missed. The steps below are the general pattern, not that team's exact setup, and they run in n8n, Make or a small service in your own accounts:",
+            text: "[I built this for a B2B sales team](case:crm-call-meeting-reply-logging) that logged outreach replies to their CRM by hand. AI now classifies every lemlist reply and logs it to the right deal in [HubSpot and Attio](attio-vs-hubspot-automation), with Slack alerts, and nothing gets missed. It ran on Attio first, built in n8n; when the team switched CRMs, I rebuilt it on HubSpot with the same logic. Three labels were enough for them: interested, basic reply and not interested. When the deal already exists, the workflow only adds a note. The steps below are the general pattern, not that team's exact setup, and they run in n8n, Make or a small service in your own accounts:",
           },
           {
             type: "ol",

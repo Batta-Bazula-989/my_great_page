@@ -463,6 +463,7 @@ const en = {
     factsChecked: "Facts checked",
     translatedNote: "Translated from English with AI",
     readOriginal: "Read the original",
+    howIWrite: "How I write the guides",
     atAGlance: "At a glance",
     faqTitle: "Frequently asked questions",
     faqShort: "FAQ",

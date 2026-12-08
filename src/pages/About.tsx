@@ -61,8 +61,8 @@ const About = () => {
 
             <div className="mt-12 space-y-12">
               {content.sections.map((section) => (
-                <section key={section.heading} aria-labelledby={headingId(section.heading)}>
-                  <h2 id={headingId(section.heading)} className="font-display text-2xl md:text-3xl font-bold tracking-tight mb-5">
+                <section key={section.heading} aria-labelledby={section.anchor ?? headingId(section.heading)}>
+                  <h2 id={section.anchor ?? headingId(section.heading)} className="font-display text-2xl md:text-3xl font-bold tracking-tight mb-5">
                     {section.heading}
                   </h2>
                   <div className="space-y-4">

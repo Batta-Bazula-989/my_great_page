@@ -914,7 +914,7 @@
   "h1": "lemlist replies in HubSpot and Attio: native sync and custom reply handling",
   "description": "What lemlist's HubSpot and Attio integrations log when a lead replies, where they stop, and how to classify replies and log them to the right deal via API.",
   "updated": "2026-12-04",
-  "minutes": 9,
+  "minutes": 10,
   "keyFacts": [
    "lemlist's HubSpot integration stores replied emails as HubSpot emails, LinkedIn replies as LinkedIn messages, and interested or not interested marks as notes.",
    "Activities land on the HubSpot contact whose email matches the lemlist lead, as soon as they occur.",
