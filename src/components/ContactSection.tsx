@@ -17,7 +17,7 @@ const ContactSection = () => {
   useEffect(() => setEmail(EMAIL), []);
 
   return (
-    <Section id="contact" eyebrow={t.eyebrow} title={t.title} className="pb-12 md:pb-14">
+    <Section id="contact" title={t.title} className="pb-12 md:pb-14">
       <div className="glass-panel max-w-3xl mx-auto rounded-[32px] px-5 py-7 md:px-10 md:py-9 text-center">
         <p className="flex items-center justify-center gap-3 text-foreground/85 text-lg mb-6">
           <img

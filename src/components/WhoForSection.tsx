@@ -1,15 +1,14 @@
 import { Check, X } from "lucide-react";
-import Reveal from "@/components/Reveal";
 import Section from "@/components/Section";
 import { useDict } from "@/i18n";
 
 const WhoForSection = () => {
   const t = useDict().fit;
   return (
-    <Section id="fit" eyebrow={t.eyebrow} title={t.title} intro={t.intro}>
+    <Section id="fit" title={t.title} intro={t.intro}>
       <div className="grid md:grid-cols-2 gap-6 md:gap-8 max-w-4xl mx-auto">
-        <Reveal className="h-full">
-          <div className="glass glass-hover h-full p-7 md:p-8 rounded-[28px] hover:-translate-y-1">
+        <div className="h-full">
+          <div className="glass h-full p-7 md:p-8 rounded-[28px]">
             <p role="heading" aria-level={3} className="text-xl font-bold font-display mb-6 text-primary">{t.goodTitle}</p>
             <ul className="space-y-4">
               {t.good.map((item) => (
@@ -20,10 +19,10 @@ const WhoForSection = () => {
               ))}
             </ul>
           </div>
-        </Reveal>
+        </div>
 
-        <Reveal className="h-full" delay={0.1}>
-          <div className="glass glass-hover h-full p-7 md:p-8 rounded-[28px] hover:-translate-y-1">
+        <div className="h-full">
+          <div className="glass h-full p-7 md:p-8 rounded-[28px]">
             <p role="heading" aria-level={3} className="text-xl font-bold font-display mb-6 text-muted-foreground">{t.notTitle}</p>
             <ul className="space-y-4">
               {t.not.map((item) => (
@@ -34,7 +33,7 @@ const WhoForSection = () => {
               ))}
             </ul>
           </div>
-        </Reveal>
+        </div>
       </div>
     </Section>
   );

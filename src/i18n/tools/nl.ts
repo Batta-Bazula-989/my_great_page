@@ -9,7 +9,6 @@ const tools: ToolsDict = {
     metaTitle: "Gratis calculators voor leadscoring en support | TascaLab",
     metaDescription:
       "Gratis calculators: bouw en test een leadscore, vergelijk de kosten van AI-supportagents, schat je WhatsApp Business API-rekening en bereken SLA-deadlines.",
-    eyebrow: "Gratis tools",
     title: "Gratis tools voor sales- en supportteams",
     intro: "Snelle calculators op basis van gepubliceerde prijzen en eenvoudig rekenwerk. Gratis, zonder registratie.",
     open: "Open de tool",

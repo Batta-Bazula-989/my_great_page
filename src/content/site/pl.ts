@@ -7,7 +7,6 @@ const pl: SitePages = {
     title: "Roman Zakharenko, specjalista ds. automatyzacji AI",
     description:
       "Roman Zakharenko sam prowadzi TascaLab: buduje i wspiera automatyzację leadów, CRM i obsługi klienta w stałej cenie dla małych zespołów B2B, w ich narzędziach.",
-    eyebrow: "O mnie",
     h1: "O mnie: Roman Zakharenko",
     intro:
       "Jestem Roman Zakharenko, specjalista ds. automatyzacji AI. TascaLab to tylko ja: sam ustalam zakres, buduję i wspieram każdą automatyzację, w stałej cenie uzgodnionej przed rozpoczęciem prac. Najczęściej pracuję z zespołami sprzedaży B2B, e-commerce i operacjami fulfilmentu, łącząc CRM, helpdesk i narzędzia do outreachu, których już używają.",
@@ -112,7 +111,6 @@ const pl: SitePages = {
       title: "Scoring leadów AI i automatyzacja leadów w HubSpot i Attio",
       description:
         "Automatyzacja leadów w stałej cenie dla małych zespołów B2B: AI klasyfikuje i ocenia leady ze strony, formularzy lub lemlist i zapisuje je w HubSpot lub Attio.",
-      eyebrow: "Automatyzacja leadów",
       h1: "Automatyzacja leadów i scoring leadów AI dla HubSpot i Attio",
       intro:
         "Buduję automatyzację leadów, która pobiera leady z jednego źródła, np. od odwiedzających stronę, z formularza lub z odpowiedzi na outreach, zleca AI klasyfikację i ocenę każdego z nich względem Twojego profilu idealnego klienta, a wynik zapisuje w HubSpot lub Attio z powiadomieniem dla Twojego zespołu. Pakiet Lead Capture & Scoring to wdrożenie w stałej cenie ({{price:leadScoring}}, płatność jednorazowa), realizowane w 1–3 tygodnie.",
@@ -193,7 +191,6 @@ const pl: SitePages = {
       title: "Automatyzacja CRM i integracje dla HubSpot i Attio",
       description:
         "Integracja CRM dla małych zespołów B2B w stałej cenie: HubSpot lub Attio z outreachem, telefonią i wzbogacaniem danych; aktywność trafia do właściwego dealu.",
-      eyebrow: "Integracja i automatyzacja CRM",
       h1: "Automatyzacja i integracje CRM w HubSpot i Attio",
       intro:
         "Łączę Twój CRM, HubSpot lub Attio, z narzędziami wokół niego: outreachem, telefonią i wzbogacaniem danych. Odpowiedzi, rozmowy i transkrypcje są automatycznie zapisywane przy właściwych rekordach, z obsługą błędów i powiadomieniami. Pakiet CRM Integration łączy dwa narzędzia za {{price:crmIntegration}}, płatne jednorazowo; większe zlecenia, np. przeniesienie workflowów między platformami automatyzacji, realizuję jako projekt Custom Automation.",
@@ -265,7 +262,6 @@ const pl: SitePages = {
       title: "Automatyzacja obsługi klienta: Zendesk, Freshdesk, Jira",
       description:
         "Automatyzacja obsługi klienta w stałej cenie: chatboty i voiceboty AI, routing zgłoszeń i automatyczne raporty, połączone z Zendesk, Freshdesk lub Jira.",
-      eyebrow: "Automatyzacja obsługi klienta",
       h1: "Automatyzacja obsługi klienta w Zendesk, Freshdesk i Jira",
       intro:
         "Automatyzuję powtarzalną część obsługi klienta: boty czatowe i głosowe, które odpowiadają na częste pytania i telefony, zgłoszenia kierowane, tagowane i priorytetyzowane w chwili, gdy wpływają, oraz raporty wysyłane według harmonogramu – wszystko połączone z Twoim helpdeskiem. Pakiet Support Automation kosztuje {{price:supportAutomation}} (płatność jednorazowa), zależnie od tego, co obejmuje.",

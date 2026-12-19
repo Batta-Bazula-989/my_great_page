@@ -176,7 +176,7 @@ const SlaCalculator = () => {
           {!result && <p className="text-muted-foreground">{t.results.invalid}</p>}
           {result?.kind === "due" && (
             <>
-              <p className="text-sm uppercase tracking-[0.18em] text-primary font-semibold">{t.results.dueAt}</p>
+              <p className="text-sm text-primary font-semibold">{t.results.dueAt}</p>
               <p className="mt-2 font-display text-2xl md:text-3xl font-bold leading-tight">{when(result.due)}</p>
               <p className="mt-4 text-muted-foreground">
                 {t.results.calendarTime}: <span className="text-foreground font-semibold">{duration(result.calendar)}</span>
@@ -185,7 +185,7 @@ const SlaCalculator = () => {
           )}
           {result?.kind === "elapsed" && (
             <>
-              <p className="text-sm uppercase tracking-[0.18em] text-primary font-semibold">{t.results.businessTime}</p>
+              <p className="text-sm text-primary font-semibold">{t.results.businessTime}</p>
               <p className="mt-2 font-display text-3xl md:text-4xl font-bold">{duration(result.business)}</p>
               <p className="mt-4 text-muted-foreground">
                 {t.results.elapsedCalendar}: <span className="text-foreground font-semibold">{duration(result.calendar)}</span>

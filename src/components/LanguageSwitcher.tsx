@@ -89,7 +89,7 @@ export const LanguageList = ({ onPick }: { onPick: () => void }) => {
   const t = useDict();
   return (
     <div>
-      <p className="mb-2 flex items-center gap-1.5 text-xs uppercase tracking-[0.18em] text-muted-foreground">
+      <p className="mb-2 flex items-center gap-1.5 text-sm font-medium text-muted-foreground">
         <Globe className="h-3.5 w-3.5" aria-hidden />
         {t.nav.language}
       </p>

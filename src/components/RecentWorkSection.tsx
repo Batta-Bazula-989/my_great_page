@@ -1,6 +1,5 @@
 import { Link } from "react-router-dom";
 import { MailCheck, Radar, Workflow, ArrowRight, CheckCircle2 } from "lucide-react";
-import Reveal from "@/components/Reveal";
 import Section from "@/components/Section";
 import { useResolveLink } from "@/components/seo/useResolveLink";
 import { RECENT_WORK_GUIDES } from "@/content/site/config";
@@ -14,34 +13,32 @@ const RecentWorkSection = () => {
   const t = useDict().recentWork;
   const resolveLink = useResolveLink(useLocale());
   return (
-    <Section id="recent-work" eyebrow={t.eyebrow} title={t.title}>
+    <Section id="recent-work" title={t.title}>
       <div className="grid gap-6 md:grid-cols-3 max-w-6xl mx-auto">
         {t.cases.map((c, i) => {
           const Icon = icons[i];
           const guide = resolveLink(RECENT_WORK_GUIDES[i]);
           return (
-            <Reveal key={c.title} className="h-full" delay={i * 0.08}>
-              <article className="glass glass-hover h-full rounded-[24px] p-7 flex flex-col hover:-translate-y-1">
-                <div className="glass-chip mb-5 flex h-11 w-11 items-center justify-center rounded-xl">
-                  <Icon className="h-5 w-5 text-primary" aria-hidden />
-                </div>
+            <div key={c.title} className="h-full">
+              <article className="glass h-full rounded-[24px] p-7 flex flex-col">
+                <Icon className="mb-5 h-6 w-6 text-primary" aria-hidden />
                 <h3 className="font-display text-lg font-bold leading-snug">{c.title}</h3>
                 <dl className="mt-4 flex flex-1 flex-col gap-4">
                   <div>
-                    <dt className="text-xs font-semibold uppercase tracking-[0.14em] text-muted-foreground">
+                    <dt className="text-sm font-semibold text-muted-foreground">
                       {t.situationLabel}
                     </dt>
                     <dd className="mt-1 leading-relaxed text-foreground/80">{c.situation}</dd>
                   </div>
                   <div>
-                    <dt className="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-muted-foreground">
+                    <dt className="flex items-center gap-1.5 text-sm font-semibold text-muted-foreground">
                       <ArrowRight className="h-3.5 w-3.5 text-primary" aria-hidden />
                       {t.changeLabel}
                     </dt>
                     <dd className="mt-1 leading-relaxed text-foreground/80">{c.change}</dd>
                   </div>
                   <div className="mt-auto border-t border-border pt-4">
-                    <dt className="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-muted-foreground">
+                    <dt className="flex items-center gap-1.5 text-sm font-semibold text-muted-foreground">
                       <CheckCircle2 className="h-3.5 w-3.5 text-primary" aria-hidden />
                       {t.resultLabel}
                     </dt>
@@ -58,7 +55,7 @@ const RecentWorkSection = () => {
                   </Link>
                 )}
               </article>
-            </Reveal>
+            </div>
           );
         })}
       </div>

@@ -22,7 +22,6 @@ const pl: Dictionary = {
     skipToContent: "Przejdź do treści",
   },
   hero: {
-    eyebrow: "Automatyzacja, która sprawdza się w praktyce",
     titleBefore: "Automatyzacja leadów, CRM i obsługi klienta ",
     titleHighlight: "dla małych zespołów B2B",
     titleAfter: "",
@@ -35,7 +34,6 @@ const pl: Dictionary = {
     integratesWith: "Integruje się z",
   },
   recentWork: {
-    eyebrow: "W praktyce",
     title: "Ostatnie realizacje",
     situationLabel: "Sytuacja",
     changeLabel: "Co się zmieniło",
@@ -47,7 +45,7 @@ const pl: Dictionary = {
         situation: "Zespół sprzedaży B2B ręcznie przenosił odpowiedzi z kampanii outreach do CRM.",
         change:
           "Teraz AI klasyfikuje każdą odpowiedź z Lemlist i zapisuje ją przy właściwym dealu w HubSpot i Attio, z powiadomieniami na Slacku.",
-        result: "Nic już nie umyka.",
+        result: "Odpowiedzi nie są już wpisywane ręcznie.",
       },
       {
         title: "Scoring odwiedzających stronę",
@@ -65,7 +63,6 @@ const pl: Dictionary = {
     ],
   },
   services: {
-    eyebrow: "Co robię",
     title: "Usługi automatyzacji leadów, CRM i obsługi klienta",
     details: "Co obejmuje i ile kosztuje",
     guides: "Poradniki",
@@ -88,7 +85,6 @@ const pl: Dictionary = {
     ],
   },
   process: {
-    eyebrow: "Jak to działa",
     title: "Od pierwszej rozmowy do działającej automatyzacji",
     intro:
       "Po umówieniu Health Check: 30-minutowa rozmowa, a potem pisemny raport z rekomendacjami i stałą ceną – bez zobowiązań.",
@@ -116,7 +112,6 @@ const pl: Dictionary = {
     ],
   },
   fit: {
-    eyebrow: "Czy to dla Ciebie?",
     title: "Dla kogo jest ta automatyzacja",
     intro: "Zazwyczaj małe zespoły B2B z powtarzalną pracą w codziennych narzędziach.",
     goodTitle: "To dla Ciebie",
@@ -134,7 +129,6 @@ const pl: Dictionary = {
     ],
   },
   whyMe: {
-    eyebrow: "Dlaczego warto ze mną współpracować",
     title: "Zbudowane i wspierane przez jedną osobę",
     role: "Specjalista ds. automatyzacji AI",
     more: "Więcej o mnie",
@@ -158,7 +152,6 @@ const pl: Dictionary = {
     ],
   },
   pricing: {
-    eyebrow: "Cennik",
     title: "Pakiety automatyzacji w stałych cenach",
     intro: "Jedna cena, płatna jednorazowo. Bez abonamentu.",
     oneTimeFee: "jednorazowo",
@@ -307,7 +300,6 @@ const pl: Dictionary = {
     },
   },
   data: {
-    eyebrow: "Twoje dane",
     title: "Twoje dane i RODO",
     intro: "Ty decydujesz, gdzie działa Twoja automatyzacja.",
     options: [
@@ -331,7 +323,6 @@ const pl: Dictionary = {
     note: "To opis tego, jak organizowane są projekty. Nie stanowi porady prawnej.",
   },
   reviews: {
-    eyebrow: "Opinie klientów",
     title: "Zweryfikowane opinie na Upwork",
     intro: "Z opłaconych zleceń na Upwork.",
     quoted: "Opinie cytowane dosłownie z mojego profilu na Upwork.",
@@ -339,7 +330,6 @@ const pl: Dictionary = {
     stars: "{rating} na 5 gwiazdek",
   },
   faq: {
-    eyebrow: "FAQ",
     title: "Najczęściej zadawane pytania",
     items: [
       {
@@ -369,7 +359,6 @@ const pl: Dictionary = {
     ],
   },
   contact: {
-    eyebrow: "Porozmawiajmy",
     title: "Zamów bezpłatny Health Check",
     intro: "30-minutowa rozmowa, a potem pisemny raport.",
     cta: "Umów bezpłatny Health Check",
@@ -413,15 +402,15 @@ const pl: Dictionary = {
     about: "Temat: {topic}",
     close: "Zamknij",
     fullName: "Imię i nazwisko",
-    fullNamePlaceholder: "Anna Kowalska",
+    fullNamePlaceholder: "Twoje imię i nazwisko",
     email: "Służbowy e-mail",
-    emailPlaceholder: "anna@firma.pl",
+    emailPlaceholder: "imie@example.com",
     company: "Nazwa firmy",
-    companyPlaceholder: "Przykład sp. z o.o.",
+    companyPlaceholder: "Twoja firma",
     meetingMethod: "Preferowana forma spotkania",
     methodPhone: "Telefon",
     phone: "Numer telefonu",
-    phonePlaceholder: "512 345 678",
+    phonePlaceholder: "Numer bez kierunkowego kraju",
     searchCountry: "Szukaj kraju lub kodu...",
     noCountry: "Nie znaleziono kraju.",
     telegram: "Link lub nazwa użytkownika (Telegram)",

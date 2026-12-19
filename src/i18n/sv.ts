@@ -22,7 +22,6 @@ const sv: Dictionary = {
     skipToContent: "Hoppa till innehållet",
   },
   hero: {
-    eyebrow: "Automatisering som faktiskt håller",
     titleBefore: "Lead-, CRM- och supportautomatisering ",
     titleHighlight: "för små B2B-team",
     titleAfter: "",
@@ -35,7 +34,6 @@ const sv: Dictionary = {
     integratesWith: "Integreras med",
   },
   recentWork: {
-    eyebrow: "I praktiken",
     title: "Senaste projekt",
     situationLabel: "Utgångsläge",
     changeLabel: "Vad som ändrades",
@@ -47,7 +45,7 @@ const sv: Dictionary = {
         situation: "Ett B2B-säljteam förde in svar från sin outreach i sitt CRM för hand.",
         change:
           "AI klassificerar nu varje Lemlist-svar och loggar det på rätt affär i HubSpot och Attio, med aviseringar i Slack.",
-        result: "Inget missas längre.",
+        result: "Svaren loggas inte längre för hand.",
       },
       {
         title: "Scoring av webbplatsbesökare",
@@ -65,7 +63,6 @@ const sv: Dictionary = {
     ],
   },
   services: {
-    eyebrow: "Vad jag gör",
     title: "Tjänster för lead-, CRM- och supportautomatisering",
     details: "Vad som ingår och vad det kostar",
     guides: "Guider",
@@ -88,7 +85,6 @@ const sv: Dictionary = {
     ],
   },
   process: {
-    eyebrow: "Så fungerar det",
     title: "Från första samtalet till en fungerande automatisering",
     intro:
       "När du har bokat din Health Check: ett samtal på 30 minuter, sedan en skriftlig rapport med rekommendationer och ett fast pris – utan förpliktelser.",
@@ -116,7 +112,6 @@ const sv: Dictionary = {
     ],
   },
   fit: {
-    eyebrow: "Passar det dig?",
     title: "Vem den här automatiseringen passar för",
     intro: "Oftast små B2B-team med repetitivt arbete i sina vardagsverktyg.",
     goodTitle: "Passar bra",
@@ -134,7 +129,6 @@ const sv: Dictionary = {
     ],
   },
   whyMe: {
-    eyebrow: "Varför jobba med mig",
     title: "Byggt och supportat av en enda person",
     role: "Specialist på AI-automatisering",
     more: "Mer om mig",
@@ -158,7 +152,6 @@ const sv: Dictionary = {
     ],
   },
   pricing: {
-    eyebrow: "Priser",
     title: "Automatiseringspaket till fast pris",
     intro: "Ett pris, betalas en gång. Inget löpande avtal.",
     oneTimeFee: "engångspris",
@@ -307,7 +300,6 @@ const sv: Dictionary = {
     },
   },
   data: {
-    eyebrow: "Dina data",
     title: "Dina data och GDPR",
     intro: "Du väljer var din automatisering körs.",
     options: [
@@ -331,7 +323,6 @@ const sv: Dictionary = {
     note: "Det här beskriver hur projekten sätts upp. Det är inte juridisk rådgivning.",
   },
   reviews: {
-    eyebrow: "Kundomdömen",
     title: "Verifierade omdömen på Upwork",
     intro: "Från betalda uppdrag på Upwork.",
     quoted: "Omdömen citerade ordagrant från min Upwork-profil.",
@@ -339,7 +330,6 @@ const sv: Dictionary = {
     stars: "{rating} av 5 stjärnor",
   },
   faq: {
-    eyebrow: "FAQ",
     title: "Vanliga frågor",
     items: [
       {
@@ -369,7 +359,6 @@ const sv: Dictionary = {
     ],
   },
   contact: {
-    eyebrow: "Låt oss prata",
     title: "Få en kostnadsfri Health Check",
     intro: "Ett samtal på 30 minuter, sedan en skriftlig rapport.",
     cta: "Boka kostnadsfri Health Check",
@@ -413,15 +402,15 @@ const sv: Dictionary = {
     about: "Ämne: {topic}",
     close: "Stäng",
     fullName: "Fullständigt namn",
-    fullNamePlaceholder: "Anna Andersson",
+    fullNamePlaceholder: "Ditt namn",
     email: "Jobbmejl",
-    emailPlaceholder: "anna@foretaget.se",
+    emailPlaceholder: "namn@example.com",
     company: "Företagsnamn",
-    companyPlaceholder: "Exempel AB",
+    companyPlaceholder: "Ditt företag",
     meetingMethod: "Önskat mötessätt",
     methodPhone: "Telefon",
     phone: "Telefonnummer",
-    phonePlaceholder: "70 123 45 67",
+    phonePlaceholder: "Nummer utan landsnummer",
     searchCountry: "Sök land eller landsnummer...",
     noCountry: "Inget land hittades.",
     telegram: "Telegram-länk eller användarnamn",

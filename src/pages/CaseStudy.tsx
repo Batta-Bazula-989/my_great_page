@@ -74,7 +74,7 @@ const CaseStudy = () => {
                 <dl className="grid gap-x-6 gap-y-4 sm:grid-cols-[8rem_minmax(0,1fr)]">
                   {study.facts.map((fact) => (
                     <div key={fact.label} className="contents">
-                      <dt className="text-xs font-semibold uppercase tracking-[0.14em] text-muted-foreground sm:pt-1">{fact.label}</dt>
+                      <dt className="text-sm font-semibold text-muted-foreground sm:pt-0.5">{fact.label}</dt>
                       <dd className="-mt-3 text-foreground/85 leading-relaxed sm:mt-0">{fact.value}</dd>
                     </div>
                   ))}

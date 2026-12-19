@@ -9,7 +9,6 @@ const en: SitePages = {
     title: "About Roman Zakharenko, AI Automation Specialist | TascaLab",
     description:
       "Roman Zakharenko runs TascaLab alone: he builds and supports fixed-price lead, CRM and support automation for small B2B teams, inside the tools they use.",
-    eyebrow: "About",
     h1: "About Roman Zakharenko",
     intro:
       "I'm Roman Zakharenko, an AI automation specialist. TascaLab is just me: I scope, build and support every automation myself, at a fixed price agreed before work starts. Most of my work is with B2B sales teams, ecommerce and fulfilment operations, connecting the CRM, helpdesk and outreach tools they already use.",
@@ -108,7 +107,6 @@ const en: SitePages = {
       title: "AI Lead Scoring & Lead Automation for HubSpot and Attio",
       description:
         "Fixed-price lead automation for small B2B teams: AI classifies and scores leads from your website, forms or lemlist replies and logs them to HubSpot or Attio.",
-      eyebrow: "Lead automation",
       h1: "Lead automation and AI lead scoring for HubSpot and Attio",
       intro:
         "I build lead automation that takes leads from one source, such as website visitors, a form or outreach replies, has AI classify and score each one against your ideal customer profile, and logs the result to HubSpot or Attio with an alert to your team. The Lead Capture & Scoring package is a fixed-price build ({{price:leadScoring}}, paid once), delivered in 1–3 weeks.",
@@ -189,7 +187,6 @@ const en: SitePages = {
       title: "HubSpot & Attio CRM Automation: Fixed-Price Integrations",
       description:
         "Fixed-price CRM integration for small B2B teams: HubSpot or Attio connected to outreach, calling and enrichment tools, with activity logged to the right deal.",
-      eyebrow: "CRM integration & automation",
       h1: "HubSpot and Attio CRM automation and integrations",
       intro:
         "I connect your CRM, HubSpot or Attio, to the tools around it: outreach, calling and enrichment. Replies, calls and transcripts are logged to the right records automatically, with error handling and alerts. The CRM Integration package connects two tools for {{price:crmIntegration}}, paid once; bigger jobs, such as moving workflows between automation platforms, are scoped as Custom Automation.",
@@ -261,7 +258,6 @@ const en: SitePages = {
       title: "Customer Support Automation for Zendesk, Freshdesk, Jira",
       description:
         "Fixed-price customer support automation: AI chat and voice bots, ticket routing and automated reports, connected to Zendesk, Freshdesk or Jira.",
-      eyebrow: "Support automation",
       h1: "Customer support automation for Zendesk, Freshdesk and Jira",
       intro:
         "I automate the repetitive part of customer support: chat and voice bots that answer common questions and calls, tickets routed, tagged and prioritized the moment they arrive, and reports sent on a schedule, all connected to your helpdesk. The Support Automation package costs {{price:supportAutomation}}, paid once, depending on what it includes.",

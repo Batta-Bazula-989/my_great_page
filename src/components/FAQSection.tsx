@@ -1,5 +1,4 @@
 import { ChevronDown } from "lucide-react";
-import Reveal from "@/components/Reveal";
 import Section from "@/components/Section";
 import { useDict } from "@/i18n";
 
@@ -8,8 +7,8 @@ import { useDict } from "@/i18n";
 const FAQSection = () => {
   const t = useDict().faq;
   return (
-    <Section id="faq" eyebrow={t.eyebrow} title={t.title}>
-      <Reveal className="max-w-2xl mx-auto space-y-3">
+    <Section id="faq" title={t.title}>
+      <div className="max-w-2xl mx-auto space-y-3">
         {t.items.map((faq) => (
           <details key={faq.q} className="group glass glass-hover rounded-2xl px-6">
             <summary className="flex cursor-pointer list-none items-center justify-between gap-4 py-4 text-left font-display font-medium [&::-webkit-details-marker]:hidden">
@@ -19,7 +18,7 @@ const FAQSection = () => {
             <p className="pb-4 text-muted-foreground text-base leading-relaxed text-pretty">{faq.a}</p>
           </details>
         ))}
-      </Reveal>
+      </div>
     </Section>
   );
 };

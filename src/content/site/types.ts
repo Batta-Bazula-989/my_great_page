@@ -17,7 +17,6 @@ interface SitePageBase {
   navLabel: string; // footer menu and breadcrumb (≤ 34 chars)
   title: string; // <title> (≤ 60 chars)
   description: string; // meta description (120–160 chars)
-  eyebrow: string;
   h1: string;
   intro: string; // answer-first summary under the H1
   sections: SiteSection[];

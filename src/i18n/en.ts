@@ -24,7 +24,6 @@ const en = {
     skipToContent: "Skip to content",
   },
   hero: {
-    eyebrow: "Automation that actually holds up",
     titleBefore: "Lead, CRM and support automation ",
     titleHighlight: "for small B2B teams",
     titleAfter: "",
@@ -38,7 +37,6 @@ const en = {
     integratesWith: "Integrates with",
   },
   recentWork: {
-    eyebrow: "In practice",
     title: "Recent work",
     situationLabel: "Situation",
     changeLabel: "What changed",
@@ -50,7 +48,7 @@ const en = {
         situation: "A B2B sales team logged outreach replies to their CRM by hand.",
         change:
           "AI now classifies every Lemlist reply and logs it to the right deal in HubSpot and Attio, with Slack alerts.",
-        result: "Nothing gets missed.",
+        result: "Replies are no longer logged by hand.",
       },
       {
         title: "Website visitor scoring",
@@ -68,7 +66,6 @@ const en = {
     ],
   },
   services: {
-    eyebrow: "What I Do",
     title: "Lead, CRM and support automation services",
     details: "What's included and what it costs",
     guides: "Guides",
@@ -91,10 +88,9 @@ const en = {
     ],
   },
   process: {
-    eyebrow: "How It Works",
     title: "From first call to a working automation",
     intro:
-      "After you book the Health Check: a 30-minute call, then a written report with recommendations and a fixed price — no obligation.",
+      "After you book the Health Check: a 30-minute call, then a written report with recommendations and a fixed price. No obligation.",
     steps: [
       {
         title: "Free Health Check",
@@ -119,7 +115,6 @@ const en = {
     ],
   },
   fit: {
-    eyebrow: "Is This a Fit?",
     title: "Who this automation is for",
     intro: "Usually small B2B teams with repetitive work in their day-to-day tools.",
     goodTitle: "Good Fit",
@@ -137,14 +132,13 @@ const en = {
     ],
   },
   whyMe: {
-    eyebrow: "Why Work With Me",
     title: "Built and supported by one person",
     role: "AI Automation Specialist",
     more: "More about me",
     items: [
       {
         title: "I've done the work by hand",
-        description: "I've worked in support myself — handled tickets and built reports by hand — so I know what slows teams down.",
+        description: "I've worked in support myself. I handled tickets and built reports by hand, so I know what slows teams down.",
       },
       {
         title: "Built to hold up",
@@ -161,7 +155,6 @@ const en = {
     ],
   },
   pricing: {
-    eyebrow: "Pricing",
     title: "Fixed-price automation packages",
     intro: "One price, paid once. No retainer.",
     oneTimeFee: "one-time",
@@ -310,7 +303,6 @@ const en = {
     },
   },
   data: {
-    eyebrow: "Your Data",
     title: "Your data and GDPR",
     intro: "You choose where your automation runs.",
     options: [
@@ -334,7 +326,6 @@ const en = {
     note: "This describes how projects are set up. It is not legal advice.",
   },
   reviews: {
-    eyebrow: "Client Feedback",
     title: "Verified reviews on Upwork",
     intro: "From paid contracts on Upwork.",
     quoted: "Reviews quoted word for word from my Upwork profile.",
@@ -342,20 +333,19 @@ const en = {
     stars: "{rating} out of 5 stars",
   },
   faq: {
-    eyebrow: "FAQ",
     title: "Frequently asked questions",
     items: [
       {
         q: "Do I need to switch my CRM or support tools?",
-        a: "No. I work with whatever you're already using — HubSpot, Attio, Zendesk, Freshdesk, Jira, Slack, internal tools. The goal is to connect and improve what you have, not replace it.",
+        a: "No. I work with whatever you're already using: HubSpot, Attio, Zendesk, Freshdesk, Jira, Slack or internal tools. The goal is to connect and improve what you have, not replace it.",
       },
       {
         q: "What if something breaks after launch?",
-        a: "Every project includes 30 days of post-launch support. If something breaks in that window, I fix it. I build on standard integrations — APIs, webhooks, Make/n8n — not fragile custom hacks that only work in one environment.",
+        a: "Every project includes 30 days of post-launch support. If something breaks in that window, I fix it. I build on standard integrations (APIs, webhooks, Make or n8n), not fragile custom hacks that only work in one environment.",
       },
       {
         q: "Can my team maintain this after you're done?",
-        a: "Yes. I document everything clearly — the logic, the flow, the edge cases. You're not locked in. Ongoing support is available but optional.",
+        a: "Yes. I document everything clearly: the logic, the flow and the edge cases. You're not locked in. Ongoing support is available but optional.",
       },
       {
         q: "Can you integrate a specific tool?",
@@ -367,12 +357,11 @@ const en = {
       },
       {
         q: "How long does a typical project take?",
-        a: "Most setups take 1–3 weeks depending on complexity and how quickly we can align on requirements. I'll give you a realistic timeline upfront — not an optimistic one.",
+        a: "Most setups take 1–3 weeks depending on complexity and how quickly we can align on requirements. I'll give you a realistic timeline upfront, not an optimistic one.",
       },
     ],
   },
   contact: {
-    eyebrow: "Let's Talk",
     title: "Get a free Health Check",
     intro: "A 30-minute call, then a written report.",
     cta: "Book a Free Health Check",
@@ -416,15 +405,15 @@ const en = {
     about: "About: {topic}",
     close: "Close",
     fullName: "Full Name",
-    fullNamePlaceholder: "Jane Smith",
+    fullNamePlaceholder: "Your name",
     email: "Work Email",
-    emailPlaceholder: "jane@company.com",
+    emailPlaceholder: "name@example.com",
     company: "Company Name",
-    companyPlaceholder: "Acme Inc.",
+    companyPlaceholder: "Your company",
     meetingMethod: "Preferred Meeting Method",
     methodPhone: "Phone",
     phone: "Phone Number",
-    phonePlaceholder: "123 456 7890",
+    phonePlaceholder: "Number without country code",
     searchCountry: "Search country or code...",
     noCountry: "No country found.",
     telegram: "Telegram Link or Username",

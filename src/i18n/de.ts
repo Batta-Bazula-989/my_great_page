@@ -22,7 +22,6 @@ const de: Dictionary = {
     skipToContent: "Zum Inhalt springen",
   },
   hero: {
-    eyebrow: "Automatisierung, die im Alltag wirklich hält",
     titleBefore: "Lead-, CRM- und Support-Automatisierung ",
     titleHighlight: "für kleine B2B-Teams",
     titleAfter: "",
@@ -35,7 +34,6 @@ const de: Dictionary = {
     integratesWith: "Integriert mit",
   },
   recentWork: {
-    eyebrow: "In der Praxis",
     title: "Aktuelle Projekte",
     situationLabel: "Ausgangslage",
     changeLabel: "Was sich geändert hat",
@@ -47,7 +45,7 @@ const de: Dictionary = {
         situation: "Ein B2B-Vertriebsteam übertrug Antworten auf Outreach-Kampagnen von Hand ins CRM.",
         change:
           "KI klassifiziert jetzt jede Lemlist-Antwort und ordnet sie dem richtigen Deal in HubSpot und Attio zu, mit Slack-Benachrichtigungen.",
-        result: "Nichts geht mehr unter.",
+        result: "Antworten werden nicht mehr von Hand erfasst.",
       },
       {
         title: "Website-Besucher bewerten",
@@ -65,7 +63,6 @@ const de: Dictionary = {
     ],
   },
   services: {
-    eyebrow: "Leistungen",
     title: "Leistungen rund um Lead-, CRM- und Support-Automatisierung",
     details: "Was enthalten ist und was es kostet",
     guides: "Ratgeber",
@@ -88,7 +85,6 @@ const de: Dictionary = {
     ],
   },
   process: {
-    eyebrow: "So läuft es ab",
     title: "Vom ersten Gespräch zur funktionierenden Automatisierung",
     intro:
       "Nach der Buchung des Health Checks: ein 30-minütiges Gespräch, danach ein schriftlicher Bericht mit Empfehlungen und einem Festpreis – unverbindlich.",
@@ -116,7 +112,6 @@ const de: Dictionary = {
     ],
   },
   fit: {
-    eyebrow: "Passt das zu Ihnen?",
     title: "Für wen sich diese Automatisierung eignet",
     intro: "Meist kleine B2B-Teams mit wiederkehrenden Aufgaben in ihren Alltagstools.",
     goodTitle: "Passt gut",
@@ -134,7 +129,6 @@ const de: Dictionary = {
     ],
   },
   whyMe: {
-    eyebrow: "Warum mit mir arbeiten",
     title: "Von einer Person gebaut und betreut",
     role: "Spezialist für KI-Automatisierung",
     more: "Mehr über mich",
@@ -158,7 +152,6 @@ const de: Dictionary = {
     ],
   },
   pricing: {
-    eyebrow: "Preise",
     title: "Automatisierungspakete zum Festpreis",
     intro: "Ein Preis, einmal bezahlt. Keine laufende Pauschale.",
     oneTimeFee: "einmalig",
@@ -307,7 +300,6 @@ const de: Dictionary = {
     },
   },
   data: {
-    eyebrow: "Ihre Daten",
     title: "Ihre Daten und die DSGVO",
     intro: "Sie entscheiden, wo Ihre Automatisierung läuft.",
     options: [
@@ -331,7 +323,6 @@ const de: Dictionary = {
     note: "Dies beschreibt, wie Projekte aufgesetzt werden. Es ist keine Rechtsberatung.",
   },
   reviews: {
-    eyebrow: "Kundenfeedback",
     title: "Verifizierte Bewertungen auf Upwork",
     intro: "Aus bezahlten Aufträgen auf Upwork.",
     quoted: "Bewertungen wörtlich aus meinem Upwork-Profil zitiert.",
@@ -339,7 +330,6 @@ const de: Dictionary = {
     stars: "{rating} von 5 Sternen",
   },
   faq: {
-    eyebrow: "FAQ",
     title: "Häufig gestellte Fragen",
     items: [
       {
@@ -369,7 +359,6 @@ const de: Dictionary = {
     ],
   },
   contact: {
-    eyebrow: "Sprechen wir",
     title: "Ihr kostenloser Health Check",
     intro: "Ein 30-minütiges Gespräch, danach ein schriftlicher Bericht.",
     cta: "Kostenlosen Health Check buchen",
@@ -413,15 +402,15 @@ const de: Dictionary = {
     about: "Thema: {topic}",
     close: "Schließen",
     fullName: "Vollständiger Name",
-    fullNamePlaceholder: "Erika Mustermann",
+    fullNamePlaceholder: "Ihr Name",
     email: "Geschäftliche E-Mail",
-    emailPlaceholder: "erika@firma.de",
+    emailPlaceholder: "name@example.com",
     company: "Firmenname",
-    companyPlaceholder: "Muster GmbH",
+    companyPlaceholder: "Ihr Unternehmen",
     meetingMethod: "Bevorzugte Gesprächsart",
     methodPhone: "Telefon",
     phone: "Telefonnummer",
-    phonePlaceholder: "170 1234567",
+    phonePlaceholder: "Nummer ohne Ländervorwahl",
     searchCountry: "Land oder Vorwahl suchen...",
     noCountry: "Kein Land gefunden.",
     telegram: "Telegram-Link oder Benutzername",

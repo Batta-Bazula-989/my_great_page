@@ -1,4 +1,3 @@
-import Reveal from "@/components/Reveal";
 import Section from "@/components/Section";
 import { useDict } from "@/i18n";
 
@@ -6,8 +5,8 @@ import { useDict } from "@/i18n";
 const ProcessSection = () => {
   const t = useDict().process;
   return (
-    <Section id="how-it-works" eyebrow={t.eyebrow} title={t.title} intro={t.intro}>
-      <Reveal className="max-w-6xl mx-auto">
+    <Section id="how-it-works" title={t.title} intro={t.intro}>
+      <div className="max-w-6xl mx-auto">
         <ol className="grid gap-x-6 gap-y-9 sm:grid-cols-2 lg:grid-cols-5">
           {t.steps.map((step, i) => (
             <li
@@ -29,7 +28,7 @@ const ProcessSection = () => {
             </li>
           ))}
         </ol>
-      </Reveal>
+      </div>
     </Section>
   );
 };

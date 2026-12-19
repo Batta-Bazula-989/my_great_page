@@ -9,7 +9,6 @@ const tools: ToolsDict = {
     metaTitle: "Calculadoras gratis de lead scoring y soporte | TascaLab",
     metaDescription:
       "Calculadoras gratis: crea y prueba un lead score, compara costes de agentes de IA de soporte, estima facturas de WhatsApp Business API y calcula plazos de SLA.",
-    eyebrow: "Herramientas gratis",
     title: "Herramientas gratis para equipos de ventas y soporte",
     intro: "Calculadoras rápidas basadas en precios publicados y cuentas sencillas. Gratis y sin registro.",
     open: "Abrir herramienta",

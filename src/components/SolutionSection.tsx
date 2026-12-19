@@ -1,6 +1,5 @@
 import { Link } from "react-router-dom";
 import { ArrowRight, Bot, Cable, Filter } from "lucide-react";
-import Reveal from "@/components/Reveal";
 import Section from "@/components/Section";
 import { useResolveLinks } from "@/components/seo/useResolveLink";
 import { SERVICE_CONFIG } from "@/content/site/config";
@@ -18,18 +17,16 @@ const SolutionSection = () => {
   const locale = useLocale();
   const resolveLinks = useResolveLinks(locale);
   return (
-    <Section id="services" eyebrow={t.eyebrow} title={t.title}>
+    <Section id="services" title={t.title}>
       <div className="grid gap-5 md:grid-cols-3 max-w-6xl mx-auto">
         {t.items.map((item, i) => {
           const Icon = icons[i];
           const id = SERVICE_IDS[i];
           const guides = resolveLinks(SERVICE_CONFIG[id].homeGuides);
           return (
-            <Reveal key={item.title} delay={i * 0.06} className="h-full">
-              <article className="glass glass-hover h-full rounded-[24px] p-7 hover:-translate-y-1 flex flex-col">
-                <div className="glass-chip mb-4 flex h-11 w-11 items-center justify-center rounded-xl">
-                  <Icon className="h-5 w-5 text-primary" aria-hidden />
-                </div>
+            <div key={item.title} className="h-full">
+              <article className="glass h-full rounded-[24px] p-7 flex flex-col">
+                <Icon className="mb-4 h-6 w-6 text-primary" aria-hidden />
                 <h3 className="font-display text-xl font-bold">
                   <Link to={sitePagePath(locale, id)} className="hover:text-primary transition-colors">{item.title}</Link>
                 </h3>
@@ -57,7 +54,7 @@ const SolutionSection = () => {
                   <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" aria-hidden />
                 </Link>
               </article>
-            </Reveal>
+            </div>
           );
         })}
       </div>

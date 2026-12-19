@@ -22,7 +22,6 @@ const es: Dictionary = {
     skipToContent: "Saltar al contenido",
   },
   hero: {
-    eyebrow: "Automatización que aguanta de verdad",
     titleBefore: "Automatización de leads, CRM y soporte ",
     titleHighlight: "para pequeños equipos B2B",
     titleAfter: "",
@@ -35,7 +34,6 @@ const es: Dictionary = {
     integratesWith: "Se integra con",
   },
   recentWork: {
-    eyebrow: "En la práctica",
     title: "Trabajos recientes",
     situationLabel: "Situación",
     changeLabel: "Qué cambió",
@@ -47,7 +45,7 @@ const es: Dictionary = {
         situation: "Un equipo de ventas B2B registraba a mano en su CRM las respuestas de outreach.",
         change:
           "Ahora la IA clasifica cada respuesta de Lemlist y la registra en el deal correcto en HubSpot y Attio, con alertas en Slack.",
-        result: "No se escapa nada.",
+        result: "Las respuestas ya no se registran a mano.",
       },
       {
         title: "Scoring de visitantes web",
@@ -65,7 +63,6 @@ const es: Dictionary = {
     ],
   },
   services: {
-    eyebrow: "Qué hago",
     title: "Servicios de automatización de leads, CRM y soporte",
     details: "Qué incluye y cuánto cuesta",
     guides: "Guías",
@@ -88,10 +85,9 @@ const es: Dictionary = {
     ],
   },
   process: {
-    eyebrow: "Cómo funciona",
     title: "De la primera llamada a una automatización que funciona",
     intro:
-      "Después de reservar el Health Check: una llamada de 30 minutos y, después, un informe por escrito con recomendaciones y un precio fijo — sin compromiso.",
+      "Después de reservar el Health Check: una llamada de 30 minutos y, después, un informe por escrito con recomendaciones y un precio fijo. Sin compromiso.",
     steps: [
       {
         title: "Health Check gratuito",
@@ -116,7 +112,6 @@ const es: Dictionary = {
     ],
   },
   fit: {
-    eyebrow: "¿Encajamos?",
     title: "Para quién es esta automatización",
     intro: "Normalmente equipos B2B pequeños con trabajo repetitivo en sus herramientas del día a día.",
     goodTitle: "Encaja bien",
@@ -134,7 +129,6 @@ const es: Dictionary = {
     ],
   },
   whyMe: {
-    eyebrow: "Por qué trabajar conmigo",
     title: "Hecho y mantenido por una sola persona",
     role: "Especialista en automatización con IA",
     more: "Más sobre mí",
@@ -158,7 +152,6 @@ const es: Dictionary = {
     ],
   },
   pricing: {
-    eyebrow: "Precios",
     title: "Paquetes de automatización a precio fijo",
     intro: "Un precio, un solo pago. Sin iguala.",
     oneTimeFee: "pago único",
@@ -307,7 +300,6 @@ const es: Dictionary = {
     },
   },
   data: {
-    eyebrow: "Tus datos",
     title: "Tus datos y el RGPD",
     intro: "Tú eliges dónde funciona tu automatización.",
     options: [
@@ -331,7 +323,6 @@ const es: Dictionary = {
     note: "Esto describe cómo se configuran los proyectos. No es asesoramiento jurídico.",
   },
   reviews: {
-    eyebrow: "Opiniones de clientes",
     title: "Reseñas verificadas en Upwork",
     intro: "De contratos pagados en Upwork.",
     quoted: "Reseñas citadas palabra por palabra de mi perfil de Upwork.",
@@ -339,7 +330,6 @@ const es: Dictionary = {
     stars: "{rating} de 5 estrellas",
   },
   faq: {
-    eyebrow: "FAQ",
     title: "Preguntas frecuentes",
     items: [
       {
@@ -369,7 +359,6 @@ const es: Dictionary = {
     ],
   },
   contact: {
-    eyebrow: "Hablemos",
     title: "Pide un Health Check gratuito",
     intro: "Una llamada de 30 minutos y, después, un informe por escrito.",
     cta: "Reserva un Health Check gratuito",
@@ -413,15 +402,15 @@ const es: Dictionary = {
     about: "Asunto: {topic}",
     close: "Cerrar",
     fullName: "Nombre completo",
-    fullNamePlaceholder: "María García",
+    fullNamePlaceholder: "Tu nombre",
     email: "Correo profesional",
-    emailPlaceholder: "maria@empresa.es",
+    emailPlaceholder: "nombre@example.com",
     company: "Nombre de la empresa",
-    companyPlaceholder: "Empresa S.L.",
+    companyPlaceholder: "Tu empresa",
     meetingMethod: "Forma de reunión preferida",
     methodPhone: "Teléfono",
     phone: "Número de teléfono",
-    phonePlaceholder: "612 345 678",
+    phonePlaceholder: "Número sin prefijo de país",
     searchCountry: "Busca un país o prefijo...",
     noCountry: "No se ha encontrado ningún país.",
     telegram: "Enlace o usuario de Telegram",

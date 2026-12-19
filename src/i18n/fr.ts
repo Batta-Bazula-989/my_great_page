@@ -22,7 +22,6 @@ const fr: Dictionary = {
     skipToContent: "Aller au contenu",
   },
   hero: {
-    eyebrow: "Une automatisation qui tient vraiment la route",
     titleBefore: "Automatisation des leads, du CRM et du support ",
     titleHighlight: "pour les petites équipes B2B",
     titleAfter: "",
@@ -35,7 +34,6 @@ const fr: Dictionary = {
     integratesWith: "S'intègre avec",
   },
   recentWork: {
-    eyebrow: "En pratique",
     title: "Travaux récents",
     situationLabel: "Situation",
     changeLabel: "Ce qui a changé",
@@ -47,7 +45,7 @@ const fr: Dictionary = {
         situation: "Une équipe commerciale B2B enregistrait à la main les réponses de prospection dans son CRM.",
         change:
           "L'IA classe désormais chaque réponse Lemlist et l'enregistre dans la bonne affaire dans HubSpot et Attio, avec des alertes Slack.",
-        result: "Plus rien ne passe à la trappe.",
+        result: "Les réponses ne sont plus saisies à la main.",
       },
       {
         title: "Scoring des visiteurs du site",
@@ -65,7 +63,6 @@ const fr: Dictionary = {
     ],
   },
   services: {
-    eyebrow: "Ce que je fais",
     title: "Services d'automatisation des leads, du CRM et du support",
     details: "Ce qui est inclus et ce que ça coûte",
     guides: "Guides",
@@ -88,10 +85,9 @@ const fr: Dictionary = {
     ],
   },
   process: {
-    eyebrow: "Comment ça marche",
     title: "Du premier appel à une automatisation qui fonctionne",
     intro:
-      "Après la réservation du Health Check : un appel de 30 minutes, puis un rapport écrit avec des recommandations et un prix fixe — sans engagement.",
+      "Après la réservation du Health Check : un appel de 30 minutes, puis un rapport écrit avec des recommandations et un prix fixe. Sans engagement.",
     steps: [
       {
         title: "Health Check gratuit",
@@ -116,7 +112,6 @@ const fr: Dictionary = {
     ],
   },
   fit: {
-    eyebrow: "Est-ce pour vous ?",
     title: "À qui s'adresse cette automatisation",
     intro: "Le plus souvent de petites équipes B2B avec des tâches répétitives dans leurs outils du quotidien.",
     goodTitle: "C'est pour vous",
@@ -134,7 +129,6 @@ const fr: Dictionary = {
     ],
   },
   whyMe: {
-    eyebrow: "Pourquoi travailler avec moi",
     title: "Conçu et suivi par une seule personne",
     role: "Spécialiste de l'automatisation IA",
     more: "En savoir plus sur moi",
@@ -158,7 +152,6 @@ const fr: Dictionary = {
     ],
   },
   pricing: {
-    eyebrow: "Tarifs",
     title: "Forfaits d'automatisation à prix fixe",
     intro: "Un prix, payé une seule fois. Sans abonnement.",
     oneTimeFee: "paiement unique",
@@ -307,7 +300,6 @@ const fr: Dictionary = {
     },
   },
   data: {
-    eyebrow: "Vos données",
     title: "Vos données et le RGPD",
     intro: "Vous choisissez où tourne votre automatisation.",
     options: [
@@ -331,7 +323,6 @@ const fr: Dictionary = {
     note: "Cette section décrit la manière dont les projets sont organisés. Elle ne constitue pas un conseil juridique.",
   },
   reviews: {
-    eyebrow: "Avis clients",
     title: "Avis vérifiés sur Upwork",
     intro: "Issus de contrats payés sur Upwork.",
     quoted: "Avis cités mot pour mot depuis mon profil Upwork.",
@@ -339,16 +330,15 @@ const fr: Dictionary = {
     stars: "{rating} sur 5 étoiles",
   },
   faq: {
-    eyebrow: "FAQ",
     title: "Questions fréquentes",
     items: [
       {
         q: "Dois-je changer de CRM ou d'outils de support ?",
-        a: "Non. Je travaille avec ce que vous utilisez déjà — HubSpot, Attio, Zendesk, Freshdesk, Jira, Slack, outils internes. L'objectif est de connecter et d'améliorer ce que vous avez, pas de le remplacer.",
+        a: "Non. Je travaille avec ce que vous utilisez déjà : HubSpot, Attio, Zendesk, Freshdesk, Jira, Slack ou des outils internes. L'objectif est de connecter et d'améliorer ce que vous avez, pas de le remplacer.",
       },
       {
         q: "Et si quelque chose tombe en panne après le lancement ?",
-        a: "Chaque projet comprend 30 jours de support après le lancement. Si quelque chose casse pendant cette période, je le répare. Je m'appuie sur des intégrations standard — API, webhooks, Make/n8n — et non sur des bricolages fragiles qui ne fonctionnent que dans un seul environnement.",
+        a: "Chaque projet comprend 30 jours de support après le lancement. Si quelque chose casse pendant cette période, je le répare. Je m'appuie sur des intégrations standard (API, webhooks, Make ou n8n), et non sur des bricolages fragiles qui ne fonctionnent que dans un seul environnement.",
       },
       {
         q: "Mon équipe pourra-t-elle maintenir le système une fois le projet terminé ?",
@@ -369,7 +359,6 @@ const fr: Dictionary = {
     ],
   },
   contact: {
-    eyebrow: "Parlons-en",
     title: "Obtenez un Health Check gratuit",
     intro: "Un appel de 30 minutes, puis un rapport écrit.",
     cta: "Réserver un Health Check gratuit",
@@ -414,15 +403,15 @@ const fr: Dictionary = {
     about: "Objet : {topic}",
     close: "Fermer",
     fullName: "Nom complet",
-    fullNamePlaceholder: "Marie Dupont",
+    fullNamePlaceholder: "Votre nom",
     email: "E-mail professionnel",
-    emailPlaceholder: "marie@entreprise.fr",
+    emailPlaceholder: "nom@example.com",
     company: "Nom de l'entreprise",
-    companyPlaceholder: "Dupont SAS",
+    companyPlaceholder: "Votre entreprise",
     meetingMethod: "Mode de rendez-vous préféré",
     methodPhone: "Téléphone",
     phone: "Numéro de téléphone",
-    phonePlaceholder: "06 12 34 56 78",
+    phonePlaceholder: "Numéro sans indicatif pays",
     searchCountry: "Rechercher un pays ou un indicatif...",
     noCountry: "Aucun pays trouvé.",
     telegram: "Lien ou nom d'utilisateur Telegram",

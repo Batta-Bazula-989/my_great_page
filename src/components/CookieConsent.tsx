@@ -68,13 +68,13 @@ const CookieConsent = () => {
           </a>
         </p>
         <div className="flex shrink-0 gap-2">
-          <Button variant="outline" size="sm" className="h-10 flex-1 rounded-full px-5 sm:flex-none" onClick={() => decide(false)}>
+          <Button variant="outline" size="sm" className="h-11 flex-1 rounded-full px-5 sm:flex-none" onClick={() => decide(false)}>
             {t.decline}
           </Button>
           <Button
             variant="hero"
             size="sm"
-            className="h-10 flex-1 rounded-full px-5 hover:scale-100 sm:flex-none"
+            className="h-11 flex-1 rounded-full px-5 hover:scale-100 sm:flex-none"
             onClick={() => decide(true)}
           >
             {t.accept}

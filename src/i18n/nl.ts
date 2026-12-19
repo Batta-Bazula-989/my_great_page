@@ -22,7 +22,6 @@ const nl: Dictionary = {
     skipToContent: "Ga naar de inhoud",
   },
   hero: {
-    eyebrow: "Automatisering die echt standhoudt",
     titleBefore: "Lead-, CRM- en supportautomatisering ",
     titleHighlight: "voor kleine B2B-teams",
     titleAfter: "",
@@ -35,7 +34,6 @@ const nl: Dictionary = {
     integratesWith: "Integreert met",
   },
   recentWork: {
-    eyebrow: "In de praktijk",
     title: "Recent werk",
     situationLabel: "Situatie",
     changeLabel: "Wat er veranderde",
@@ -47,7 +45,7 @@ const nl: Dictionary = {
         situation: "Een B2B-salesteam zette reacties op outreach met de hand in hun CRM.",
         change:
           "AI classificeert nu elke Lemlist-reactie en logt die bij de juiste deal in HubSpot en Attio, met meldingen in Slack.",
-        result: "Er wordt niets meer gemist.",
+        result: "Reacties worden niet meer met de hand gelogd.",
       },
       {
         title: "Websitebezoekers scoren",
@@ -65,7 +63,6 @@ const nl: Dictionary = {
     ],
   },
   services: {
-    eyebrow: "Wat ik doe",
     title: "Diensten voor lead-, CRM- en supportautomatisering",
     details: "Wat erbij zit en wat het kost",
     guides: "Gidsen",
@@ -88,10 +85,9 @@ const nl: Dictionary = {
     ],
   },
   process: {
-    eyebrow: "Zo werkt het",
     title: "Van eerste gesprek tot werkende automatisering",
     intro:
-      "Nadat je de Health Check hebt geboekt: een gesprek van 30 minuten, daarna een schriftelijk rapport met aanbevelingen en een vaste prijs — geheel vrijblijvend.",
+      "Nadat je de Health Check hebt geboekt: een gesprek van 30 minuten, daarna een schriftelijk rapport met aanbevelingen en een vaste prijs. Geheel vrijblijvend.",
     steps: [
       {
         title: "Gratis Health Check",
@@ -116,7 +112,6 @@ const nl: Dictionary = {
     ],
   },
   fit: {
-    eyebrow: "Is dit een match?",
     title: "Voor wie deze automatisering is",
     intro: "Meestal kleine B2B-teams met repetitief werk in hun dagelijkse tools.",
     goodTitle: "Goede match",
@@ -134,7 +129,6 @@ const nl: Dictionary = {
     ],
   },
   whyMe: {
-    eyebrow: "Waarom met mij werken",
     title: "Gebouwd en ondersteund door één persoon",
     role: "Specialist in AI-automatisering",
     more: "Meer over mij",
@@ -158,7 +152,6 @@ const nl: Dictionary = {
     ],
   },
   pricing: {
-    eyebrow: "Prijzen",
     title: "Automatiseringspakketten tegen vaste prijs",
     intro: "Eén prijs, één keer betaald. Geen abonnement.",
     oneTimeFee: "eenmalig",
@@ -307,7 +300,6 @@ const nl: Dictionary = {
     },
   },
   data: {
-    eyebrow: "Je gegevens",
     title: "Je gegevens en de AVG",
     intro: "Jij kiest waar je automatisering draait.",
     options: [
@@ -331,7 +323,6 @@ const nl: Dictionary = {
     note: "Dit beschrijft hoe projecten worden opgezet. Het is geen juridisch advies.",
   },
   reviews: {
-    eyebrow: "Feedback van klanten",
     title: "Geverifieerde reviews op Upwork",
     intro: "Van betaalde opdrachten op Upwork.",
     quoted: "Beoordelingen woordelijk overgenomen van mijn Upwork-profiel.",
@@ -339,7 +330,6 @@ const nl: Dictionary = {
     stars: "{rating} van 5 sterren",
   },
   faq: {
-    eyebrow: "FAQ",
     title: "Veelgestelde vragen",
     items: [
       {
@@ -369,7 +359,6 @@ const nl: Dictionary = {
     ],
   },
   contact: {
-    eyebrow: "Laten we praten",
     title: "Vraag een gratis Health Check aan",
     intro: "Een gesprek van 30 minuten, daarna een schriftelijk rapport.",
     cta: "Plan een gratis Health Check",
@@ -413,15 +402,15 @@ const nl: Dictionary = {
     about: "Onderwerp: {topic}",
     close: "Sluiten",
     fullName: "Volledige naam",
-    fullNamePlaceholder: "Sanne de Vries",
+    fullNamePlaceholder: "Je naam",
     email: "Zakelijk e-mailadres",
-    emailPlaceholder: "sanne@bedrijf.nl",
+    emailPlaceholder: "naam@example.com",
     company: "Bedrijfsnaam",
-    companyPlaceholder: "Voorbeeld B.V.",
+    companyPlaceholder: "Je bedrijf",
     meetingMethod: "Voorkeur voor gesprek via",
     methodPhone: "Telefoon",
     phone: "Telefoonnummer",
-    phonePlaceholder: "6 12345678",
+    phonePlaceholder: "Nummer zonder landcode",
     searchCountry: "Zoek land of landcode...",
     noCountry: "Geen land gevonden.",
     telegram: "Telegram-link of gebruikersnaam",

@@ -68,7 +68,6 @@ const ServicePage = () => {
 
           <div className="max-w-5xl mx-auto">
             <header className="glass-panel rounded-[32px] p-6 md:p-10">
-              <span className="section-eyebrow">{content.eyebrow}</span>
               <h1 className="text-3xl md:text-5xl font-bold font-display leading-tight tracking-tight">{content.h1}</h1>
               <p className={`${MEASURE} mt-6 text-lg text-foreground/85 leading-relaxed text-pretty`}>{content.intro}</p>
               <div className="mt-8 flex flex-col items-start gap-x-6 gap-y-3 sm:flex-row sm:flex-wrap sm:items-center">
@@ -130,15 +129,15 @@ const ServicePage = () => {
                           <h3 className="font-display text-lg font-bold leading-snug">{c.title}</h3>
                           <dl className="mt-3 space-y-3 leading-relaxed">
                             <div>
-                              <dt className="text-xs font-semibold uppercase tracking-[0.14em] text-muted-foreground">{t.recentWork.situationLabel}</dt>
+                              <dt className="text-sm font-semibold text-muted-foreground">{t.recentWork.situationLabel}</dt>
                               <dd className="mt-1 text-foreground/80">{c.situation}</dd>
                             </div>
                             <div>
-                              <dt className="text-xs font-semibold uppercase tracking-[0.14em] text-muted-foreground">{t.recentWork.changeLabel}</dt>
+                              <dt className="text-sm font-semibold text-muted-foreground">{t.recentWork.changeLabel}</dt>
                               <dd className="mt-1 text-foreground/80">{c.change}</dd>
                             </div>
                             <div>
-                              <dt className="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-muted-foreground">
+                              <dt className="flex items-center gap-1.5 text-sm font-semibold text-muted-foreground">
                                 <CheckCircle2 className="h-3.5 w-3.5 text-primary" aria-hidden />
                                 {t.recentWork.resultLabel}
                               </dt>

@@ -43,7 +43,6 @@ const CaseStudies = () => {
                     to={caseStudyPath(study.slug)}
                     className="group glass glass-hover h-full rounded-[24px] p-7 flex flex-col hover:-translate-y-1"
                   >
-                    <span className="section-eyebrow">{CASE_STUDY_INDEX.eyebrow}</span>
                     <h2 className="font-display text-xl font-bold leading-snug transition-colors group-hover:text-primary">{study.h1}</h2>
                     <p className="mt-3 flex-1 leading-relaxed text-foreground/80">{study.description}</p>
                     <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-primary">

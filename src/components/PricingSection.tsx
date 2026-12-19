@@ -3,7 +3,6 @@ import { Link } from "react-router-dom";
 import { Check, CalendarClock, ChevronDown, Receipt, Stethoscope } from "lucide-react";
 import PackageCard, { RunningCosts } from "@/components/PackageCard";
 import BookingButton from "@/components/BookingButton";
-import Reveal from "@/components/Reveal";
 import Section from "@/components/Section";
 import { useDict, useLocale } from "@/i18n";
 import en from "@/i18n/en";
@@ -38,14 +37,9 @@ const PricingSection = () => {
 
 
   return (
-    <Section id="pricing" eyebrow={t.eyebrow} title={t.title} intro={t.intro} className="overflow-hidden">
-      {/* Soft gradient shapes at the outer corners, never behind paragraphs */}
-      <div className="bloom bloom-cyan -left-56 top-24 hidden h-[26rem] w-[26rem] lg:block" aria-hidden />
-      <div className="bloom bloom-violet -right-56 bottom-24 hidden h-[26rem] w-[26rem] lg:block" aria-hidden />
-      <Reveal className="glass-panel max-w-6xl mx-auto mb-10 rounded-[28px] p-6 md:p-8 flex flex-col md:flex-row md:items-center gap-6">
-        <div className="glass-chip w-14 h-14 rounded-2xl flex items-center justify-center shrink-0">
-          <Stethoscope className="w-7 h-7 text-primary" aria-hidden />
-        </div>
+    <Section id="pricing" title={t.title} intro={t.intro}>
+      <div className="glass-panel max-w-6xl mx-auto mb-10 rounded-[28px] p-6 md:p-8 flex flex-col md:flex-row md:items-center gap-6">
+        <Stethoscope className="w-8 h-8 shrink-0 text-primary" aria-hidden />
         <div className="flex-1">
           <p role="heading" aria-level={3} className="font-display text-xl md:text-2xl font-bold">{t.healthCheck.title}</p>
           <p className="text-foreground/80 mt-2 leading-relaxed max-w-[60ch] text-pretty">{t.healthCheck.text}</p>
@@ -62,7 +56,7 @@ const PricingSection = () => {
             {t.healthCheck.cta}
           </BookingButton>
         </div>
-      </Reveal>
+      </div>
 
       <div className="max-w-6xl mx-auto mb-8 flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
         <button
@@ -98,10 +92,10 @@ const PricingSection = () => {
               <span className="h-px flex-1 bg-border" aria-hidden />
             </div>
             <div className={cn("grid flex-1 grid-cols-1 auto-rows-fr gap-6", group.cols)}>
-              {group.ids.map((id, i) => (
-                <Reveal key={id} delay={i * 0.06} className="h-full">
+              {group.ids.map((id) => (
+                <div key={id} className="h-full">
                   <PackageCard id={id} showRunning={showRunning} featured={id === FEATURED} />
-                </Reveal>
+                </div>
               ))}
             </div>
           </div>
@@ -112,8 +106,8 @@ const PricingSection = () => {
         const index = planIndex(CUSTOM);
         const plan = t.plans[index];
         return (
-          <Reveal className="max-w-6xl mx-auto mt-8">
-            <article className="glass glass-hover flex flex-col gap-6 rounded-[28px] p-7 md:flex-row md:items-center md:p-8">
+          <div className="max-w-6xl mx-auto mt-8">
+            <article className="glass flex flex-col gap-6 rounded-[28px] p-7 md:flex-row md:items-center md:p-8">
               <div className="flex-1">
                 <p role="heading" aria-level={3} className="font-bold font-display text-foreground text-xl">{plan.name}</p>
                 <p className="text-muted-foreground mt-2 leading-relaxed text-pretty">{plan.description}</p>
@@ -148,7 +142,7 @@ const PricingSection = () => {
                 </BookingButton>
               </div>
             </article>
-          </Reveal>
+          </div>
         );
       })()}
 

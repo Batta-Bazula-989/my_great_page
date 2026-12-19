@@ -9,7 +9,6 @@ const tools: ToolsDict = {
     metaTitle: "Kostenlose Rechner für Lead-Scoring & Support | TascaLab",
     metaDescription:
       "Kostenlose Rechner: Lead-Score bauen und testen, KI-Support-Agenten-Kosten vergleichen, Rechnungen der WhatsApp Business API schätzen, SLA-Fristen berechnen.",
-    eyebrow: "Kostenlose Tools",
     title: "Kostenlose Tools für Vertriebs- und Support-Teams",
     intro: "Schnelle Rechner auf Basis veröffentlichter Preise und einfacher Mathematik. Kostenlos, ohne Anmeldung.",
     open: "Tool öffnen",

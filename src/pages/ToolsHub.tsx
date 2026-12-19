@@ -17,7 +17,6 @@ const ToolsHub = () => {
       <main id="main" tabIndex={-1} className="outline-none pt-28 pb-16">
         <div className="container px-4">
           <header className="max-w-3xl mx-auto text-center mb-12">
-            <span className="section-eyebrow">{t.hub.eyebrow}</span>
             <h1 className="section-title">{t.hub.title}</h1>
             <p className="text-muted-foreground text-lg mt-4">{t.hub.intro}</p>
           </header>
@@ -27,9 +26,7 @@ const ToolsHub = () => {
               const Icon = TOOL_ICONS[id];
               return (
                 <Link key={id} to={toolPath(locale, id)} className="glass glass-hover rounded-[24px] p-6 flex flex-col group">
-                  <span className="glass-chip w-12 h-12 rounded-xl flex items-center justify-center mb-5">
-                    <Icon className="w-6 h-6 text-primary" aria-hidden />
-                  </span>
+                  <Icon className="mb-5 w-7 h-7 text-primary" aria-hidden />
                   <h2 className="font-display text-xl font-bold">{t[id].h1}</h2>
                   <p className="mt-2 text-muted-foreground leading-relaxed flex-1">{t[id].short}</p>
                   <span className="mt-5 inline-flex items-center gap-1.5 font-semibold text-primary">

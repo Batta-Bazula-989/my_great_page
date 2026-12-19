@@ -17,7 +17,7 @@ const Meta = ({ page, className }: { page: PageSummary; className?: string }) =>
   const locale = useLocale();
   const t = useDict();
   return (
-    <div className={cn("flex flex-wrap items-center gap-x-3 gap-y-2 text-xs uppercase tracking-[0.12em]", className)}>
+    <div className={cn("flex flex-wrap items-center gap-x-3 gap-y-2 text-sm", className)}>
       <span className="rounded-md bg-primary/10 px-2.5 py-1 font-semibold text-primary">{t.categories[page.category].label}</span>
       <span className="text-muted-foreground">
         <time dateTime={page.updated}>{formatDate(page.updated, localeInfo(locale).dateLocale)}</time>
@@ -72,7 +72,7 @@ const Blog = () => {
                 aria-pressed={filter === id}
                 onClick={() => choose(id)}
                 className={cn(
-                  "min-h-11 shrink-0 whitespace-nowrap rounded-lg border px-4 text-xs font-semibold uppercase tracking-[0.14em] transition-colors",
+                  "min-h-11 shrink-0 whitespace-nowrap rounded-lg border px-4 text-sm font-semibold transition-colors",
                   filter === id
                     ? "border-primary bg-primary text-primary-foreground"
                     : "border-border text-foreground/80 hover:border-primary/60 hover:text-foreground",
@@ -97,7 +97,7 @@ const Blog = () => {
                 </div>
               </div>
               <div className="hidden rounded-2xl border border-border bg-secondary/50 p-6 lg:block">
-                <p className="text-xs font-semibold uppercase tracking-[0.14em] text-muted-foreground">{t.seo.atAGlance}</p>
+                <p className="text-sm font-semibold text-muted-foreground">{t.seo.atAGlance}</p>
                 <ul className="mt-4 space-y-3">
                   {featured.keyFacts.slice(0, 3).map((fact) => (
                     <li key={fact} className="flex gap-3 text-sm text-foreground/85 leading-relaxed">

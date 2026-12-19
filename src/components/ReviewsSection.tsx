@@ -1,5 +1,4 @@
 import { Star, ArrowUpRight } from "lucide-react";
-import Reveal from "@/components/Reveal";
 import Section from "@/components/Section";
 import { UPWORK_PROFILE_URL } from "@/lib/links";
 import { UPWORK_REVIEWS } from "@/content/reviews";
@@ -13,10 +12,10 @@ const ReviewsSection = () => {
   const date = (iso: string) =>
     new Date(`${iso}T00:00:00Z`).toLocaleDateString(dateLocale, { year: "numeric", month: "short", day: "numeric", timeZone: "UTC" });
   return (
-    <Section id="reviews" eyebrow={t.eyebrow} title={t.title} intro={t.intro}>
+    <Section id="reviews" title={t.title} intro={t.intro}>
       <div className="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
-        {UPWORK_REVIEWS.map((review, i) => (
-          <Reveal key={review.date} className="h-full" delay={i * 0.1}>
+        {UPWORK_REVIEWS.map((review) => (
+          <div key={review.date} className="h-full">
             <figure className="glass h-full rounded-[28px] p-7 md:p-8 flex flex-col">
               <div className="flex items-center gap-3 mb-5">
                 <div
@@ -53,7 +52,7 @@ const ReviewsSection = () => {
                 </a>
               </figcaption>
             </figure>
-          </Reveal>
+          </div>
         ))}
       </div>
 

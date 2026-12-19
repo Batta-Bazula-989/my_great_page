@@ -9,7 +9,6 @@ const tools: ToolsDict = {
     metaTitle: "Gratis kalkylatorer för leadscoring och support | TascaLab",
     metaDescription:
       "Gratis kalkylatorer: bygg och testa en leadpoäng, jämför vad AI-supportagenter kostar, uppskatta WhatsApp Business API-fakturan och se när SLA-mål förfaller.",
-    eyebrow: "Gratis verktyg",
     title: "Gratis verktyg för sälj- och supportteam",
     intro: "Snabba kalkylatorer som bygger på publicerade priser och enkel matematik. Gratis och utan registrering.",
     open: "Öppna verktyget",

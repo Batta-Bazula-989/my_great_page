@@ -46,7 +46,7 @@ const PackageCard = ({
   return (
     <article
       className={cn(
-        "glass glass-hover h-full rounded-[28px] p-7 flex flex-col hover:-translate-y-1.5",
+        "glass h-full rounded-[28px] p-7 flex flex-col",
         featured && "gradient-border",
       )}
     >

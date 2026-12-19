@@ -7,7 +7,6 @@ const nl: SitePages = {
     title: "Over Roman Zakharenko, specialist in AI-automatisering",
     description:
       "Roman Zakharenko runt TascaLab solo: hij bouwt en ondersteunt lead-, CRM- en supportautomatisering tegen vaste prijs voor kleine B2B-teams, in hun eigen tools.",
-    eyebrow: "Over mij",
     h1: "Over Roman Zakharenko",
     intro:
       "Ik ben Roman Zakharenko, specialist in AI-automatisering. TascaLab bestaat alleen uit mij: elke automatisering baken ik af, bouw ik en ondersteun ik zelf, tegen een vaste prijs die we afspreken voordat het werk begint. Het meeste werk doe ik voor B2B-salesteams, e-commerce en fulfilmentoperaties, waarbij ik het CRM, de helpdesk en de outreachtools koppel die ze al gebruiken.",
@@ -106,7 +105,6 @@ const nl: SitePages = {
       title: "AI-leadscoring en leadautomatisering voor HubSpot en Attio",
       description:
         "Leadautomatisering tegen vaste prijs voor kleine B2B-teams: AI classificeert en scoort leads van je site, formulieren of lemlist en zet ze in HubSpot of Attio.",
-      eyebrow: "Leadautomatisering",
       h1: "Leadautomatisering en AI-leadscoring voor HubSpot en Attio",
       intro:
         "Ik bouw leadautomatisering die leads uit één bron haalt, zoals websitebezoekers, een formulier of outreach-reacties, elke lead door AI laat classificeren en scoren op je ideale klantprofiel, en het resultaat vastlegt in HubSpot of Attio met een melding aan je team. Het pakket Lead Capture & Scoring is een bouw tegen een vaste prijs ({{price:leadScoring}}, eenmalig), opgeleverd in 1–3 weken.",
@@ -187,7 +185,6 @@ const nl: SitePages = {
       title: "CRM-automatisering en -integraties voor HubSpot en Attio",
       description:
         "CRM-integratie voor kleine B2B-teams, vaste prijs: HubSpot of Attio gekoppeld aan outreach-, bel- en verrijkingstools, activiteit vastgelegd bij de juiste deal.",
-      eyebrow: "CRM-integratie & -automatisering",
       h1: "HubSpot en Attio: CRM-automatisering en integraties",
       intro:
         "Ik koppel je CRM, HubSpot of Attio, aan de tools eromheen: outreach, bellen en verrijking. Reacties, gesprekken en transcripties worden automatisch vastgelegd bij de juiste records, met foutafhandeling en meldingen. Het pakket CRM Integration koppelt twee tools voor {{price:crmIntegration}}, eenmalig; grotere klussen, zoals workflows verhuizen tussen automatiseringsplatforms, worden afgebakend als Custom Automation.",
@@ -259,7 +256,6 @@ const nl: SitePages = {
       title: "Klantenservice-automatisering voor Zendesk, Freshdesk, Jira",
       description:
         "Klantenservice-automatisering tegen vaste prijs: AI-chat- en voicebots, ticketroutering en geautomatiseerde rapporten, gekoppeld aan Zendesk, Freshdesk of Jira.",
-      eyebrow: "Supportautomatisering",
       h1: "Klantenservice-automatisering voor Zendesk, Freshdesk en Jira",
       intro:
         "Ik automatiseer het repetitieve deel van je klantenservice: chat- en voicebots die veelgestelde vragen beantwoorden en gesprekken aannemen, tickets die direct bij binnenkomst worden gerouteerd, getagd en geprioriteerd, en rapporten die volgens schema worden verstuurd, allemaal gekoppeld aan je helpdesk. Het pakket Support Automation kost {{price:supportAutomation}}, eenmalig te betalen, afhankelijk van wat erin zit.",

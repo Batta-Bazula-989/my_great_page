@@ -1,4 +1,3 @@
-import type { CSSProperties } from "react";
 import { Calendar, Star, ArrowUpRight, ShieldCheck, Clock, Plug } from "lucide-react";
 import BookingButton from "@/components/BookingButton";
 import { UPWORK_PROFILE_URL } from "@/lib/links";
@@ -8,9 +7,6 @@ import { format, useDict, useLocale } from "@/i18n";
 
 const highlightIcons = [Plug, Clock, ShieldCheck];
 
-// Staggered CSS entrance (see .animate-rise): the pre-rendered hero is visible before any JavaScript runs.
-const rise = (step: number) => ({ "--rise-delay": `${step * 80}ms` }) as CSSProperties;
-
 const HeroSection = () => {
   const t = useDict().hero;
   const locale = useLocale();
@@ -18,23 +14,11 @@ const HeroSection = () => {
   const lowestPrice = formatMoney(locale, Math.min(...PACKAGES.map((p) => p.prices[CURRENCY[locale]])));
 
   return (
-    <header id="hero" className="relative isolate min-h-[92svh] flex items-center justify-center overflow-hidden pt-28 pb-16">
-      {/* Soft gradient shapes at the outer corners, never behind paragraphs */}
-      <div className="bloom bloom-violet -top-40 -left-48 hidden h-[30rem] w-[30rem] lg:block" aria-hidden />
-      <div className="bloom bloom-cyan -right-48 top-16 hidden h-[28rem] w-[28rem] lg:block" aria-hidden />
-
+    <header id="hero" className="relative min-h-[92svh] flex items-center justify-center pt-28 pb-16">
       <div className="container relative z-10 px-4">
         <div className="mx-auto max-w-4xl text-center">
-          <p
-            className="animate-rise glass-chip mx-auto mb-6 inline-flex max-w-full items-center gap-2 rounded-full px-4 py-1.5 text-xs sm:text-sm font-medium text-secondary-foreground text-balance"
-            style={rise(0)}
-          >
-            <span className="h-2 w-2 shrink-0 rounded-full bg-gradient-accent" />
-            {t.eyebrow}
-          </p>
-
-          {/* The headline doesn't animate: it's the page's Largest Contentful Paint, and Chrome only counts it
-              once a fade-in has finished, which cost about 4 seconds of LCP on PageSpeed's mobile test. */}
+          {/* Nothing in the hero animates in: the headline is the page's Largest Contentful Paint, and a fade-in
+              cost it about 4 seconds on PageSpeed's mobile test. */}
           <h1 className="text-[2.1rem] sm:text-4xl md:text-5xl lg:text-6xl font-bold font-display leading-[1.08] tracking-tight">
             {tidy(t.titleBefore)}
             <span className="text-gradient">{tidy(t.titleHighlight)}</span>
@@ -42,20 +26,18 @@ const HeroSection = () => {
           </h1>
 
           <p
-            className="animate-rise text-foreground/80 text-base md:text-lg max-w-2xl mt-5 mx-auto leading-relaxed text-pretty"
-            style={rise(2)}
+            className="text-foreground/80 text-base md:text-lg max-w-2xl mt-5 mx-auto leading-relaxed text-pretty"
           >
             {tidy(format(t.intro, { price: lowestPrice }))}
           </p>
 
           <p
-            className="animate-rise mt-4 mx-auto max-w-2xl text-sm md:text-base font-medium text-muted-foreground text-pretty"
-            style={rise(2)}
+            className="mt-4 mx-auto max-w-2xl text-sm md:text-base font-medium text-muted-foreground text-pretty"
           >
             {tidy(t.sectors)}
           </p>
 
-          <div className="animate-rise mt-8 flex flex-col items-center gap-5" style={rise(3)}>
+          <div className="mt-8 flex flex-col items-center gap-5">
             <div className="flex flex-col sm:flex-row items-center justify-center gap-x-7 gap-y-4">
               <BookingButton
                 variant="hero"
@@ -80,8 +62,7 @@ const HeroSection = () => {
           </div>
 
           <ul
-            className="animate-rise mx-auto mt-8 flex max-w-2xl flex-wrap justify-center gap-x-6 gap-y-3 border-t border-border pt-6 text-sm text-foreground/80"
-            style={rise(4)}
+            className="mx-auto mt-8 flex max-w-2xl flex-wrap justify-center gap-x-6 gap-y-3 border-t border-border pt-6 text-sm text-foreground/80"
           >
             {t.highlights.map((text, i) => {
               const Icon = highlightIcons[i];

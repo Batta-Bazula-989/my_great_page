@@ -43,7 +43,6 @@ const About = () => {
 
           <div className="max-w-5xl mx-auto">
             <header className="glass-panel rounded-[32px] p-6 md:p-10">
-              <span className="section-eyebrow">{content.eyebrow}</span>
               <div className="flex items-center gap-4">
                 <span
                   className="glass-chip flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl font-display text-lg font-bold text-primary"

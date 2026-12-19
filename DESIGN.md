@@ -47,10 +47,9 @@ typography:
     lineHeight: 1.625
   label:
     fontFamily: "Outfit, sans-serif"
-    fontSize: "0.875rem"
+    fontSize: "1rem"
     fontWeight: 600
     lineHeight: 1.25
-    letterSpacing: "0.2em"
 rounded:
   sm: "8px"
   md: "10px"
@@ -69,9 +68,12 @@ rounded:
 
 **Creative North Star: "The Bright Ledger"**
 
+Dial: ENERGY 2 / RHYTHM 1 / MOTION 1. Uniform section headers are a deliberate choice (decided
+19 December 2026); motion is hover and focus states plus the menu, dialog and booking bar.
+
 A warm off-white page, near-black indigo ink, and one luminous violet-to-cyan gradient
-that marks what matters: the eyebrow labels, the booking button, the process numerals,
-the highlighted phrase in the hero. Content sits on white cards with soft, cool shadows.
+that marks what matters: the booking button, the process numerals, the featured package
+and the highlighted phrase in the hero. Content sits on white cards with soft, cool shadows.
 Sections alternate between the warm cream canvas and a faint indigo tint, so the page
 reads in calm bands. The footer closes the page as the one deep-indigo surface.
 
@@ -82,13 +84,14 @@ hero note, the founder panel, the contact panel and the booking dialog.
 **Key characteristics:**
 - Warm off-white canvas (`page-cream`), near-black indigo body text (`text-ink`)
 - Deep indigo (`indigo-ink`) as the primary action/signal color
-- A violet → blue → deep-cyan gradient reserved for CTAs, eyebrows, gradient numerals,
-  the featured-card border and one highlighted phrase per section
-- White cards with 24–28px corners, one soft resting shadow, gentle hover lift
+- A violet → blue → deep-cyan gradient reserved for CTAs, gradient numerals,
+  the featured-card border and one highlighted phrase
+- White cards with 24–28px corners and one soft resting shadow. Only cards that are links
+  react to hover
 - Alternating section tints (`tint-indigo`) instead of hairline dividers
-- One or two blurred gradient blooms behind the hero and pricing, at low opacity,
-  at the outer corners only — never behind paragraphs, hidden below `lg`
-- Space Grotesk headings, Outfit body (unchanged); uppercase gradient eyebrows
+- Space Grotesk headings, Outfit body. No eyebrow labels above section titles: the title
+  says it. Labels are set in normal case, never uppercase with wide tracking
+- Icons sit bare beside or above their title, never inside a tinted tile
 
 ## Dark mode
 
@@ -108,9 +111,9 @@ dark block) so native pickers, selects and scrollbars follow the theme.
 
 - **The Gradient Rule.** The violet-to-cyan gradient appears only on: CTA fills
   (`--gradient-accent`, every stop ≥ 4.5:1 with white text), gradient text
-  (`--gradient-text`, every stop ≥ 4.5:1 on the cream canvas — eyebrows, process
-  numerals, one highlighted phrase), the featured pricing card's border, and the
-  decorative blooms. Never on paragraphs, never as a background under body text.
+  (`--gradient-text`, every stop ≥ 4.5:1 on the cream canvas: process numerals, one
+  highlighted phrase, and the category label above an article or tool title), and the
+  featured pricing card's border. Never on paragraphs, never as a background under body text.
 - **Indigo is the working accent:** icons, links, check marks, prices, focus rings,
   the package-button text.
 - **The footer is the one dark surface.** `footer-indigo` background,
@@ -127,23 +130,25 @@ dark block) so native pickers, selects and scrollbars follow the theme.
 The old dark-glass class names survive with light definitions, so every page restyles at once:
 - `.glass` — white card, 1px `hairline` border, soft shadow (`--shadow-card`)
 - `.glass-panel` — feature panel: white-to-indigo-tint gradient, larger shadow
-- `.glass-chip` — `chip-indigo` pill for icon tiles and status chips (colors from `--chip-bg` / `--chip-border`)
+- `.glass-chip` — `chip-indigo` pill for status chips and outlined buttons (colors from `--chip-bg` / `--chip-border`)
 - `.glass-nav` — floating chrome: cream at 85% with backdrop blur (nav, phone booking bar)
 - `.glass-solid` — the booking dialog: solid white, the largest shadow
-- `.glass-hover` — hover: border shifts to indigo 35%, shadow deepens; cards lift 4–6px
+- `.glass-hover`: only on cards that are links (blog, tools hub, case studies, service links)
+  and on FAQ rows. On hover the border shifts to indigo 35% and the shadow deepens
 - `.gradient-border` — the featured pricing card: 1.5px violet-to-cyan border via two
   background layers
 
 ## Layout & motion
 
-- Section rhythm `py-16 md:py-24`; the `Section` component renders the shared header
-  (gradient uppercase eyebrow, Space Grotesk headline, optional slate lead) — unchanged shape.
+- Section rhythm `py-16 md:py-24`; the `Section` component renders the shared header: Space Grotesk headline and optional
+  slate lead. Homepage sections pass no eyebrow.
 - Homepage order: hero, reviews, services, recent work, how it works (large gradient
   numerals), fit, why me (founder panel), pricing (Health Check banner, then the Lead & CRM
   group, featured card with gradient border, then Support, then the Custom banner), data,
   FAQ, contact. Pricing names are real headings (h3 groups, h4 packages).
-- The hero is open on the canvas (no panel): eyebrow chip, headline with one gradient
-  phrase, sector line, intro, CTAs, the founder call note, then the highlights row.
+- The hero is open on the canvas (no panel): headline with one gradient phrase, intro,
+  sector line, CTAs, the founder call note, then the highlights row. No pill or dot above
+  the headline.
   (The integrations strip was removed.)
 - Articles (`SeoPage`): running text capped at `33em` (about 69 characters per line), headings
   and tables use the full column. The closing TascaLab section renders as the handoff panel
@@ -153,10 +158,10 @@ The old dark-glass class names survive with light definitions, so every page res
   `lg` it is an "On this page" disclosure under the header.
 - Calculators: the one-time build is a highlighted row pinned at the top of the vendor
   table, on the same bar track as the vendors, so lengths compare honestly.
-- Motion is unchanged in spirit: `Reveal` fade-up on scroll (never hides prerendered
-  content), CSS `.animate-rise` in the hero (on everything except the headline, which is the
-  page's Largest Contentful Paint and must show on the first paint), 300ms hover transitions, and everything
-  honors `prefers-reduced-motion`. No popups, no countdowns.
+- Motion: 300ms hover and focus transitions, the mobile menu, the booking dialog and the phone
+  booking bar. Nothing fades in on load or on scroll: content is there when the page paints, and
+  the hero headline is the page's Largest Contentful Paint. Everything honors
+  `prefers-reduced-motion`. No popups, no countdowns.
 
 ## Don'ts
 
@@ -164,5 +169,8 @@ The old dark-glass class names survive with light definitions, so every page res
 - Don't add a second accent hue; weight comes from size, the tint, or the featured border.
 - Don't use pure black; text is `text-ink`, borders are `hairline`.
 - Don't make anything glow at rest; shadows deepen only on hover/focus.
+- No blurred blooms or orbs behind sections.
+- Don't put a label, pill or dot above a heading that already says the same thing.
+- Don't give a card hover lift unless the whole card is a link.
 - Don't hide server-rendered content with framer-motion `initial={{ opacity: 0 }}`.
 - Don't report booking outcomes in toasts; they live inside the dialog.

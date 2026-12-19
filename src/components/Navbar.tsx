@@ -103,7 +103,7 @@ const Navbar = () => {
           <div className="flex items-center gap-1 xl:hidden">
             {/* Always-visible booking on smaller screens; "Health Check" stays English in every language */}
             {booking ? (
-              <BookingButton variant="hero" size="sm" className="h-10 rounded-full px-4 hover:scale-100">
+              <BookingButton variant="hero" size="sm" className="h-11 rounded-full px-4 hover:scale-100">
                 <Calendar className="h-4 w-4" aria-hidden />
                 Health Check
               </BookingButton>

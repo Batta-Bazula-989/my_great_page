@@ -7,7 +7,6 @@ const sv: SitePages = {
     title: "Om Roman Zakharenko, specialist på AI-automatisering",
     description:
       "Roman Zakharenko driver TascaLab ensam: han bygger och supportar lead-, CRM- och supportautomatisering till fast pris för små B2B-team, i verktygen de använder.",
-    eyebrow: "Om mig",
     h1: "Om Roman Zakharenko",
     intro:
       "Jag heter Roman Zakharenko och är specialist på AI-automatisering. TascaLab är bara jag: jag avgränsar, bygger och supportar varje automatisering själv, till ett fast pris som vi kommer överens om innan arbetet börjar. Det mesta av mitt arbete är med B2B-säljteam, e-handel och fulfilmentverksamheter, där jag kopplar ihop de CRM-, helpdesk- och outreachverktyg de redan använder.",
@@ -106,7 +105,6 @@ const sv: SitePages = {
       title: "AI-leadscoring och leadautomatisering för HubSpot och Attio",
       description:
         "Leadautomatisering till fast pris för små B2B-team: AI klassar, poängsätter och loggar leads från webben, formulär eller lemlist-svar i HubSpot eller Attio.",
-      eyebrow: "Leadautomatisering",
       h1: "Leadautomatisering och AI-leadscoring för HubSpot och Attio",
       intro:
         "Jag bygger leadautomatisering som tar leads från en källa, till exempel webbplatsbesökare, ett formulär eller outreach-svar, låter AI klassificera och poängsätta varje lead mot din ideala kundprofil och loggar resultatet i HubSpot eller Attio med en avisering till ditt team. Paketet Lead Capture & Scoring är ett bygge till fast pris ({{price:leadScoring}}, betalas en gång) som levereras på 1–3 veckor.",
@@ -187,7 +185,6 @@ const sv: SitePages = {
       title: "HubSpot- och Attio-integrationer och CRM-automatisering",
       description:
         "CRM-integration till fast pris för små B2B-team: HubSpot eller Attio kopplat till outreach-, samtals- och berikningsverktyg, med aktivitet loggad på rätt affär.",
-      eyebrow: "CRM-integration & -automatisering",
       h1: "CRM-automatisering och integrationer för HubSpot och Attio",
       intro:
         "Jag kopplar ditt CRM, HubSpot eller Attio, till verktygen runt omkring: outreach, samtal och berikning. Svar, samtal och transkriptioner loggas automatiskt på rätt poster, med felhantering och aviseringar. Paketet CRM Integration kopplar ihop två verktyg för {{price:crmIntegration}}, som betalas en gång; större uppdrag, till exempel att flytta arbetsflöden mellan automatiseringsplattformar, avgränsas som Custom Automation.",
@@ -259,7 +256,6 @@ const sv: SitePages = {
       title: "Automatisering av kundtjänst: Zendesk, Freshdesk och Jira",
       description:
         "Automatisering av kundtjänst till fast pris: chatt- och röstbottar med AI, ärenderoutning och automatiska rapporter, kopplat till Zendesk, Freshdesk eller Jira.",
-      eyebrow: "Supportautomatisering",
       h1: "Automatisering av kundtjänst för Zendesk, Freshdesk och Jira",
       intro:
         "Jag automatiserar den repetitiva delen av kundtjänsten: chatt- och röstbottar som besvarar vanliga frågor och samtal, ärenden som routas, taggas och prioriteras i samma stund som de kommer in, och rapporter som skickas enligt schema, allt kopplat till din helpdesk. Paketet Support Automation kostar {{price:supportAutomation}}, betalas en gång, beroende på vad det omfattar.",

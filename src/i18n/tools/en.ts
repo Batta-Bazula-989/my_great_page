@@ -9,7 +9,6 @@ const tools = {
     metaTitle: "Free Lead Scoring & Support Calculators | TascaLab",
     metaDescription:
       "Free calculators: build and test a lead score, compare AI support agent costs, estimate WhatsApp Business API bills and work out SLA due times.",
-    eyebrow: "Free tools",
     title: "Free tools for sales and support teams",
     intro: "Quick calculators built on published prices and plain maths. Free, no sign-up.",
     open: "Open tool",

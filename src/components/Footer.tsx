@@ -24,7 +24,7 @@ const closeOtherMenus = (e: SyntheticEvent<HTMLDetailsElement>) => {
 
 // The footer is the site's one deep-indigo surface, so its text is set in footer-foreground tones.
 const summaryClass =
-  "flex min-h-11 cursor-pointer list-none items-center justify-between gap-2 py-2 font-display text-sm font-bold uppercase tracking-[0.18em] text-footer-foreground/90 transition-colors hover:text-footer-foreground [&::-webkit-details-marker]:hidden";
+  "flex min-h-11 cursor-pointer list-none items-center justify-between gap-2 py-2 font-display text-base font-bold text-footer-foreground/90 transition-colors hover:text-footer-foreground [&::-webkit-details-marker]:hidden";
 
 const Footer = () => {
   const locale = useLocale();
@@ -40,16 +40,16 @@ const Footer = () => {
               {t.footer.services}
               <ChevronDown className="h-4 w-4 shrink-0 transition-transform duration-200 group-open:rotate-180" aria-hidden />
             </summary>
-            <ul className="mt-2 space-y-2 pb-2">
+            <ul className="mt-1 pb-2">
               {SERVICE_IDS.map((id, i) => (
                 <li key={id}>
-                  <Link to={sitePagePath(locale, id)} className="text-sm text-footer-foreground/70 hover:text-footer-foreground transition-colors">
+                  <Link to={sitePagePath(locale, id)} className="inline-flex min-h-11 items-center text-sm text-footer-foreground/70 hover:text-footer-foreground transition-colors">
                     {t.services.items[i].title}
                   </Link>
                 </li>
               ))}
               <li>
-                <Link to={sitePagePath(locale, "about")} className="text-sm text-footer-foreground/70 hover:text-footer-foreground transition-colors">
+                <Link to={sitePagePath(locale, "about")} className="inline-flex min-h-11 items-center text-sm text-footer-foreground/70 hover:text-footer-foreground transition-colors">
                   {t.footer.about}
                 </Link>
               </li>
@@ -61,10 +61,10 @@ const Footer = () => {
                 {t.categories[id].label}
                 <ChevronDown className="h-4 w-4 shrink-0 transition-transform duration-200 group-open:rotate-180" aria-hidden />
               </summary>
-              <ul className="mt-2 space-y-2 pb-2">
+              <ul className="mt-1 pb-2">
                 {pagesInCategory(locale, id).map((page) => (
                   <li key={page.key}>
-                    <Link to={localePath(locale, page.slug)} className="text-sm text-footer-foreground/70 hover:text-footer-foreground transition-colors">
+                    <Link to={localePath(locale, page.slug)} className="inline-flex min-h-11 items-center text-sm text-footer-foreground/70 hover:text-footer-foreground transition-colors">
                       {page.navLabel}
                     </Link>
                   </li>
@@ -77,10 +77,10 @@ const Footer = () => {
               {t.tools.menu}
               <ChevronDown className="h-4 w-4 shrink-0 transition-transform duration-200 group-open:rotate-180" aria-hidden />
             </summary>
-            <ul className="mt-2 space-y-2 pb-2">
+            <ul className="mt-1 pb-2">
               {TOOL_IDS.map((id) => (
                 <li key={id}>
-                  <Link to={toolPath(locale, id)} className="text-sm text-footer-foreground/70 hover:text-footer-foreground transition-colors">
+                  <Link to={toolPath(locale, id)} className="inline-flex min-h-11 items-center text-sm text-footer-foreground/70 hover:text-footer-foreground transition-colors">
                     {t.tools[id].navLabel}
                   </Link>
                 </li>
@@ -91,7 +91,7 @@ const Footer = () => {
       </nav>
 
       <div className="border-t border-footer-foreground/15 py-5">
-        <div className="container px-4 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm text-footer-foreground/70">
+        <div className="container px-4 flex flex-wrap items-center justify-center gap-x-6 text-sm text-footer-foreground/70">
           <span>© {new Date().getFullYear()} TascaLab · Roman Zakharenko</span>
           {booking && (
             <>
@@ -99,29 +99,29 @@ const Footer = () => {
               <button
                 type="button"
                 onClick={(e) => booking.openBooking(undefined, e.currentTarget)}
-                className="font-medium text-footer-foreground underline-offset-4 hover:underline"
+                className="inline-flex min-h-11 items-center font-medium text-footer-foreground underline-offset-4 hover:underline"
               >
                 {t.hero.ctaBook}
               </button>
             </>
           )}
           <span aria-hidden>·</span>
-          <Link to={sitePagePath(locale, "about")} className="hover:text-footer-foreground transition-colors">{t.footer.about}</Link>
+          <Link to={sitePagePath(locale, "about")} className="inline-flex min-h-11 items-center hover:text-footer-foreground transition-colors">{t.footer.about}</Link>
           {/* Case studies are English only, so only English pages link them */}
           {locale === DEFAULT_LOCALE && (
             <>
               <span aria-hidden>·</span>
-              <Link to={caseStudyPath()} className="hover:text-footer-foreground transition-colors">{CASE_STUDY_LINKS.index}</Link>
+              <Link to={caseStudyPath()} className="inline-flex min-h-11 items-center hover:text-footer-foreground transition-colors">{CASE_STUDY_LINKS.index}</Link>
             </>
           )}
           <span aria-hidden>·</span>
-          <Link to={localePath(locale, BLOG_PATH)} className="hover:text-footer-foreground transition-colors">{t.footer.allPosts}</Link>
+          <Link to={localePath(locale, BLOG_PATH)} className="inline-flex min-h-11 items-center hover:text-footer-foreground transition-colors">{t.footer.allPosts}</Link>
           <span aria-hidden>·</span>
-          <a href={UPWORK_PROFILE_URL} target="_blank" rel="noopener noreferrer" className="hover:text-footer-foreground transition-colors">{t.footer.upworkReviews}</a>
+          <a href={UPWORK_PROFILE_URL} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center hover:text-footer-foreground transition-colors">{t.footer.upworkReviews}</a>
           <span aria-hidden>·</span>
-          <Link to="/privacy" className="hover:text-footer-foreground transition-colors">{t.footer.privacy}</Link>
+          <Link to="/privacy" className="inline-flex min-h-11 items-center hover:text-footer-foreground transition-colors">{t.footer.privacy}</Link>
           <span aria-hidden>·</span>
-          <Link to="/terms" className="hover:text-footer-foreground transition-colors">{t.footer.terms}</Link>
+          <Link to="/terms" className="inline-flex min-h-11 items-center hover:text-footer-foreground transition-colors">{t.footer.terms}</Link>
         </div>
       </div>
     </footer>
