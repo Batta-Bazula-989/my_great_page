@@ -184,35 +184,35 @@ export const basicsPages: TranslatedPage[] = [
     ],
     sources: [
       {
-        label: "Zendesk Help Center — About automations and how they work",
+        label: "Zendesk Help Center: About automations and how they work",
         url: "https://support.zendesk.com/hc/en-us/articles/4408832701850-About-automations-and-how-they-work",
       },
       {
-        label: "Zendesk Help Center — Routing and automation options for incoming tickets",
+        label: "Zendesk Help Center: Routing and automation options for incoming tickets",
         url: "https://support.zendesk.com/hc/en-us/articles/4408831658650-Routing-and-automation-options-for-incoming-tickets",
       },
       {
-        label: "Zendesk Help Center — Creating macros for repetitive ticket responses and actions",
+        label: "Zendesk Help Center: Creating macros for repetitive ticket responses and actions",
         url: "https://support.zendesk.com/hc/en-us/articles/4408844187034-Creating-macros-for-repetitive-ticket-responses-and-actions",
       },
       {
-        label: "Zendesk Help Center — About AI agents",
+        label: "Zendesk Help Center: About AI agents",
         url: "https://support.zendesk.com/hc/en-us/articles/6970583409690-About-AI-agents",
       },
       {
-        label: "Zendesk Help Center — Configuring escalation strategies and flows for AI agents",
+        label: "Zendesk Help Center: Configuring escalation strategies and flows for AI agents",
         url: "https://support.zendesk.com/hc/en-us/articles/8357756604186-Configuring-escalation-strategies-and-flows-for-AI-agents",
       },
       {
-        label: "Zendesk Help Center — Creating webhooks to interact with third-party systems",
+        label: "Zendesk Help Center: Creating webhooks to interact with third-party systems",
         url: "https://support.zendesk.com/hc/en-us/articles/4408839108378-Creating-webhooks-to-interact-with-third-party-systems",
       },
       {
-        label: "Freshdesk Support — Using webhooks in automation rules that run on ticket updates",
+        label: "Freshdesk Support: Using webhooks in automation rules that run on ticket updates",
         url: "https://support.freshdesk.com/support/solutions/articles/132589-using-webhooks-in-automation-rules",
       },
       {
-        label: "Atlassian Support — Jira automation actions",
+        label: "Atlassian Support: Jira automation actions",
         url: "https://support.atlassian.com/cloud-automation/docs/jira-automation-actions/",
       },
     ],
@@ -392,35 +392,35 @@ export const basicsPages: TranslatedPage[] = [
     ],
     sources: [
       {
-        label: "Zendesk Help Center — Configuring escalation strategies and flows for AI agents",
+        label: "Zendesk Help Center: Configuring escalation strategies and flows for AI agents",
         url: "https://support.zendesk.com/hc/en-us/articles/8357756604186-Configuring-escalation-strategies-and-flows-for-AI-agents",
       },
       {
-        label: "Zendesk Help Center — Workflow recipe: Configuring asynchronous ticket escalations for messaging AI agents",
+        label: "Zendesk Help Center: Workflow recipe: Configuring asynchronous ticket escalations for messaging AI agents",
         url: "https://support.zendesk.com/hc/en-us/articles/11285019603098-Workflow-recipe-Configuring-asynchronous-ticket-escalations-for-messaging-AI-agents",
       },
       {
-        label: "Zendesk Help Center — Understanding the step types for AI agent answers (Legacy)",
+        label: "Zendesk Help Center: Understanding the step types for AI agent answers (Legacy)",
         url: "https://support.zendesk.com/hc/en-us/articles/4408836323738-Understanding-the-step-types-for-AI-agent-answers-Legacy",
       },
       {
-        label: "Freshdesk Support — Configure handover settings for AI Agents",
+        label: "Freshdesk Support: Configure handover settings for AI Agents",
         url: "https://support.freshdesk.com/support/solutions/articles/50000012026-configure-handover-settings-for-ai-agents",
       },
       {
-        label: "Freshdesk Support — Configure conversation behaviour for AI agents",
+        label: "Freshdesk Support: Configure conversation behaviour for AI agents",
         url: "https://support.freshdesk.com/support/solutions/articles/50000011713-configure-conversation-behaviour-for-ai-agent",
       },
       {
-        label: "Meta for Developers — messaging_handovers webhook event reference",
+        label: "Meta for Developers: messaging_handovers webhook event reference",
         url: "https://developers.facebook.com/documentation/business-messaging/messenger-platform/webhooks/webhook-events/messaging_handovers",
       },
       {
-        label: "Meta for Developers — Messenger Platform changelog",
+        label: "Meta for Developers: Messenger Platform changelog",
         url: "https://developers.facebook.com/docs/messenger-platform/changelog/",
       },
       {
-        label: "Google Cloud — Dialogflow CX intents",
+        label: "Google Cloud: Dialogflow CX intents",
         url: "https://docs.cloud.google.com/dialogflow/cx/docs/concept/intent",
       },
     ],
@@ -611,35 +611,35 @@ export const basicsPages: TranslatedPage[] = [
     ],
     sources: [
       {
-        label: "Zendesk Help Center — Metrics and attributes for Zendesk Support",
+        label: "Zendesk Help Center: Metrics and attributes for Zendesk Support",
         url: "https://support.zendesk.com/hc/en-us/articles/4408827693594-Metrics-and-attributes-for-Zendesk-Support",
       },
       {
-        label: "Zendesk Help Center — Explore recipe: Determining satisfaction scores for your agents",
+        label: "Zendesk Help Center: Explore recipe: Determining satisfaction scores for your agents",
         url: "https://support.zendesk.com/hc/en-us/articles/4408822875930-Explore-recipe-Determining-satisfaction-scores-for-your-agents",
       },
       {
-        label: "Zendesk Help Center — Understanding backlog evolution",
+        label: "Zendesk Help Center: Understanding backlog evolution",
         url: "https://support.zendesk.com/hc/en-us/articles/4409155859610-Understanding-backlog-evolution",
       },
       {
-        label: "Freshdesk Support — How are FCR%, First Response SLA%, and Average First response time calculated?",
+        label: "Freshdesk Support: How are FCR%, First Response SLA%, and Average First response time calculated?",
         url: "https://support.freshdesk.com/support/solutions/articles/226861-how-are-fcr-first-response-sla-and-average-first-response-time-metrics-calculated-for-agent-perfo",
       },
       {
-        label: "Harvard Business Review — The One Number You Need to Grow (December 2003)",
+        label: "Harvard Business Review: The One Number You Need to Grow (December 2003)",
         url: "https://hbr.org/2003/12/the-one-number-you-need-to-grow",
       },
       {
-        label: "Net Promoter System — Measuring Your Net Promoter Score",
+        label: "Net Promoter System: Measuring Your Net Promoter Score",
         url: "https://www.netpromotersystem.com/about/measuring-your-net-promoter-score/",
       },
       {
-        label: "Net Promoter System — The History of Net Promoter",
+        label: "Net Promoter System: The History of Net Promoter",
         url: "https://www.netpromotersystem.com/about/history-of-net-promoter/",
       },
       {
-        label: "Harvard Business Review — Stop Trying to Delight Your Customers (July 2010)",
+        label: "Harvard Business Review: Stop Trying to Delight Your Customers (July 2010)",
         url: "https://hbr.org/2010/07/stop-trying-to-delight-your-customers",
       },
     ],
@@ -823,35 +823,35 @@ export const basicsPages: TranslatedPage[] = [
     ],
     sources: [
       {
-        label: "Zendesk Help Center — Defining SLA policies",
+        label: "Zendesk Help Center: Defining SLA policies",
         url: "https://support.zendesk.com/hc/en-us/articles/4408829459866-Defining-SLA-policies",
       },
       {
-        label: "Zendesk Help Center — About SLA policies and how they work",
+        label: "Zendesk Help Center: About SLA policies and how they work",
         url: "https://support.zendesk.com/hc/en-us/articles/5600997516058-About-SLA-policies-and-how-they-work",
       },
       {
-        label: "Zendesk Help Center — Workflow: How to alert your team to tickets nearing an SLA breach",
+        label: "Zendesk Help Center: Workflow: How to alert your team to tickets nearing an SLA breach",
         url: "https://support.zendesk.com/hc/en-us/articles/4408820131994-Workflow-How-to-alert-your-team-to-tickets-nearing-an-SLA-breach",
       },
       {
-        label: "Freshdesk Support — Understanding SLA Policies",
+        label: "Freshdesk Support: Understanding SLA Policies",
         url: "https://support.freshdesk.com/support/solutions/articles/37626-understanding-sla-policies",
       },
       {
-        label: "Freshdesk Support — Setting SLA targets for every response",
+        label: "Freshdesk Support: Setting SLA targets for every response",
         url: "https://support.freshdesk.com/support/solutions/articles/50000001634-setting-sla-targets-for-every-response",
       },
       {
-        label: "Freshdesk Support — Customizing your ticket statuses",
+        label: "Freshdesk Support: Customizing your ticket statuses",
         url: "https://support.freshdesk.com/en/support/articles/37600-customizing-your-ticket-statuses",
       },
       {
-        label: "Atlassian Support — Create service level agreements (SLAs) to manage goals",
+        label: "Atlassian Support: Create service level agreements (SLAs) to manage goals",
         url: "https://support.atlassian.com/jira-service-management-cloud/docs/create-service-level-agreements-slas/",
       },
       {
-        label: "Atlassian Support — Set up SLA conditions",
+        label: "Atlassian Support: Set up SLA conditions",
         url: "https://support.atlassian.com/jira-service-management-cloud/docs/set-up-sla-conditions/",
       },
     ],
@@ -1057,35 +1057,35 @@ export const basicsPages: TranslatedPage[] = [
     ],
     sources: [
       {
-        label: "Zendesk Help Center — Getting started with self-service, Part 6: Tracking essential self-service metrics",
+        label: "Zendesk Help Center: Getting started with self-service, Part 6: Tracking essential self-service metrics",
         url: "https://support.zendesk.com/hc/en-us/articles/4408894139930-Getting-started-with-self-service-Part-6-Tracking-essential-self-service-metrics",
       },
       {
-        label: "Zendesk Help Center — Metrics and attributes for Zendesk Knowledge",
+        label: "Zendesk Help Center: Metrics and attributes for Zendesk Knowledge",
         url: "https://support.zendesk.com/hc/en-us/articles/4409155064090-Metrics-and-attributes-for-Zendesk-Knowledge",
       },
       {
-        label: "Zendesk Help Center — Understanding the difference between deflection, AI agent-handled, automated resolution, and custom resolution rates",
+        label: "Zendesk Help Center: Understanding the difference between deflection, AI agent-handled, automated resolution, and custom resolution rates",
         url: "https://support.zendesk.com/hc/en-us/articles/8357756478106-Understanding-the-difference-between-deflection-AI-agent-handled-automated-resolution-and-custom-resolution-rates",
       },
       {
-        label: "Freshdesk Support — Monitor and Analyze AI Agent Performance Metrics in Freshdesk",
+        label: "Freshdesk Support: Monitor and Analyze AI Agent Performance Metrics in Freshdesk",
         url: "https://support.freshdesk.com/support/solutions/articles/50000011716-monitor-ai-agent-performance",
       },
       {
-        label: "Freshdesk Support — Manage, Test & Troubleshoot Your Email AI Agent",
+        label: "Freshdesk Support: Manage, Test & Troubleshoot Your Email AI Agent",
         url: "https://support.freshdesk.com/support/solutions/articles/50000011217-use-and-manage-the-email-ai-agent",
       },
       {
-        label: "Intercom Help — Fin AI Agent outcomes",
+        label: "Intercom Help: Fin AI Agent outcomes",
         url: "https://www.intercom.com/help/en/articles/8205718-fin-ai-agent-outcomes",
       },
       {
-        label: "Gartner — Survey Finds Only 14% of Customer Service Issues Are Fully Resolved in Self-Service (August 2024)",
+        label: "Gartner: Survey Finds Only 14% of Customer Service Issues Are Fully Resolved in Self-Service (August 2024)",
         url: "https://www.gartner.com/en/newsroom/press-releases/2024-08-19-gartner-survey-finds-only-14-percent-of-customer-service-issues-are-fully-resolved-in-self-service",
       },
       {
-        label: "Gartner — Survey Finds 87% of Customers Say Companies Using GenAI for Customer Service Must Provide Access to a Human Agent (August 2026)",
+        label: "Gartner: Survey Finds 87% of Customers Say Companies Using GenAI for Customer Service Must Provide Access to a Human Agent (August 2026)",
         url: "https://www.gartner.com/en/newsroom/press-releases/2026-08-04-gartner-survey-finds-87-percent-of-customers-say-companies-using-genai-for-customer-service-must-provide-access-to-a-human-agent0",
       },
     ],
@@ -1262,35 +1262,35 @@ export const basicsPages: TranslatedPage[] = [
     ],
     sources: [
       {
-        label: "Freshworks — Omnichannel vs Multichannel: Key Service Differences",
+        label: "Freshworks: Omnichannel vs Multichannel: Key Service Differences",
         url: "https://www.freshworks.com/explore-cx/omnichannel-vs-multichannel-support/",
       },
       {
-        label: "Zendesk — What is omnichannel customer service?",
+        label: "Zendesk: What is omnichannel customer service?",
         url: "https://www.zendesk.com/blog/customer-service/support/omnichannel-really-means/",
       },
       {
-        label: "Zendesk Help Center — About the Zendesk Agent Workspace",
+        label: "Zendesk Help Center: About the Zendesk Agent Workspace",
         url: "https://support.zendesk.com/hc/en-us/articles/4408821259930-About-the-Zendesk-Agent-Workspace",
       },
       {
-        label: "Zendesk Help Center — About omnichannel routing",
+        label: "Zendesk Help Center: About omnichannel routing",
         url: "https://support.zendesk.com/hc/en-us/articles/4409149119514-About-omnichannel-routing",
       },
       {
-        label: "Meta for Developers — WhatsApp Business Platform: Service messages",
+        label: "Meta for Developers: WhatsApp Business Platform: Service messages",
         url: "https://developers.facebook.com/documentation/business-messaging/whatsapp/messages/send-messages",
       },
       {
-        label: "Meta for Developers — WhatsApp Business Platform: Template fundamentals",
+        label: "Meta for Developers: WhatsApp Business Platform: Template fundamentals",
         url: "https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/overview",
       },
       {
-        label: "Meta for Developers — Messenger Platform Send API reference",
+        label: "Meta for Developers: Messenger Platform Send API reference",
         url: "https://developers.facebook.com/docs/messenger-platform/reference/send-api/",
       },
       {
-        label: "Gartner — Survey Finds More Than Half of Customer Service Journeys Now Start on Third-Party Platforms (July 2025)",
+        label: "Gartner: Survey Finds More Than Half of Customer Service Journeys Now Start on Third-Party Platforms (July 2025)",
         url: "https://www.gartner.com/en/newsroom/press-releases/2025-07-23-gartner-survey-finds-more-than-half-of-customer-service-journeys-now-start-on-third-party-platforms",
       },
     ],
