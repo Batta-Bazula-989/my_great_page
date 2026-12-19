@@ -217,35 +217,35 @@ export const servicesPages: TranslatedPage[] = [
     ],
     sources: [
       {
-        label: "Zendesk Help Center — Customizing the Knowledge reply in an AI agent with agentic AI",
+        label: "Zendesk Help Center: Customizing the Knowledge reply in an AI agent with agentic AI",
         url: "https://support.zendesk.com/hc/en-us/articles/10448933203994-Customizing-the-Knowledge-reply-in-an-AI-agent-with-agentic-AI",
       },
       {
-        label: "Zendesk Help Center — Managing third-party bots in Admin Center",
+        label: "Zendesk Help Center: Managing third-party bots in Admin Center",
         url: "https://support.zendesk.com/hc/en-us/articles/5064149334426-Managing-third-party-bots-in-Admin-Center",
       },
       {
-        label: "Zendesk Developer Docs — Switchboard",
+        label: "Zendesk Developer Docs: Switchboard",
         url: "https://developer.zendesk.com/documentation/conversations/messaging-platform/programmable-conversations/switchboard/",
       },
       {
-        label: "Zendesk Developer Docs — Tickets API",
+        label: "Zendesk Developer Docs: Tickets API",
         url: "https://developer.zendesk.com/api-reference/ticketing/tickets/tickets/",
       },
       {
-        label: "Zendesk Help Center — Creating webhooks to interact with third-party systems",
+        label: "Zendesk Help Center: Creating webhooks to interact with third-party systems",
         url: "https://support.zendesk.com/hc/en-us/articles/4408839108378-Creating-webhooks-to-interact-with-third-party-systems",
       },
       {
-        label: "Freshdesk Support — Configure handover settings for AI Agents",
+        label: "Freshdesk Support: Configure handover settings for AI Agents",
         url: "https://support.freshdesk.com/support/solutions/articles/50000012026-configure-handover-settings-for-ai-agents",
       },
       {
-        label: "Freshdesk Developers — API reference (Create a ticket)",
+        label: "Freshdesk Developers: API reference (Create a ticket)",
         url: "https://developers.freshdesk.com/api/",
       },
       {
-        label: "European Commission — Transparency obligations under Article 50 of the AI Act (FAQ)",
+        label: "European Commission: Transparency obligations under Article 50 of the AI Act (FAQ)",
         url: "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act",
       },
     ],
@@ -432,35 +432,35 @@ export const servicesPages: TranslatedPage[] = [
     ],
     sources: [
       {
-        label: "Twilio Docs — TwiML Voice: Gather",
+        label: "Twilio Docs: TwiML Voice: Gather",
         url: "https://www.twilio.com/docs/voice/twiml/gather",
       },
       {
-        label: "Twilio Docs — Media Streams Overview",
+        label: "Twilio Docs: Media Streams Overview",
         url: "https://www.twilio.com/docs/voice/media-streams",
       },
       {
-        label: "Twilio Docs — TwiML Voice: ConversationRelay",
+        label: "Twilio Docs: TwiML Voice: ConversationRelay",
         url: "https://www.twilio.com/docs/voice/twiml/connect/conversationrelay",
       },
       {
-        label: "Twilio Docs — Call Control Concepts (warm and cold transfer)",
+        label: "Twilio Docs: Call Control Concepts (warm and cold transfer)",
         url: "https://www.twilio.com/docs/taskrouter/contact-center-blueprint/call-control-concepts",
       },
       {
-        label: "Zendesk Help Center — Connecting an external AI agent using a SIP-IN line",
+        label: "Zendesk Help Center: Connecting an external AI agent using a SIP-IN line",
         url: "https://support.zendesk.com/hc/en-us/articles/8397061704474-Connecting-an-external-AI-agent-using-a-SIP-IN-line",
       },
       {
-        label: "Zendesk Help Center — Announcing the general availability of voice AI agents",
+        label: "Zendesk Help Center: Announcing the general availability of voice AI agents",
         url: "https://support.zendesk.com/hc/en-us/articles/11183058023450-Announcing-the-general-availability-of-voice-AI-agents",
       },
       {
-        label: "FCC — Declaratory Ruling FCC 24-17 (AI-generated voices under the TCPA)",
+        label: "FCC: Declaratory Ruling FCC 24-17 (AI-generated voices under the TCPA)",
         url: "https://docs.fcc.gov/public/attachments/FCC-24-17A1.pdf",
       },
       {
-        label: "European Commission — Transparency obligations under Article 50 of the AI Act (FAQ)",
+        label: "European Commission: Transparency obligations under Article 50 of the AI Act (FAQ)",
         url: "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act",
       },
     ],
@@ -651,35 +651,35 @@ export const servicesPages: TranslatedPage[] = [
     ],
     sources: [
       {
-        label: "Zendesk Help Center — About omnichannel routing",
+        label: "Zendesk Help Center: About omnichannel routing",
         url: "https://support.zendesk.com/hc/en-us/articles/4409149119514-About-omnichannel-routing",
       },
       {
-        label: "Zendesk Help Center — About using skills to route tickets",
+        label: "Zendesk Help Center: About using skills to route tickets",
         url: "https://support.zendesk.com/hc/en-us/articles/5833468891674-About-using-skills-to-route-tickets",
       },
       {
-        label: "Zendesk Help Center — Workflow: Auto-assigning tickets to a specific agent or group",
+        label: "Zendesk Help Center: Workflow: Auto-assigning tickets to a specific agent or group",
         url: "https://support.zendesk.com/hc/en-us/articles/7384207242778-Workflow-Auto-assigning-tickets-to-a-specific-agent-or-group",
       },
       {
-        label: "Zendesk Help Center — About intelligent triage",
+        label: "Zendesk Help Center: About intelligent triage",
         url: "https://support.zendesk.com/hc/en-us/articles/4964463770650-About-intelligent-triage",
       },
       {
-        label: "Freshdesk Support — Configure Freshdesk Omniroute",
+        label: "Freshdesk Support: Configure Freshdesk Omniroute",
         url: "https://support.freshdesk.com/support/solutions/articles/238979-ticket-assignments-with-freshdesk-omniroute-",
       },
       {
-        label: "Freshdesk Support — Skill based ticket assignment for agents",
+        label: "Freshdesk Support: Skill based ticket assignment for agents",
         url: "https://support.freshdesk.com/support/solutions/articles/222692-setting-up-skill-based-ticket-assignment-matching-tickets-to-agents-with-expertise-",
       },
       {
-        label: "Freshdesk Support — Automation rules that run on ticket creation",
+        label: "Freshdesk Support: Automation rules that run on ticket creation",
         url: "https://support.freshdesk.com/support/solutions/articles/37614-setting-up-automation-rules-to-run-on-ticket-creation",
       },
       {
-        label: "Atlassian Support — Jira automation actions",
+        label: "Atlassian Support: Jira automation actions",
         url: "https://support.atlassian.com/cloud-automation/docs/jira-automation-actions/",
       },
     ],
@@ -894,35 +894,35 @@ export const servicesPages: TranslatedPage[] = [
     ],
     sources: [
       {
-        label: "Zendesk Help Center — Scheduling dashboard deliveries",
+        label: "Zendesk Help Center: Scheduling dashboard deliveries",
         url: "https://support.zendesk.com/hc/en-us/articles/4408843602714-Scheduling-dashboard-deliveries",
       },
       {
-        label: "Zendesk Help Center — Metrics and attributes for Zendesk Support",
+        label: "Zendesk Help Center: Metrics and attributes for Zendesk Support",
         url: "https://support.zendesk.com/hc/en-us/articles/4408827693594-Metrics-and-attributes-for-Zendesk-Support",
       },
       {
-        label: "Zendesk Developer Docs — Incremental Exports",
+        label: "Zendesk Developer Docs: Incremental Exports",
         url: "https://developer.zendesk.com/api-reference/ticketing/ticket-management/incremental_exports/",
       },
       {
-        label: "Freshdesk Support — Scheduling reports in Analytics",
+        label: "Freshdesk Support: Scheduling reports in Analytics",
         url: "https://support.freshdesk.com/support/solutions/articles/240703-scheduling-reports-in-analytics",
       },
       {
-        label: "Atlassian Support — Manage filters (filter subscriptions)",
+        label: "Atlassian Support: Manage filters (filter subscriptions)",
         url: "https://support.atlassian.com/jira-software-cloud/docs/manage-filters/",
       },
       {
-        label: "Atlassian Support — Automation rule that sends a list of issues about to breach via Slack",
+        label: "Atlassian Support: Automation rule that sends a list of issues about to breach via Slack",
         url: "https://support.atlassian.com/automation/kb/automation-rule-to-send-list-of-issues-that-are-about-to-breach-via-slack/",
       },
       {
-        label: "Slack Developer Docs — Sending messages using incoming webhooks",
+        label: "Slack Developer Docs: Sending messages using incoming webhooks",
         url: "https://docs.slack.dev/messaging/sending-messages-using-incoming-webhooks/",
       },
       {
-        label: "Google for Developers — Sheets API: spreadsheets.values.append",
+        label: "Google for Developers: Sheets API: spreadsheets.values.append",
         url: "https://developers.google.com/workspace/sheets/api/reference/rest/v4/spreadsheets.values/append",
       },
     ],
@@ -1106,35 +1106,35 @@ export const servicesPages: TranslatedPage[] = [
     ],
     sources: [
       {
-        label: "Zendesk Help Center — Forwarding incoming email from your existing email address to Zendesk Support",
+        label: "Zendesk Help Center: Forwarding incoming email from your existing email address to Zendesk Support",
         url: "https://support.zendesk.com/hc/en-us/articles/4408886828698-Forwarding-incoming-email-from-your-existing-email-address-to-Zendesk-Support",
       },
       {
-        label: "Zendesk Help Center — Allowing Zendesk to send email on behalf of your email domain",
+        label: "Zendesk Help Center: Allowing Zendesk to send email on behalf of your email domain",
         url: "https://support.zendesk.com/hc/en-us/articles/4408832543770-Allowing-Zendesk-to-send-email-on-behalf-of-your-email-domain",
       },
       {
-        label: "Zendesk Help Center — Digitally signing your email with DKIM",
+        label: "Zendesk Help Center: Digitally signing your email with DKIM",
         url: "https://support.zendesk.com/hc/en-us/articles/4408822303386-Digitally-signing-your-email-with-DKIM",
       },
       {
-        label: "Zendesk Help Center — Causes for ticket suspension",
+        label: "Zendesk Help Center: Causes for ticket suspension",
         url: "https://support.zendesk.com/hc/en-us/articles/4408828416282-Causes-for-ticket-suspension",
       },
       {
-        label: "Zendesk Help Center — Workflow: Route tickets to groups based on support address",
+        label: "Zendesk Help Center: Workflow: Route tickets to groups based on support address",
         url: "https://support.zendesk.com/hc/en-us/articles/4408823834394-Workflow-Route-tickets-to-groups-based-on-support-address",
       },
       {
-        label: "Zendesk Help Center — Configuring email autoreplies to recommend articles",
+        label: "Zendesk Help Center: Configuring email autoreplies to recommend articles",
         url: "https://support.zendesk.com/hc/en-us/articles/4408825385242-Configuring-email-autoreplies-to-recommend-articles",
       },
       {
-        label: "Freshdesk Support — Converting support emails into tickets",
+        label: "Freshdesk Support: Converting support emails into tickets",
         url: "https://support.freshdesk.com/support/solutions/articles/37541-set-up-your-support-email",
       },
       {
-        label: "Freshdesk Support — Email domain verification using DKIM records",
+        label: "Freshdesk Support: Email domain verification using DKIM records",
         url: "https://support.freshdesk.com/support/solutions/articles/223779-configuring-dkim-records",
       },
     ],
@@ -1345,35 +1345,35 @@ export const servicesPages: TranslatedPage[] = [
     ],
     sources: [
       {
-        label: "AWS Prescriptive Guidance — Understanding Retrieval Augmented Generation",
+        label: "AWS Prescriptive Guidance: Understanding Retrieval Augmented Generation",
         url: "https://docs.aws.amazon.com/prescriptive-guidance/latest/retrieval-augmented-generation-options/what-is-rag.html",
       },
       {
-        label: "Zendesk Help Center — Organizing knowledge base content in categories and sections",
+        label: "Zendesk Help Center: Organizing knowledge base content in categories and sections",
         url: "https://support.zendesk.com/hc/en-us/articles/4408845897370-Organizing-knowledge-base-content-in-categories-and-sections",
       },
       {
-        label: "Zendesk Help Center — Generative replies in AI agents FAQs",
+        label: "Zendesk Help Center: Generative replies in AI agents FAQs",
         url: "https://support.zendesk.com/hc/en-us/articles/8357756420506-Generative-replies-in-AI-agents-FAQs",
       },
       {
-        label: "Zendesk Help Center — About article verification and how it works",
+        label: "Zendesk Help Center: About article verification and how it works",
         url: "https://support.zendesk.com/hc/en-us/articles/5588297664666-About-article-verification-and-how-it-works",
       },
       {
-        label: "Freshdesk Support — Create categories, folders and articles in your knowledge base",
+        label: "Freshdesk Support: Create categories, folders and articles in your knowledge base",
         url: "https://support.freshdesk.com/support/solutions/articles/37611-create-and-organize-knowledge-base",
       },
       {
-        label: "Freshdesk Support — Write Freddy AI–optimised knowledge content",
+        label: "Freshdesk Support: Write Freddy AI–optimised knowledge content",
         url: "https://support.freshdesk.com/support/solutions/articles/50000011859-write-freddy-ai-optimised-knowledge-content",
       },
       {
-        label: "Atlassian Support — Link a Confluence space to your knowledge base",
+        label: "Atlassian Support: Link a Confluence space to your knowledge base",
         url: "https://support.atlassian.com/jira-service-management-cloud/docs/link-confluence-spaces-to-your-service-project/",
       },
       {
-        label: "Atlassian Support — Find out how your knowledge base articles are performing",
+        label: "Atlassian Support: Find out how your knowledge base articles are performing",
         url: "https://support.atlassian.com/jira-service-management-cloud/docs/how-are-my-knowledge-base-articles-performing/",
       },
     ],
