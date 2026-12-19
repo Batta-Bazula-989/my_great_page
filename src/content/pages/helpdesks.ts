@@ -186,35 +186,35 @@ export const helpdeskPages: SeoPageContent[] = [
     ],
     sources: [
       {
-        label: "Zendesk Help Center — About automations and how they work",
+        label: "Zendesk Help Center: About automations and how they work",
         url: "https://support.zendesk.com/hc/en-us/articles/4408832701850-About-automations-and-how-they-work",
       },
       {
-        label: "Zendesk Help Center — About Zendesk triggers and how they work",
+        label: "Zendesk Help Center: About Zendesk triggers and how they work",
         url: "https://support.zendesk.com/hc/en-us/articles/4408822236058-About-Zendesk-triggers-and-how-they-work",
       },
       {
-        label: "Zendesk Help Center — Creating macros for repetitive ticket responses and actions",
+        label: "Zendesk Help Center: Creating macros for repetitive ticket responses and actions",
         url: "https://support.zendesk.com/hc/en-us/articles/4408844187034-Creating-macros-for-repetitive-ticket-responses-and-actions",
       },
       {
-        label: "Zendesk Help Center — Using the \"Hours since\" condition in automations",
+        label: "Zendesk Help Center: Using the \"Hours since\" condition in automations",
         url: "https://support.zendesk.com/hc/en-us/articles/4408836495130-Using-the-Hours-since-condition-in-automations",
       },
       {
-        label: "Zendesk Help Center — Managing trigger categories for ticket triggers",
+        label: "Zendesk Help Center: Managing trigger categories for ticket triggers",
         url: "https://support.zendesk.com/hc/en-us/articles/4408832263066-Managing-trigger-categories-for-ticket-triggers",
       },
       {
-        label: "Zendesk Help Center — Routing and automation options for incoming tickets",
+        label: "Zendesk Help Center: Routing and automation options for incoming tickets",
         url: "https://support.zendesk.com/hc/en-us/articles/4408831658650-Routing-and-automation-options-for-incoming-tickets",
       },
       {
-        label: "Zendesk Help Center — Creating webhooks to interact with third-party systems",
+        label: "Zendesk Help Center: Creating webhooks to interact with third-party systems",
         url: "https://support.zendesk.com/hc/en-us/articles/4408839108378-Creating-webhooks-to-interact-with-third-party-systems",
       },
       {
-        label: "Zendesk Developer Docs — Creating and updating tickets",
+        label: "Zendesk Developer Docs: Creating and updating tickets",
         url: "https://developer.zendesk.com/documentation/ticketing/managing-tickets/creating-and-updating-tickets/",
       },
     ],
@@ -397,35 +397,35 @@ export const helpdeskPages: SeoPageContent[] = [
     ],
     sources: [
       {
-        label: "Freshdesk Support — Overview of Automation Rules in Freshdesk",
+        label: "Freshdesk Support: Overview of Automation Rules in Freshdesk",
         url: "https://support.freshdesk.com/support/solutions/articles/207276-overview-of-automation-rules",
       },
       {
-        label: "Freshdesk Support — What has changed in Freshdesk Automations",
+        label: "Freshdesk Support: What has changed in Freshdesk Automations",
         url: "https://support.freshdesk.com/support/solutions/articles/50000000043-what-has-changed-in-freshdesk-automations",
       },
       {
-        label: "Freshdesk Support — Creating a new automation rule to run on ticket updates",
+        label: "Freshdesk Support: Creating a new automation rule to run on ticket updates",
         url: "https://support.freshdesk.com/support/solutions/articles/99047-automation-rules-that-run-on-ticket-updates",
       },
       {
-        label: "Freshdesk Support — Using webhooks in automation rules that run on ticket updates",
+        label: "Freshdesk Support: Using webhooks in automation rules that run on ticket updates",
         url: "https://support.freshdesk.com/support/solutions/articles/132589-using-webhooks-in-automation-rules-that-run-on-ticket-updates",
       },
       {
-        label: "Freshdesk Support — Automatic Ticket Assignment in Freshdesk Using Omniroute",
+        label: "Freshdesk Support: Automatic Ticket Assignment in Freshdesk Using Omniroute",
         url: "https://support.freshdesk.com/support/solutions/articles/196581-automatic-ticket-assignment-in-a-group-round-robin-",
       },
       {
-        label: "Freshdesk Support — Setting up load balanced ticket assignment",
+        label: "Freshdesk Support: Setting up load balanced ticket assignment",
         url: "https://support.freshdesk.com/support/solutions/articles/221919-setting-up-load-balanced-ticket-assignment",
       },
       {
-        label: "Freshdesk Support — Skill based ticket assignment for agents",
+        label: "Freshdesk Support: Skill based ticket assignment for agents",
         url: "https://support.freshdesk.com/support/solutions/articles/222692-setting-up-skill-based-ticket-assignment-matching-tickets-to-agents-with-expertise-",
       },
       {
-        label: "Freshdesk Developers — Freshdesk API v2",
+        label: "Freshdesk Developers: Freshdesk API v2",
         url: "https://developers.freshdesk.com/api/",
       },
     ],
@@ -596,35 +596,35 @@ export const helpdeskPages: SeoPageContent[] = [
     ],
     sources: [
       {
-        label: "Atlassian Support — Create automation flows in Jira",
+        label: "Atlassian Support: Create automation flows in Jira",
         url: "https://support.atlassian.com/cloud-automation/docs/create-and-edit-jira-automation-rules/",
       },
       {
-        label: "Atlassian Support — Jira automation triggers",
+        label: "Atlassian Support: Jira automation triggers",
         url: "https://support.atlassian.com/cloud-automation/docs/jira-automation-triggers/",
       },
       {
-        label: "Atlassian Support — Jira automation actions",
+        label: "Atlassian Support: Jira automation actions",
         url: "https://support.atlassian.com/cloud-automation/docs/jira-automation-actions/",
       },
       {
-        label: "Atlassian Support — Automation smart values: issues",
+        label: "Atlassian Support: Automation smart values: issues",
         url: "https://support.atlassian.com/cloud-automation/docs/jira-smart-values-issues/",
       },
       {
-        label: "Atlassian Support — What are queues?",
+        label: "Atlassian Support: What are queues?",
         url: "https://support.atlassian.com/jira-service-management-cloud/docs/what-are-queues/",
       },
       {
-        label: "Atlassian Support — What's the difference between request types and work types?",
+        label: "Atlassian Support: What's the difference between request types and work types?",
         url: "https://support.atlassian.com/jira-service-management-cloud/docs/whats-the-difference-between-request-types-and-issue-types/",
       },
       {
-        label: "Atlassian Support — Set up SLA conditions",
+        label: "Atlassian Support: Set up SLA conditions",
         url: "https://support.atlassian.com/jira-service-management-cloud/docs/set-up-sla-conditions/",
       },
       {
-        label: "Atlassian Support — How is your automation usage calculated",
+        label: "Atlassian Support: How is your automation usage calculated",
         url: "https://support.atlassian.com/cloud-automation/docs/how-is-my-usage-calculated/",
       },
     ],
@@ -787,35 +787,35 @@ export const helpdeskPages: SeoPageContent[] = [
     ],
     sources: [
       {
-        label: "Slack Help Center — Build a workflow: Create a workflow in Slack",
+        label: "Slack Help Center: Build a workflow: Create a workflow in Slack",
         url: "https://slack.com/help/articles/17542172840595-Build-a-workflow--Create-a-workflow-in-Slack",
       },
       {
-        label: "Slack Developer Docs — Sending messages using incoming webhooks",
+        label: "Slack Developer Docs: Sending messages using incoming webhooks",
         url: "https://docs.slack.dev/messaging/sending-messages-using-incoming-webhooks/",
       },
       {
-        label: "Slack Developer Docs — Rate limits",
+        label: "Slack Developer Docs: Rate limits",
         url: "https://docs.slack.dev/apis/web-api/rate-limits/",
       },
       {
-        label: "Slack API — Tutorial: Hello World Slack app using Bolt",
+        label: "Slack API: Tutorial: Hello World Slack app using Bolt",
         url: "https://api.slack.com/tutorials/tracks/hello-world-bolt",
       },
       {
-        label: "Slack Help Center — Use Slack Connect to work with other companies in channels",
+        label: "Slack Help Center: Use Slack Connect to work with other companies in channels",
         url: "https://slack.com/help/articles/360035092414-Use-Slack-Connect-to-work-with-other-companies-in-channels",
       },
       {
-        label: "Zendesk Help Center — Using the Slack for Zendesk Support integration",
+        label: "Zendesk Help Center: Using the Slack for Zendesk Support integration",
         url: "https://support.zendesk.com/hc/en-us/articles/4408843621530-Using-the-Slack-for-Zendesk-Support-integration",
       },
       {
-        label: "Freshdesk Support — Simplifying collaboration using the latest Slack app",
+        label: "Freshdesk Support: Simplifying collaboration using the latest Slack app",
         url: "https://support.freshdesk.com/support/solutions/articles/50000001687-simplifying-collaboration-using-the-latest-slack-app",
       },
       {
-        label: "Atlassian Support — Set up chat in Slack (Jira Service Management)",
+        label: "Atlassian Support: Set up chat in Slack (Jira Service Management)",
         url: "https://support.atlassian.com/jira-service-management-cloud/docs/set-up-chat/",
       },
     ],
@@ -1003,35 +1003,35 @@ export const helpdeskPages: SeoPageContent[] = [
     ],
     sources: [
       {
-        label: "Intercom Help — Workflows explained",
+        label: "Intercom Help: Workflows explained",
         url: "https://www.intercom.com/help/en/articles/7836459-workflows-explained",
       },
       {
-        label: "Intercom Help — Using actions in Workflows",
+        label: "Intercom Help: Using actions in Workflows",
         url: "https://www.intercom.com/help/en/articles/7836466-using-actions-in-workflows",
       },
       {
-        label: "Intercom Help — Balanced assignment deep dive",
+        label: "Intercom Help: Balanced assignment deep dive",
         url: "https://www.intercom.com/help/en/articles/6553774-balanced-assignment-deep-dive",
       },
       {
-        label: "Intercom Help — Fin AI Agent FAQs",
+        label: "Intercom Help: Fin AI Agent FAQs",
         url: "https://www.intercom.com/help/en/articles/7837535-fin-ai-agent-faqs",
       },
       {
-        label: "Intercom Help — Set up Slack notifications",
+        label: "Intercom Help: Set up Slack notifications",
         url: "https://www.intercom.com/help/en/articles/12556780-set-up-slack-notifications",
       },
       {
-        label: "Intercom Help — Jira for Tickets app",
+        label: "Intercom Help: Jira for Tickets app",
         url: "https://www.intercom.com/help/en/articles/7918909-jira-for-tickets-app",
       },
       {
-        label: "Intercom Developers — Set up Webhooks",
+        label: "Intercom Developers: Set up Webhooks",
         url: "https://developers.intercom.com/docs/webhooks/setting-up-webhooks",
       },
       {
-        label: "Intercom Developers — Reply to a conversation",
+        label: "Intercom Developers: Reply to a conversation",
         url: "https://developers.intercom.com/docs/references/rest-api/api.intercom.io/conversations/replyconversation",
       },
     ],
@@ -1238,35 +1238,35 @@ export const helpdeskPages: SeoPageContent[] = [
     ],
     sources: [
       {
-        label: "HubSpot Knowledge Base — Connect channels to help desk",
+        label: "HubSpot Knowledge Base: Connect channels to help desk",
         url: "https://knowledge.hubspot.com/help-desk/connect-channels-to-help-desk",
       },
       {
-        label: "HubSpot Knowledge Base — Set up and manage object pipelines",
+        label: "HubSpot Knowledge Base: Set up and manage object pipelines",
         url: "https://knowledge.hubspot.com/object-settings/set-up-and-customize-pipelines",
       },
       {
-        label: "HubSpot Knowledge Base — Set SLA goals in help desk",
+        label: "HubSpot Knowledge Base: Set SLA goals in help desk",
         url: "https://knowledge.hubspot.com/help-desk/set-sla-goals-in-help-desk",
       },
       {
-        label: "HubSpot Knowledge Base — Choose your workflow actions",
+        label: "HubSpot Knowledge Base: Choose your workflow actions",
         url: "https://knowledge.hubspot.com/workflows/choose-your-workflow-actions",
       },
       {
-        label: "HubSpot Knowledge Base — Use webhooks with HubSpot workflows",
+        label: "HubSpot Knowledge Base: Use webhooks with HubSpot workflows",
         url: "https://knowledge.hubspot.com/workflows/how-do-i-use-webhooks-with-hubspot-workflows",
       },
       {
-        label: "HubSpot Knowledge Base — Choose your rule-based chatbot actions",
+        label: "HubSpot Knowledge Base: Choose your rule-based chatbot actions",
         url: "https://knowledge.hubspot.com/chatflows/a-guide-to-bot-actions",
       },
       {
-        label: "HubSpot Developers — Tickets API",
+        label: "HubSpot Developers: Tickets API",
         url: "https://developers.hubspot.com/docs/api-reference/latest/crm/objects/tickets/guide",
       },
       {
-        label: "HubSpot Developers — Webhooks API guide",
+        label: "HubSpot Developers: Webhooks API guide",
         url: "https://developers.hubspot.com/docs/api-reference/latest/webhooks/guide",
       },
     ],
