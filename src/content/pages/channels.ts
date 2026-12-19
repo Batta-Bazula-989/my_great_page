@@ -172,35 +172,35 @@ export const channelPages: SeoPageContent[] = [
     ],
     sources: [
       {
-        label: "Meta for Developers — About the WhatsApp Business Platform",
+        label: "Meta for Developers: About the WhatsApp Business Platform",
         url: "https://developers.facebook.com/documentation/business-messaging/whatsapp/about-the-platform",
       },
       {
-        label: "Meta for Developers — Onboard WhatsApp Business app users",
+        label: "Meta for Developers: Onboard WhatsApp Business app users",
         url: "https://developers.facebook.com/documentation/business-messaging/whatsapp/embedded-signup/onboarding-business-app-users/",
       },
       {
-        label: "Meta for Developers — Service messages",
+        label: "Meta for Developers: Service messages",
         url: "https://developers.facebook.com/documentation/business-messaging/whatsapp/messages/send-messages",
       },
       {
-        label: "Meta for Developers — Template fundamentals",
+        label: "Meta for Developers: Template fundamentals",
         url: "https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/overview",
       },
       {
-        label: "Meta for Developers — Pricing on the WhatsApp Business Platform",
+        label: "Meta for Developers: Pricing on the WhatsApp Business Platform",
         url: "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing",
       },
       {
-        label: "Meta for Developers — Get opt-in for WhatsApp",
+        label: "Meta for Developers: Get opt-in for WhatsApp",
         url: "https://developers.facebook.com/documentation/business-messaging/whatsapp/getting-opt-in",
       },
       {
-        label: "Zendesk Help Center — Adding WhatsApp channels to the Agent Workspace",
+        label: "Zendesk Help Center: Adding WhatsApp channels to the Agent Workspace",
         url: "https://support.zendesk.com/hc/en-us/articles/4408842821786-Adding-WhatsApp-channels-to-the-Agent-Workspace",
       },
       {
-        label: "Freshdesk Support — WhatsApp Business integration for Freshdesk",
+        label: "Freshdesk Support: WhatsApp Business integration for Freshdesk",
         url: "https://support.freshdesk.com/support/solutions/articles/238137-whatsapp-for-freshdesk-business-integration",
       },
     ],
@@ -362,35 +362,35 @@ export const channelPages: SeoPageContent[] = [
     ],
     sources: [
       {
-        label: "Telegram — Bots: An introduction for developers",
+        label: "Telegram: Bots: An introduction for developers",
         url: "https://core.telegram.org/bots",
       },
       {
-        label: "Telegram — Telegram Bot API",
+        label: "Telegram: Telegram Bot API",
         url: "https://core.telegram.org/bots/api",
       },
       {
-        label: "Telegram — From BotFather to 'Hello World'",
+        label: "Telegram: From BotFather to 'Hello World'",
         url: "https://core.telegram.org/bots/tutorial",
       },
       {
-        label: "Telegram — Marvin's Marvellous Guide to All Things Webhook",
+        label: "Telegram: Marvin's Marvellous Guide to All Things Webhook",
         url: "https://core.telegram.org/bots/webhooks",
       },
       {
-        label: "Telegram — Telegram Bot Features",
+        label: "Telegram: Telegram Bot Features",
         url: "https://core.telegram.org/bots/features",
       },
       {
-        label: "Telegram — Bots FAQ",
+        label: "Telegram: Bots FAQ",
         url: "https://core.telegram.org/bots/faq",
       },
       {
-        label: "Telegram — Connected business bots",
+        label: "Telegram: Connected business bots",
         url: "https://core.telegram.org/api/bots/connected-business-bots",
       },
       {
-        label: "Zendesk Help Center — Adding Sunshine Conversations channels to the Zendesk Agent Workspace",
+        label: "Zendesk Help Center: Adding Sunshine Conversations channels to the Zendesk Agent Workspace",
         url: "https://support.zendesk.com/hc/en-us/articles/4408836484378-Adding-Sunshine-Conversations-channels-to-the-Zendesk-Agent-Workspace",
       },
     ],
@@ -561,35 +561,35 @@ export const channelPages: SeoPageContent[] = [
     ],
     sources: [
       {
-        label: "Meta for Developers — Send a message (Messenger Platform)",
+        label: "Meta for Developers: Send a message (Messenger Platform)",
         url: "https://developers.facebook.com/documentation/business-messaging/messenger-platform/send-messages",
       },
       {
-        label: "Meta for Developers — Message tags (Send API)",
+        label: "Meta for Developers: Message tags (Send API)",
         url: "https://developers.facebook.com/docs/messenger-platform/send-messages/message-tags/",
       },
       {
-        label: "Meta for Developers — Messenger Platform and IG Messaging API policy",
+        label: "Meta for Developers: Messenger Platform and IG Messaging API policy",
         url: "https://developers.facebook.com/documentation/business-messaging/messenger-platform/policy",
       },
       {
-        label: "Meta for Developers — Webhooks for Messenger Platform",
+        label: "Meta for Developers: Webhooks for Messenger Platform",
         url: "https://developers.facebook.com/documentation/business-messaging/messenger-platform/webhooks",
       },
       {
-        label: "Meta for Developers — messaging_handovers webhook event reference",
+        label: "Meta for Developers: messaging_handovers webhook event reference",
         url: "https://developers.facebook.com/documentation/business-messaging/messenger-platform/webhooks/webhook-events/messaging_handovers",
       },
       {
-        label: "Meta for Developers — Messenger Platform changelog",
+        label: "Meta for Developers: Messenger Platform changelog",
         url: "https://developers.facebook.com/docs/messenger-platform/changelog/",
       },
       {
-        label: "Meta for Developers — Persistent menu",
+        label: "Meta for Developers: Persistent menu",
         url: "https://developers.facebook.com/documentation/business-messaging/messenger-platform/send-messages/persistent-menu",
       },
       {
-        label: "Zendesk Help Center — Adding Facebook Messenger channels",
+        label: "Zendesk Help Center: Adding Facebook Messenger channels",
         url: "https://support.zendesk.com/hc/en-us/articles/4408835753370-Adding-Facebook-Messenger-channels",
       },
     ],
@@ -739,35 +739,35 @@ export const channelPages: SeoPageContent[] = [
     ],
     sources: [
       {
-        label: "Meta for Developers — Instagram API with Instagram Login: Send Messages",
+        label: "Meta for Developers: Instagram API with Instagram Login: Send Messages",
         url: "https://developers.facebook.com/docs/instagram-platform/instagram-api-with-instagram-login/messaging-api/",
       },
       {
-        label: "Meta for Developers — Instagram Platform overview",
+        label: "Meta for Developers: Instagram Platform overview",
         url: "https://developers.facebook.com/docs/instagram-platform/overview/",
       },
       {
-        label: "Meta for Developers — Instagram Messaging: Human Agent Escalation",
+        label: "Meta for Developers: Instagram Messaging: Human Agent Escalation",
         url: "https://developers.facebook.com/documentation/business-messaging/instagram-messaging/features/human-agent-escalation",
       },
       {
-        label: "Meta for Developers — Send a message (Messenger Platform, private replies)",
+        label: "Meta for Developers: Send a message (Messenger Platform, private replies)",
         url: "https://developers.facebook.com/documentation/business-messaging/messenger-platform/send-messages",
       },
       {
-        label: "Meta for Developers — Using ig.me Links",
+        label: "Meta for Developers: Using ig.me Links",
         url: "https://developers.facebook.com/documentation/business-messaging/instagram-messaging/features/ig-me-links",
       },
       {
-        label: "Meta for Developers — Messenger Platform changelog",
+        label: "Meta for Developers: Messenger Platform changelog",
         url: "https://developers.facebook.com/docs/messenger-platform/changelog/",
       },
       {
-        label: "Instagram Help Center — Set up a professional Instagram account",
+        label: "Instagram Help Center: Set up a professional Instagram account",
         url: "https://help.instagram.com/502981923235522",
       },
       {
-        label: "Zendesk Help Center — Adding and configuring the Instagram Direct channel",
+        label: "Zendesk Help Center: Adding and configuring the Instagram Direct channel",
         url: "https://support.zendesk.com/hc/en-us/articles/4408835013018-Adding-and-configuring-Instagram-Direct",
       },
     ],
@@ -924,35 +924,35 @@ export const channelPages: SeoPageContent[] = [
     ],
     sources: [
       {
-        label: "Zendesk Help Center — Installing the Web Widget for messaging",
+        label: "Zendesk Help Center: Installing the Web Widget for messaging",
         url: "https://support.zendesk.com/hc/en-us/articles/4500748175258-Installing-the-Web-Widget-for-messaging",
       },
       {
-        label: "Zendesk Help Center — Configuring messaging responses and business hours",
+        label: "Zendesk Help Center: Configuring messaging responses and business hours",
         url: "https://support.zendesk.com/hc/en-us/articles/4500737327258-Configuring-messaging-responses-and-business-hours",
       },
       {
-        label: "Zendesk Help Center — Workflow recipe: Using an AI agent to collect customer info and immediately escalate to a human agent",
+        label: "Zendesk Help Center: Workflow recipe: Using an AI agent to collect customer info and immediately escalate to a human agent",
         url: "https://support.zendesk.com/hc/en-us/articles/10412442245914-Workflow-recipe-Using-an-AI-agent-to-collect-customer-info-and-immediately-escalate-to-a-human-agent",
       },
       {
-        label: "Freshworks Support — Install Freshchat on your web/apps",
+        label: "Freshworks Support: Install Freshchat on your web/apps",
         url: "https://crmsupport.freshworks.com/support/solutions/articles/50000004353-embed-the-freshchat-widget-on-your-website",
       },
       {
-        label: "Freshworks Support — Gracefully handover conversations from bots to your Freshchat agents",
+        label: "Freshworks Support: Gracefully handover conversations from bots to your Freshchat agents",
         url: "https://crmsupport.freshworks.com/support/solutions/articles/50000004659-assigning-bot-conversations-to-your-agents",
       },
       {
-        label: "Freshdesk Support — Configure handover settings for AI Agents",
+        label: "Freshdesk Support: Configure handover settings for AI Agents",
         url: "https://support.freshdesk.com/support/solutions/articles/50000012026-configure-handover-settings-for-ai-agents",
       },
       {
-        label: "W3C — Web Content Accessibility Guidelines (WCAG) 2.2",
+        label: "W3C: Web Content Accessibility Guidelines (WCAG) 2.2",
         url: "https://www.w3.org/TR/WCAG22/",
       },
       {
-        label: "W3C — ARIA23: Using role=log to identify sequential information updates",
+        label: "W3C: ARIA23: Using role=log to identify sequential information updates",
         url: "https://www.w3.org/WAI/WCAG21/Techniques/aria/ARIA23",
       },
     ],
@@ -1116,39 +1116,39 @@ export const channelPages: SeoPageContent[] = [
     ],
     sources: [
       {
-        label: "Twilio Docs — Twilio's request to your incoming message Webhook URL",
+        label: "Twilio Docs: Twilio's request to your incoming message Webhook URL",
         url: "https://www.twilio.com/docs/messaging/guides/webhook-request",
       },
       {
-        label: "Twilio Docs — Programmable Messaging and A2P 10DLC",
+        label: "Twilio Docs: Programmable Messaging and A2P 10DLC",
         url: "https://www.twilio.com/docs/messaging/compliance/a2p-10dlc",
       },
       {
-        label: "Twilio Docs — Error 30034: US A2P 10DLC - Message from an Unregistered Number",
+        label: "Twilio Docs: Error 30034: US A2P 10DLC - Message from an Unregistered Number",
         url: "https://www.twilio.com/docs/api/errors/30034",
       },
       {
-        label: "Twilio Docs — Error 30032: Toll-Free Number Has Not Been Verified",
+        label: "Twilio Docs: Error 30032: Toll-Free Number Has Not Been Verified",
         url: "https://www.twilio.com/docs/api/errors/30032",
       },
       {
-        label: "Twilio Docs — Customize users' opt-in and opt-out experience with Advanced Opt-Out",
+        label: "Twilio Docs: Customize users' opt-in and opt-out experience with Advanced Opt-Out",
         url: "https://www.twilio.com/docs/messaging/tutorials/advanced-opt-out",
       },
       {
-        label: "Twilio Docs — How long can a message be?",
+        label: "Twilio Docs: How long can a message be?",
         url: "https://www.twilio.com/docs/glossary/what-sms-character-limit",
       },
       {
-        label: "FCC — FCC 24-24 Report and Order on revoking consent under the TCPA",
+        label: "FCC: FCC 24-24 Report and Order on revoking consent under the TCPA",
         url: "https://docs.fcc.gov/public/attachments/FCC-24-24A1.pdf",
       },
       {
-        label: "FCC — FCC 26-67 Report and Order on revocation of consent (2026)",
+        label: "FCC: FCC 26-67 Report and Order on revocation of consent (2026)",
         url: "https://docs.fcc.gov/public/attachments/FCC-26-67A1.pdf",
       },
       {
-        label: "Zendesk Help Center — Getting started with Text",
+        label: "Zendesk Help Center: Getting started with Text",
         url: "https://support.zendesk.com/hc/en-us/articles/4408823788314-Getting-started-with-Text",
       },
     ],
@@ -1322,27 +1322,27 @@ export const channelPages: SeoPageContent[] = [
     ],
     sources: [
       {
-        label: "Viber Developers — Viber REST API",
+        label: "Viber Developers: Viber REST API",
         url: "https://developers.viber.com/docs/api/rest-bot-api/",
       },
       {
-        label: "Viber Developers — Keyboards",
+        label: "Viber Developers: Keyboards",
         url: "https://developers.viber.com/docs/tools/keyboards/",
       },
       {
-        label: "Viber Developers — DeepLinks",
+        label: "Viber Developers: DeepLinks",
         url: "https://developers.viber.com/docs/tools/deep-links/",
       },
       {
-        label: "Viber Developers — API Access White Paper",
+        label: "Viber Developers: API Access White Paper",
         url: "https://developers.viber.com/docs/general/api-access-white-paper/",
       },
       {
-        label: "Zendesk Help Center — Adding Sunshine Conversations channels to the Zendesk Agent Workspace",
+        label: "Zendesk Help Center: Adding Sunshine Conversations channels to the Zendesk Agent Workspace",
         url: "https://support.zendesk.com/hc/en-us/articles/4408836484378-Adding-Sunshine-Conversations-channels-to-the-Zendesk-Agent-Workspace",
       },
       {
-        label: "Zendesk Help Center — What is Sunshine Conversations and how does it work?",
+        label: "Zendesk Help Center: What is Sunshine Conversations and how does it work?",
         url: "https://support.zendesk.com/hc/en-us/articles/6380323137306-What-is-Sunshine-Conversations-and-how-does-it-work",
       },
     ],
