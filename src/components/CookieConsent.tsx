@@ -7,20 +7,23 @@ import { CONSENT_EVENT, CONSENT_OPEN_EVENT, CONSENT_STORAGE_KEY } from "@/lib/co
 
 declare global {
   interface Window {
-    gtag?: (...args: unknown[]) => void;
+    // Both set by the inline script in index.html.
+    loadTagManager?: () => void;
+    tagManagerLoaded?: boolean;
     dataLayer?: Record<string, unknown>[];
   }
 }
 
-function updateConsent(granted: boolean) {
-  const state = granted ? "granted" : "denied";
-  if (typeof window.gtag === "function") {
-    window.gtag("consent", "update", {
-      analytics_storage: state,
-      ad_storage: state,
-      ad_user_data: state,
-      ad_personalization: state,
-    });
+// Google's analytics and ad cookies, set on the registrable domain or on the host.
+function clearGoogleCookies() {
+  const { hostname } = window.location;
+  const domains = ["", hostname, `.${hostname.split(".").slice(-2).join(".")}`];
+  for (const pair of document.cookie.split(";")) {
+    const name = pair.split("=")[0].trim();
+    if (!/^_(ga|gid|gat|gcl)/.test(name)) continue;
+    for (const domain of domains) {
+      document.cookie = `${name}=; path=/; max-age=0${domain && `; domain=${domain}`}`;
+    }
   }
 }
 
@@ -31,11 +34,8 @@ const CookieConsent = () => {
 
   useEffect(() => {
     const stored = localStorage.getItem(CONSENT_STORAGE_KEY);
-    if (!stored) {
-      setVisible(true);
-    } else if (stored === "granted") {
-      updateConsent(true);
-    }
+    if (!stored) setVisible(true);
+    if (stored !== "granted") clearGoogleCookies();
     // Withdrawing consent must be as easy as giving it: the privacy page can open the bar again.
     const reopen = () => setVisible(true);
     window.addEventListener(CONSENT_OPEN_EVENT, reopen);
@@ -44,7 +44,14 @@ const CookieConsent = () => {
 
   const decide = (granted: boolean) => {
     localStorage.setItem(CONSENT_STORAGE_KEY, granted ? "granted" : "denied");
-    updateConsent(granted);
+    if (granted) {
+      window.loadTagManager?.();
+    } else if (window.tagManagerLoaded) {
+      // Consent withdrawn. A loaded tag can't be unloaded, so start again without it. The cookies are
+      // cleared after the reload (above), because Analytics writes them again as the page unloads.
+      window.location.reload();
+      return;
+    }
     setVisible(false);
     window.dispatchEvent(new Event(CONSENT_EVENT));
   };

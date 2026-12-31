@@ -5,9 +5,9 @@ import { EMAIL } from "@/lib/links";
 
 // Plain-language privacy policy. Describes only what this site actually does: the booking form (sent to
 // Telegram through the site's server), Calendly for picking a time, Google Tag Manager with Google
-// Analytics and Google Ads measurement behind the cookie bar (Consent Mode), fonts from Google Fonts, and
+// Analytics and Google Ads measurement, loaded only after Accept in the cookie bar, fonts from Google Fonts, and
 // hosting on Railway behind Cloudflare. Update it whenever one of those changes.
-const UPDATED = "4 December 2026";
+const UPDATED = "31 December 2026";
 const PHONE = "+380984709579";
 
 const H2 = ({ children }: { children: ReactNode }) => (
@@ -97,9 +97,9 @@ const Privacy = () => {
               conversion event (meeting method and package only, not your name or contact details).
             </p>
             <p className="mb-3">
-              These tags only use analytics and advertising cookies after you click Accept in the cookie bar. Until then, Google
-              Consent Mode tells them that analytics storage, ad storage, ad user data and ad personalization are denied. Legal
-              basis: your consent (Article 6(1)(a) GDPR). You can change your choice at any time:
+              Tag Manager and these tags load only after you click Accept in the cookie bar. Until then, or if you decline, none
+              of them load and they send nothing to Google. If you withdraw your consent, the page reloads without them and their
+              cookies are deleted. Legal basis: your consent (Article 6(1)(a) GDPR). You can change your choice at any time:
             </p>
             <button
               type="button"
@@ -130,7 +130,7 @@ const Privacy = () => {
             <H2>Who receives your data</H2>
             <ul className="list-disc pl-5 space-y-2 text-foreground/80">
               <li>Cloudflare (content delivery and security) and Railway (hosting): every visit.</li>
-              <li>Google: every visit for Tag Manager and fonts; Analytics and Ads measurement only with your consent.</li>
+              <li>Google: every visit for fonts; Tag Manager, Analytics and Ads measurement only with your consent.</li>
               <li>Telegram: booking requests, and messages you send me there.</li>
               <li>Calendly, and Zoom or Google Meet: if you book a video call.</li>
             </ul>

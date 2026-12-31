@@ -1,8 +1,9 @@
 <!doctype html>
 <html lang="en">
 <head>
-    <!-- Consent Mode: analytics and ad storage stay off until the visitor accepts in the cookie bar
-         (src/components/CookieConsent.tsx). Must run before Tag Manager loads. -->
+    <!-- Tag Manager loads only after the visitor accepts in the cookie bar (src/components/CookieConsent.tsx),
+         on this visit or an earlier one. Until then nothing is requested from it. Consent Mode is still set,
+         so the tags know what was granted once they load. -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
@@ -12,24 +13,25 @@
         ad_user_data: 'denied',
         ad_personalization: 'denied'
       });
+      window.loadTagManager = function () {
+        if (window.tagManagerLoaded) return;
+        window.tagManagerLoaded = true;
+        gtag('consent', 'update', {
+          ad_storage: 'granted',
+          analytics_storage: 'granted',
+          ad_user_data: 'granted',
+          ad_personalization: 'granted'
+        });
+        dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-MVTQKKSN';
+        document.head.appendChild(s);
+      };
       try {
-        if (localStorage.getItem('cookie_consent') === 'granted') {
-          gtag('consent', 'update', {
-            ad_storage: 'granted',
-            analytics_storage: 'granted',
-            ad_user_data: 'granted',
-            ad_personalization: 'granted'
-          });
-        }
+        if (localStorage.getItem('cookie_consent') === 'granted') loadTagManager();
       } catch (e) {}
     </script>
-    <!-- Google Tag Manager -->
-    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-    })(window,document,'script','dataLayer','GTM-MVTQKKSN');</script>
-    <!-- End Google Tag Manager -->
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
@@ -148,10 +150,6 @@
 </head>
 
 <body>
-<!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MVTQKKSN"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
 <div id="root"></div>
 <noscript>
   <h1>Lead, CRM and support automation for small B2B teams</h1>
