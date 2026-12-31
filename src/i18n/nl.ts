@@ -159,7 +159,7 @@ const nl: Dictionary = {
     ],
   },
   pricing: {
-    title: "Automatiseringspakketten tegen vaste prijs",
+    title: "Automatiserings\u00ADpakketten tegen vaste prijs",
     intro: "Eén prijs, één keer betaald. Geen abonnement.",
     oneTimeFee: "eenmalig",
     cta: "Vraag ernaar in een Health Check",
