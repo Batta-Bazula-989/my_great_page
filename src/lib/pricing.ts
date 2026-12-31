@@ -39,6 +39,9 @@ export const PACKAGES: Package[] = [
   { id: "supportAutomation", prices: { USD: 400, EUR: 360, PLN: 1550, SEK: 4000 }, isMinimum: true },
 ];
 
+// The packages the homepage shows (PricingSection). Its structured data lists these and no others.
+export const HOME_PACKAGES: readonly PackageId[] = ["leadScoring", "crmIntegration", "supportAutomation", "custom"];
+
 export const CURRENCY: Record<Locale, Currency> = {
   en: "USD",
   de: "EUR",

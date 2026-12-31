@@ -9,7 +9,7 @@ import { contentModuleFile, seedPages } from "./content/load";
 import type { Locale, TranslatedPage } from "./content/types";
 import { format } from "./i18n";
 import { dictionaries } from "./i18n/all";
-import { CURRENCY, PACKAGES, formatMoney } from "./lib/pricing";
+import { CURRENCY, HOME_PACKAGES, PACKAGES, formatMoney, packageById, planIndex } from "./lib/pricing";
 import { TOOL_IDS, TOOL_UPDATED, toolPath, toolsPath, type ToolId } from "./tools/registry";
 import { BLOG_PATH, DEFAULT_LOCALE, LOCALES, guidesIndexed, localeInfo, localePath } from "./i18n/config";
 import { sitePagesByLocale } from "./content/site/all";
@@ -139,11 +139,13 @@ const homeJsonLd = (locale: Locale): object[] => {
             price: 0,
             priceCurrency,
           },
-          ...PACKAGES.map((pkg, i) => {
+          ...HOME_PACKAGES.map((id) => {
+            const pkg = packageById(id);
+            const plan = t.pricing.plans[planIndex(id)];
             const amount = pkg.prices[priceCurrency];
             return {
               "@type": "Offer",
-              itemOffered: { "@type": "Service", name: t.pricing.plans[i].name, description: t.pricing.plans[i].description },
+              itemOffered: { "@type": "Service", name: plan.name, description: plan.description },
               ...(pkg.isMinimum
                 ? { priceSpecification: { "@type": "PriceSpecification", priceCurrency, minPrice: amount } }
                 : { price: amount, priceCurrency }),
