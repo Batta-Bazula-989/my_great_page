@@ -73,7 +73,7 @@ const nl: SitePages = {
               "Jouw accounts, jouw data. Standaard draait de automatisering in je eigen accounts voor CRM, helpdesk, automatisering en AI, en alles is van jou.",
               "Volledige documentatie en overdracht, zodat je team kan onderhouden wat ik bouw. Je zit nergens aan vast.",
               "Eerlijke antwoorden. Is iets het automatiseren niet waard, dan zeg ik dat.",
-              "30 dagen ondersteuning na de livegang. Gaat er in die periode iets kapot, dan los ik het op.",
+              "30 dagen gratis herstel. Gaat iets wat ik heb gebouwd binnen 30 dagen na de livegang kapot, dan los ik het gratis op.",
             ],
           },
         ],
@@ -331,7 +331,7 @@ const nl: SitePages = {
         },
         {
           q: "Wat gebeurt er na de livegang?",
-          a: "30 dagen ondersteuning zijn inbegrepen: gaat er iets kapot, dan los ik het op. Je krijgt documentatie, zodat je team de automatisering kan onderhouden; doorlopende ondersteuning is beschikbaar, maar optioneel.",
+          a: "30 dagen gratis herstel. Gaat iets wat ik heb gebouwd binnen 30 dagen na de livegang kapot, dan los ik het gratis op. Je krijgt documentatie, zodat je team de automatisering kan onderhouden; doorlopende ondersteuning is beschikbaar, maar optioneel.",
         },
       ],
     },

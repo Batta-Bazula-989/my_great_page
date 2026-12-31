@@ -79,7 +79,7 @@ const fr: SitePages = {
               "Vos comptes, vos données. Par défaut, l'automatisation tourne dans vos propres comptes CRM, helpdesk, d'automatisation et d'IA, et tout vous appartient.",
               "Documentation complète et passation, pour que votre équipe puisse maintenir ce que je construis. Vous n'êtes pas captif.",
               "Des réponses franches. Si quelque chose ne vaut pas la peine d'être automatisé, je vous le dirai.",
-              "30 jours de support après le lancement. Si quelque chose casse pendant cette période, je le répare.",
+              "30 jours de corrections gratuites. Si quelque chose que j'ai construit casse dans les 30 jours suivant le lancement, je le répare gratuitement.",
             ],
           },
         ],
@@ -337,7 +337,7 @@ const fr: SitePages = {
         },
         {
           q: "Que se passe-t-il après le lancement ?",
-          a: "30 jours de support sont inclus : si quelque chose casse, je le répare. Vous recevez une documentation pour que votre équipe puisse maintenir l'automatisation ; un support continu est disponible, mais facultatif.",
+          a: "30 jours de corrections gratuites. Si quelque chose que j'ai construit casse dans les 30 jours suivant le lancement, je le répare gratuitement. Vous recevez une documentation pour que votre équipe puisse maintenir l'automatisation ; un support continu est disponible, mais facultatif.",
         },
       ],
     },

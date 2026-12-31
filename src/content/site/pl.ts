@@ -79,7 +79,7 @@ const pl: SitePages = {
               "Twoje konta, Twoje dane. Domyślnie automatyzacja działa na Twoich własnych kontach CRM, helpdesku, platformy automatyzacji i AI, a wszystko należy do Ciebie.",
               "Pełna dokumentacja i przekazanie, aby Twój zespół mógł utrzymywać to, co zbuduję. Nic Cię ze mną nie wiąże.",
               "Mówię wprost. Jeśli czegoś nie warto automatyzować, powiem Ci o tym.",
-              "30 dni wsparcia po uruchomieniu. Jeśli w tym czasie coś się zepsuje, naprawiam to.",
+              "30 dni bezpłatnych poprawek. Jeśli w ciągu 30 dni od uruchomienia zepsuje się coś, co zbudowałem, naprawię to bezpłatnie.",
             ],
           },
         ],
@@ -337,7 +337,7 @@ const pl: SitePages = {
         },
         {
           q: "Co dzieje się po uruchomieniu?",
-          a: "30 dni wsparcia jest w cenie: jeśli coś się zepsuje, naprawiam to. Dostajesz dokumentację, aby Twój zespół mógł utrzymywać automatyzację; dalsze wsparcie jest dostępne, ale opcjonalne.",
+          a: "30 dni bezpłatnych poprawek. Jeśli w ciągu 30 dni od uruchomienia zepsuje się coś, co zbudowałem, naprawię to bezpłatnie. Dostajesz dokumentację, aby Twój zespół mógł utrzymywać automatyzację; dalsze wsparcie jest dostępne, ale opcjonalne.",
         },
       ],
     },

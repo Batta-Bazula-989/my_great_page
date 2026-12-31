@@ -50,7 +50,7 @@ Service and About page text lives in `src/content/site/` (slugs in `slugs.ts`, p
 
 ## Operating Context
 
-- **Buyer path:** visitors arrive from search (blog articles and calculators), paid ads (GTM, UTM capture in `src/utils/utm.ts`), Upwork and LinkedIn. They land on the homepage or a blog article and open the booking modal, which asks for name, work email, company, and preferred meeting method (Zoom by default, or Google Meet, phone, WhatsApp, Telegram). People who choose Zoom or Google Meet then go on to Calendly to pick a time. The lead goes to Roman's Telegram via `server/index.js`. After that come the call, the written report, a fixed-price package, delivery in 1–3 weeks, and 30 days of support.
+- **Buyer path:** visitors arrive from search (blog articles and calculators), paid ads (GTM, UTM capture in `src/utils/utm.ts`), Upwork and LinkedIn. They land on the homepage or a blog article and open the booking modal, which asks for name, work email, company, and preferred meeting method (Zoom by default, or Google Meet, phone, WhatsApp, Telegram). People who choose Zoom or Google Meet then go on to Calendly to pick a time. The lead goes to Roman's Telegram via `server/index.js`. After that come the call, the written report, a fixed-price package, delivery in 1–3 weeks, and a 30-day fix guarantee.
 - **Tools in the client's world:** HubSpot, Attio, Lemlist, Zendesk, Freshdesk, Jira Service Management, Slack, n8n (self-hosted or cloud), Make, AI providers (Anthropic Claude is quoted), Retell AI for voice, WhatsApp, Telegram, Messenger and Instagram.
 - **EU buyers check GDPR before buying.** There are two setups:
   - Runs in the client's own accounts (the default)
@@ -80,7 +80,7 @@ Service and About page text lives in `src/content/site/` (slugs in `slugs.ts`, p
   | Automated Reports | $700 |
 
   - Prices are shown in USD (en), EUR (de, fr, es, nl), PLN (pl) and SEK (sv), converted at the ECB rates of 16 October 2026.
-  - Every package includes 30 days of support after delivery and full documentation. Delivery takes 1–3 weeks.
+  - Every package includes a 30-day fix guarantee (if something Roman built breaks within 30 days of launch, he fixes it free) and full documentation. The other languages say "30 days of free fixes", not "guarantee". Delivery takes 1–3 weeks.
   - Running costs are charged by the vendors and are not included in the package price.
 - **Seven locales:**
   - English sits at the root; de, fr, es, nl, pl and sv live under `/<code>/`.

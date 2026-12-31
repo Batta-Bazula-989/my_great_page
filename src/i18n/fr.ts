@@ -22,15 +22,15 @@ const fr: Dictionary = {
     skipToContent: "Aller au contenu",
   },
   hero: {
-    titleBefore: "Automatisation des leads, du CRM et du support ",
-    titleHighlight: "pour les petites équipes B2B",
+    titleBefore: "Réponses, appels et rendez-vous commerciaux ",
+    titleHighlight: "enregistrés pour vous dans HubSpot ou Attio",
     titleAfter: "",
     sectors: "Je travaille surtout avec des équipes commerciales B2B, des e-commerçants et des opérations logistiques.",
-    intro: "Je construis chaque automatisation moi-même. Prix fixe à partir de {price}, payé une seule fois.",
+    intro: "J'automatise les leads, le CRM et le support des petites équipes B2B. Prix fixe à partir de {price}, payé une seule fois.",
     callNote: "Health Check gratuit : un appel de 30 minutes avec moi, puis un rapport écrit.",
     ctaBook: "Réserver un Health Check gratuit",
     ctaUpwork: "Avis sur Upwork",
-    highlights: ["Fonctionne avec votre CRM ou helpdesk actuel", "Opérationnel en 1 à 3 semaines", "30 jours de support inclus"],
+    highlights: ["Fonctionne avec votre CRM ou helpdesk actuel", "Opérationnel en 1 à 3 semaines", "30 jours de corrections gratuites"],
     integratesWith: "S'intègre avec",
   },
   recentWork: {
@@ -113,8 +113,8 @@ const fr: Dictionary = {
         description: "Intégré à votre CRM ou helpdesk et exécuté dans vos propres comptes.",
       },
       {
-        title: "30 jours de support",
-        description: "Si quelque chose casse après le lancement, je le répare.",
+        title: "30 jours de corrections gratuites",
+        description: "Si quelque chose que j'ai construit casse dans les 30 jours suivant le lancement, je le répare gratuitement.",
       },
     ],
   },
@@ -298,7 +298,7 @@ const fr: Dictionary = {
     ],
     footnote:
       "* Prix catalogue d'Anthropic (octobre 2026) pour les prompts jusqu'à 100 000 tokens ; les prompts plus longs coûtent 0,50 $ / 2,50 $. Les autres fournisseurs et modèles ont des tarifs différents, et les fournisseurs peuvent modifier leurs prix.",
-    allPackages: "Chaque offre inclut 30 jours de support après la livraison et une documentation complète.",
+    allPackages: "Chaque offre inclut 30 jours de corrections gratuites et une documentation complète.",
     healthCheck: {
       title: "Health Check gratuit",
       text: "Un appel de 30 minutes, puis un rapport écrit : ce qu'il faut automatiser en premier, l'offre qui vous convient et son prix.",
@@ -345,7 +345,7 @@ const fr: Dictionary = {
       },
       {
         q: "Et si quelque chose tombe en panne après le lancement ?",
-        a: "Chaque projet comprend 30 jours de support après le lancement. Si quelque chose casse pendant cette période, je le répare. Je m'appuie sur des intégrations standard (API, webhooks, Make ou n8n), et non sur des bricolages fragiles qui ne fonctionnent que dans un seul environnement.",
+        a: "Chaque projet comprend 30 jours de corrections gratuites. Si quelque chose que j'ai construit casse dans les 30 jours suivant le lancement, je le répare gratuitement. Je m'appuie sur des intégrations standard (API, webhooks, Make ou n8n), et non sur des bricolages fragiles qui ne fonctionnent que dans un seul environnement.",
       },
       {
         q: "Mon équipe pourra-t-elle maintenir le système une fois le projet terminé ?",

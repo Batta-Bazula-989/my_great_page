@@ -24,16 +24,16 @@ const en = {
     skipToContent: "Skip to content",
   },
   hero: {
-    titleBefore: "Lead, CRM and support automation ",
-    titleHighlight: "for small B2B teams",
+    titleBefore: "Sales replies, calls and meetings ",
+    titleHighlight: "logged in HubSpot or Attio for you",
     titleAfter: "",
     sectors: "Most of my work is with B2B sales teams, ecommerce and fulfilment operations.",
     // {price} is the lowest package price in the visitor's currency, e.g. "$400".
-    intro: "I build each automation myself. Fixed price from {price}, paid once.",
+    intro: "I build lead, CRM and support automation for small B2B teams. Fixed price from {price}, paid once.",
     callNote: "Free Health Check: a 30-minute call with me, then a written report.",
     ctaBook: "Book a Free Health Check",
     ctaUpwork: "Reviews on Upwork",
-    highlights: ["Works with your current CRM or helpdesk", "Live in 1–3 weeks", "30 days of support included"],
+    highlights: ["Works with your current CRM or helpdesk", "Live in 1–3 weeks", "30-day fix guarantee"],
     integratesWith: "Integrates with",
   },
   recentWork: {
@@ -116,8 +116,8 @@ const en = {
         description: "Inside your CRM or helpdesk, running in your own accounts.",
       },
       {
-        title: "30 days of support",
-        description: "If something breaks after launch, I fix it.",
+        title: "30-day fix guarantee",
+        description: "If something I built breaks within 30 days of launch, I fix it free.",
       },
     ],
   },
@@ -301,7 +301,7 @@ const en = {
     ],
     footnote:
       "* Anthropic's list prices (October 2026) for prompts up to 100,000 tokens; longer prompts cost $0.50 / $2.50. Other providers and models are priced differently, and providers can change their prices.",
-    allPackages: "Every package: 30 days of support after delivery and full documentation.",
+    allPackages: "Every package: 30-day fix guarantee and full documentation.",
     healthCheck: {
       title: "Free Health Check",
       text: "A 30-minute call, then a written report: what to automate first, which package fits and what it costs.",
@@ -348,7 +348,7 @@ const en = {
       },
       {
         q: "What if something breaks after launch?",
-        a: "Every project includes 30 days of post-launch support. If something breaks in that window, I fix it. I build on standard integrations (APIs, webhooks, Make or n8n), not fragile custom hacks that only work in one environment.",
+        a: "Every project has a 30-day fix guarantee. If something I built breaks within 30 days of launch, I fix it free. I build on standard integrations (APIs, webhooks, Make or n8n), not fragile custom hacks that only work in one environment.",
       },
       {
         q: "Can my team maintain this after you're done?",

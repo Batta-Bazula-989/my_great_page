@@ -73,7 +73,7 @@ const de: SitePages = {
               "Ihre Konten, Ihre Daten. Standardmäßig läuft die Automatisierung in Ihren eigenen CRM-, Helpdesk-, Automatisierungs- und KI-Konten, und alles gehört Ihnen.",
               "Vollständige Dokumentation und Übergabe, damit Ihr Team warten kann, was ich baue. Keine Abhängigkeit.",
               "Klare Antworten. Wenn sich eine Automatisierung nicht lohnt, sage ich es Ihnen.",
-              "30 Tage Support nach dem Launch. Fällt in diesem Zeitraum etwas aus, behebe ich es.",
+              "30 Tage kostenlose Fehlerbehebung. Fällt innerhalb von 30 Tagen nach dem Launch etwas aus, das ich gebaut habe, behebe ich es kostenlos.",
             ],
           },
         ],
@@ -331,7 +331,7 @@ const de: SitePages = {
         },
         {
           q: "Was passiert nach dem Launch?",
-          a: "30 Tage Support sind inklusive: Fällt etwas aus, behebe ich es. Sie erhalten eine Dokumentation, damit Ihr Team die Automatisierung warten kann; laufender Support ist verfügbar, aber optional.",
+          a: "30 Tage kostenlose Fehlerbehebung. Fällt innerhalb von 30 Tagen nach dem Launch etwas aus, das ich gebaut habe, behebe ich es kostenlos. Sie erhalten eine Dokumentation, damit Ihr Team die Automatisierung warten kann; laufender Support ist verfügbar, aber optional.",
         },
       ],
     },

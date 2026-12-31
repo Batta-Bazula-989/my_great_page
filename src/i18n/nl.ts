@@ -22,15 +22,15 @@ const nl: Dictionary = {
     skipToContent: "Ga naar de inhoud",
   },
   hero: {
-    titleBefore: "Lead-, CRM- en supportautomatisering ",
-    titleHighlight: "voor kleine B2B-teams",
+    titleBefore: "Salesreacties, gesprekken en meetings ",
+    titleHighlight: "voor je vastgelegd in HubSpot of Attio",
     titleAfter: "",
     sectors: "Het meeste van mijn werk doe ik voor B2B-salesteams, e-commerce en fulfilmentoperaties.",
-    intro: "Ik bouw elke automatisering zelf. Vaste prijs vanaf {price}, één keer betaald.",
+    intro: "Ik bouw lead-, CRM- en supportautomatisering voor kleine B2B-teams. Vaste prijs vanaf {price}, één keer betaald.",
     callNote: "Gratis Health Check: een gesprek van 30 minuten met mij, daarna een schriftelijk rapport.",
     ctaBook: "Plan een gratis Health Check",
     ctaUpwork: "Reviews op Upwork",
-    highlights: ["Werkt met je huidige CRM of helpdesk", "Live in 1–3 weken", "30 dagen ondersteuning inbegrepen"],
+    highlights: ["Werkt met je huidige CRM of helpdesk", "Live in 1–3 weken", "30 dagen gratis herstel"],
     integratesWith: "Integreert met",
   },
   recentWork: {
@@ -113,8 +113,8 @@ const nl: Dictionary = {
         description: "Ingebouwd in je CRM of helpdesk en draaiend in je eigen accounts.",
       },
       {
-        title: "30 dagen ondersteuning",
-        description: "Gaat er na de livegang iets kapot, dan los ik het op.",
+        title: "30 dagen gratis herstel",
+        description: "Gaat iets wat ik heb gebouwd binnen 30 dagen na de livegang kapot, dan los ik het gratis op.",
       },
     ],
   },
@@ -298,7 +298,7 @@ const nl: Dictionary = {
     ],
     footnote:
       "* Lijstprijzen van Anthropic (oktober 2026) voor prompts tot 100.000 tokens; langere prompts kosten $ 0,50 / $ 2,50. Andere aanbieders en modellen hebben andere prijzen, en aanbieders kunnen hun prijzen wijzigen.",
-    allPackages: "Elk pakket: 30 dagen ondersteuning na oplevering en volledige documentatie.",
+    allPackages: "Elk pakket: 30 dagen gratis herstel en volledige documentatie.",
     healthCheck: {
       title: "Gratis Health Check",
       text: "Een gesprek van 30 minuten, daarna een schriftelijk rapport: wat je het eerst automatiseert, welk pakket past en wat het kost.",
@@ -345,7 +345,7 @@ const nl: Dictionary = {
       },
       {
         q: "Wat als er na de livegang iets kapotgaat?",
-        a: "Elk project omvat 30 dagen ondersteuning na de livegang. Gaat er in die periode iets kapot, dan los ik het op. Ik bouw op standaardintegraties (API's, webhooks, Make/n8n), niet op kwetsbare maatwerkhacks die maar in één omgeving werken.",
+        a: "Elk project omvat 30 dagen gratis herstel. Gaat iets wat ik heb gebouwd binnen 30 dagen na de livegang kapot, dan los ik het gratis op. Ik bouw op standaardintegraties (API's, webhooks, Make/n8n), niet op kwetsbare maatwerkhacks die maar in één omgeving werken.",
       },
       {
         q: "Kan mijn team dit onderhouden als jij klaar bent?",

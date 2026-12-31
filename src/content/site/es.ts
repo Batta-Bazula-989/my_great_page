@@ -79,7 +79,7 @@ const es: SitePages = {
               "Tus cuentas, tus datos. Por defecto, la automatización funciona en tus propias cuentas de CRM, helpdesk, automatización e IA, y todo es tuyo.",
               "Documentación completa y traspaso, para que tu equipo pueda mantener lo que construyo. Sin ataduras.",
               "Respuestas directas. Si algo no merece la pena automatizarlo, te lo diré.",
-              "30 días de soporte tras el lanzamiento. Si algo falla en ese plazo, lo arreglo.",
+              "30 días de correcciones gratis. Si algo que he construido falla en los 30 días posteriores al lanzamiento, lo arreglo gratis.",
             ],
           },
         ],
@@ -337,7 +337,7 @@ const es: SitePages = {
         },
         {
           q: "¿Qué pasa después del lanzamiento?",
-          a: "Se incluyen 30 días de soporte: si algo falla, lo arreglo. Recibes documentación para que tu equipo pueda mantener la automatización; el soporte continuado está disponible, pero es opcional.",
+          a: "30 días de correcciones gratis. Si algo que he construido falla en los 30 días posteriores al lanzamiento, lo arreglo gratis. Recibes documentación para que tu equipo pueda mantener la automatización; el soporte continuado está disponible, pero es opcional.",
         },
       ],
     },

@@ -73,7 +73,7 @@ const sv: SitePages = {
               "Dina konton, dina data. Som standard körs automatiseringen i dina egna konton för CRM, helpdesk, automatisering och AI, och du äger allt.",
               "Fullständig dokumentation och överlämning, så att ditt team kan underhålla det jag bygger. Ingen inlåsning.",
               "Raka svar. Om något inte är värt att automatisera säger jag det.",
-              "30 dagars support efter lansering. Om något slutar fungera under den perioden fixar jag det.",
+              "30 dagars kostnadsfri felrättning. Om något jag har byggt slutar fungera inom 30 dagar efter lanseringen fixar jag det kostnadsfritt.",
             ],
           },
         ],
@@ -331,7 +331,7 @@ const sv: SitePages = {
         },
         {
           q: "Vad händer efter lanseringen?",
-          a: "30 dagars support ingår: om något slutar fungera fixar jag det. Du får dokumentation så att ditt team kan underhålla automatiseringen; löpande support finns, men är valfri.",
+          a: "30 dagars kostnadsfri felrättning. Om något jag har byggt slutar fungera inom 30 dagar efter lanseringen fixar jag det kostnadsfritt. Du får dokumentation så att ditt team kan underhålla automatiseringen; löpande support finns, men är valfri.",
         },
       ],
     },

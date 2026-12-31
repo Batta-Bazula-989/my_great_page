@@ -75,7 +75,7 @@ const en: SitePages = {
               "Your accounts, your data. By default the automation runs in your own CRM, helpdesk, automation and AI accounts, and you own everything.",
               "Full documentation and handover, so your team can maintain what I build. No lock-in.",
               "Straight answers. If something isn't worth automating, I'll say so.",
-              "30 days of support after launch. If something breaks in that window, I fix it.",
+              "30-day fix guarantee. If something I built breaks within 30 days of launch, I fix it free.",
             ],
           },
         ],
@@ -333,7 +333,7 @@ const en: SitePages = {
         },
         {
           q: "What happens after launch?",
-          a: "30 days of support are included: if something breaks, I fix it. You get documentation so your team can maintain the automation; ongoing support is available but optional.",
+          a: "30-day fix guarantee. If something I built breaks within 30 days of launch, I fix it free. You get documentation so your team can maintain the automation; ongoing support is available but optional.",
         },
       ],
     },

@@ -22,15 +22,15 @@ const sv: Dictionary = {
     skipToContent: "Hoppa till innehållet",
   },
   hero: {
-    titleBefore: "Lead-, CRM- och supportautomatisering ",
-    titleHighlight: "för små B2B-team",
+    titleBefore: "Säljsvar, samtal och möten ",
+    titleHighlight: "loggade åt dig i HubSpot eller Attio",
     titleAfter: "",
     sectors: "Det mesta av mitt arbete är med B2B-säljteam, e-handel och fulfilmentverksamheter.",
-    intro: "Jag bygger varje automation själv. Fast pris från {price}, betalas en gång.",
+    intro: "Jag bygger lead-, CRM- och supportautomatisering för små B2B-team. Fast pris från {price}, betalas en gång.",
     callNote: "Kostnadsfri Health Check: ett samtal på 30 minuter med mig, sedan en skriftlig rapport.",
     ctaBook: "Boka kostnadsfri Health Check",
     ctaUpwork: "Omdömen på Upwork",
-    highlights: ["Fungerar med ditt nuvarande CRM eller din helpdesk", "Igång på 1–3 veckor", "30 dagars support ingår"],
+    highlights: ["Fungerar med ditt nuvarande CRM eller din helpdesk", "Igång på 1–3 veckor", "30 dagars kostnadsfri felrättning"],
     integratesWith: "Integreras med",
   },
   recentWork: {
@@ -113,8 +113,8 @@ const sv: Dictionary = {
         description: "Inbyggt i ditt CRM eller din helpdesk och körs i dina egna konton.",
       },
       {
-        title: "30 dagars support",
-        description: "Om något slutar fungera efter lanseringen fixar jag det.",
+        title: "30 dagars kostnadsfri felrättning",
+        description: "Om något jag har byggt slutar fungera inom 30 dagar efter lanseringen fixar jag det kostnadsfritt.",
       },
     ],
   },
@@ -298,7 +298,7 @@ const sv: Dictionary = {
     ],
     footnote:
       "* Anthropics listpriser (oktober 2026) för promptar på upp till 100 000 tokens; längre promptar kostar 0,50 / 2,50 USD. Andra leverantörer och modeller prissätts annorlunda, och leverantörerna kan ändra sina priser.",
-    allPackages: "Alla paket: 30 dagars support efter leverans och fullständig dokumentation.",
+    allPackages: "Alla paket: 30 dagars kostnadsfri felrättning och fullständig dokumentation.",
     healthCheck: {
       title: "Kostnadsfri Health Check",
       text: "Ett samtal på 30 minuter, sedan en skriftlig rapport: vad du ska automatisera först, vilket paket som passar och vad det kostar.",
@@ -345,7 +345,7 @@ const sv: Dictionary = {
       },
       {
         q: "Vad händer om något slutar fungera efter lanseringen?",
-        a: "Varje projekt inkluderar 30 dagars support efter lanseringen. Om något slutar fungera under den perioden fixar jag det. Jag bygger på standardintegrationer – API:er, webhooks, Make/n8n – inte sköra specialhack som bara fungerar i en enda miljö.",
+        a: "Varje projekt inkluderar 30 dagars kostnadsfri felrättning. Om något jag har byggt slutar fungera inom 30 dagar efter lanseringen fixar jag det kostnadsfritt. Jag bygger på standardintegrationer – API:er, webhooks, Make/n8n – inte sköra specialhack som bara fungerar i en enda miljö.",
       },
       {
         q: "Kan mitt team underhålla lösningen när du är klar?",
