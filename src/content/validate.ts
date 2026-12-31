@@ -211,7 +211,7 @@ const caseStudyProblems = (): string[] => {
 // Links in the service page config must point at English article slugs or calculators.
 const configProblems = (): string[] => {
   const ok = (link: string) => (link.startsWith("tool:") ? (TOOL_IDS as string[]).includes(link.slice(5)) : !!englishPage(link));
-  const links = [...SERVICE_IDS.flatMap((id) => [...SERVICE_CONFIG[id].guides, ...SERVICE_CONFIG[id].homeGuides]), ...RECENT_WORK_GUIDES];
+  const links = [...SERVICE_IDS.flatMap((id) => [...SERVICE_CONFIG[id].guides, ...SERVICE_CONFIG[id].homeGuides]), ...RECENT_WORK_GUIDES.filter((g) => g !== undefined)];
   return links.filter((link) => !ok(link)).map((link) => `[site config] unknown guide link: ${link}`);
 };
 

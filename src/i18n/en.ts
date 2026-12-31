@@ -63,6 +63,13 @@ const en = {
         change: "20+ production workflows were migrated to n8n.",
         result: "Everything live before the deadline.",
       },
+      {
+        title: "Fulfilment order tracking",
+        situation: "A fulfilment center tracked and managed its order flow by hand, with 5 people.",
+        change:
+          "An n8n backend now pulls the data from ChannelDock into Supabase, and a dashboard shows it per seller and per warehouse employee.",
+        result: "Order flow managed by 1 person instead of 5.",
+      },
     ],
   },
   services: {
@@ -294,7 +301,7 @@ const en = {
     ],
     footnote:
       "* Anthropic's list prices (October 2026) for prompts up to 100,000 tokens; longer prompts cost $0.50 / $2.50. Other providers and models are priced differently, and providers can change their prices.",
-    allPackages: "Every package: 30 days of support after delivery and basic documentation.",
+    allPackages: "Every package: 30 days of support after delivery and full documentation.",
     healthCheck: {
       title: "Free Health Check",
       text: "A 30-minute call, then a written report: what to automate first, which package fits and what it costs.",

@@ -60,6 +60,13 @@ const es: Dictionary = {
         change: "Se migraron más de 20 workflows en producción a n8n.",
         result: "Todo en marcha antes de la fecha límite.",
       },
+      {
+        title: "Seguimiento de pedidos en logística",
+        situation: "Un centro logístico seguía y gestionaba a mano su flujo de pedidos, con 5 personas.",
+        change:
+          "Ahora un backend de n8n lleva los datos de ChannelDock a Supabase, y un panel los muestra por vendedor y por empleado de almacén.",
+        result: "1 persona gestiona el flujo de pedidos en lugar de 5.",
+      },
     ],
   },
   services: {
@@ -291,7 +298,7 @@ const es: Dictionary = {
     ],
     footnote:
       "* Precios oficiales de Anthropic (octubre de 2026) para prompts de hasta 100.000 tokens; los prompts más largos cuestan 0,50 $ / 2,50 $. Otros proveedores y modelos tienen precios distintos, y los proveedores pueden cambiar sus precios.",
-    allPackages: "Todos los paquetes: 30 días de soporte tras la entrega y documentación básica.",
+    allPackages: "Todos los paquetes: 30 días de soporte tras la entrega y documentación completa.",
     healthCheck: {
       title: "Health Check gratuito",
       text: "Una llamada de 30 minutos y, después, un informe por escrito: qué automatizar primero, qué paquete encaja y cuánto cuesta.",

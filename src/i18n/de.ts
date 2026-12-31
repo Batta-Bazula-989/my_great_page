@@ -60,6 +60,13 @@ const de: Dictionary = {
         change: "Über 20 produktive Workflows wurden zu n8n migriert.",
         result: "Alles lief vor Ablauf der Frist.",
       },
+      {
+        title: "Auftragsverfolgung im Fulfilment",
+        situation: "Ein Fulfilment-Center verfolgte und steuerte seinen Auftragsfluss von Hand, mit 5 Personen.",
+        change:
+          "Ein n8n-Backend holt die Daten jetzt aus ChannelDock in Supabase, und ein Dashboard zeigt sie pro Verkäufer und pro Lagermitarbeiter.",
+        result: "1 Person steuert den Auftragsfluss statt 5.",
+      },
     ],
   },
   services: {
@@ -291,7 +298,7 @@ const de: Dictionary = {
     ],
     footnote:
       "* Listenpreise von Anthropic (Oktober 2026) für Prompts bis 100.000 Tokens; längere Prompts kosten 0,50 $ / 2,50 $. Andere Anbieter und Modelle haben andere Preise, und Anbieter können ihre Preise ändern.",
-    allPackages: "In jedem Paket: 30 Tage Support nach der Auslieferung und Basisdokumentation.",
+    allPackages: "In jedem Paket: 30 Tage Support nach der Auslieferung und vollständige Dokumentation.",
     healthCheck: {
       title: "Kostenloser Health Check",
       text: "Ein 30-minütiges Gespräch, danach ein schriftlicher Bericht: was Sie zuerst automatisieren sollten, welches Paket passt und was es kostet.",

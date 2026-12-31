@@ -60,6 +60,13 @@ const sv: Dictionary = {
         change: "Fler än 20 arbetsflöden i produktion migrerades till n8n.",
         result: "Allt var igång före deadline.",
       },
+      {
+        title: "Orderuppföljning i fulfilment",
+        situation: "Ett fulfilmentcenter följde och hanterade sitt orderflöde för hand, med 5 personer.",
+        change:
+          "En n8n-backend hämtar nu data från ChannelDock till Supabase, och en dashboard visar dem per säljare och per lagermedarbetare.",
+        result: "1 person hanterar orderflödet i stället för 5.",
+      },
     ],
   },
   services: {
@@ -291,7 +298,7 @@ const sv: Dictionary = {
     ],
     footnote:
       "* Anthropics listpriser (oktober 2026) för promptar på upp till 100 000 tokens; längre promptar kostar 0,50 / 2,50 USD. Andra leverantörer och modeller prissätts annorlunda, och leverantörerna kan ändra sina priser.",
-    allPackages: "Alla paket: 30 dagars support efter leverans och grundläggande dokumentation.",
+    allPackages: "Alla paket: 30 dagars support efter leverans och fullständig dokumentation.",
     healthCheck: {
       title: "Kostnadsfri Health Check",
       text: "Ett samtal på 30 minuter, sedan en skriftlig rapport: vad du ska automatisera först, vilket paket som passar och vad det kostar.",

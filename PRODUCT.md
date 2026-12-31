@@ -80,7 +80,7 @@ Service and About page text lives in `src/content/site/` (slugs in `slugs.ts`, p
   | Automated Reports | $700 |
 
   - Prices are shown in USD (en), EUR (de, fr, es, nl), PLN (pl) and SEK (sv), converted at the ECB rates of 16 October 2026.
-  - Every package includes 30 days of support after delivery and basic documentation. Delivery takes 1–3 weeks.
+  - Every package includes 30 days of support after delivery and full documentation. Delivery takes 1–3 weeks.
   - Running costs are charged by the vendors and are not included in the package price.
 - **Seven locales:**
   - English sits at the root; de, fr, es, nl, pl and sv live under `/<code>/`.

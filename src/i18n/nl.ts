@@ -60,6 +60,13 @@ const nl: Dictionary = {
         change: "20+ productieworkflows zijn gemigreerd naar n8n.",
         result: "Alles draaide vóór de deadline.",
       },
+      {
+        title: "Orders volgen in fulfilment",
+        situation: "Een fulfilmentcentrum volgde en beheerde de orderstroom met de hand, met 5 mensen.",
+        change:
+          "Een n8n-backend haalt de gegevens nu uit ChannelDock naar Supabase, en een dashboard toont ze per verkoper en per magazijnmedewerker.",
+        result: "1 persoon beheert de orderstroom in plaats van 5.",
+      },
     ],
   },
   services: {
@@ -291,7 +298,7 @@ const nl: Dictionary = {
     ],
     footnote:
       "* Lijstprijzen van Anthropic (oktober 2026) voor prompts tot 100.000 tokens; langere prompts kosten $ 0,50 / $ 2,50. Andere aanbieders en modellen hebben andere prijzen, en aanbieders kunnen hun prijzen wijzigen.",
-    allPackages: "Elk pakket: 30 dagen ondersteuning na oplevering en basisdocumentatie.",
+    allPackages: "Elk pakket: 30 dagen ondersteuning na oplevering en volledige documentatie.",
     healthCheck: {
       title: "Gratis Health Check",
       text: "Een gesprek van 30 minuten, daarna een schriftelijk rapport: wat je het eerst automatiseert, welk pakket past en wat het kost.",

@@ -55,16 +55,24 @@ export const SERVICE_CONFIG: Record<ServiceId, ServiceConfig> = {
   },
 };
 
-// Homepage "Recent work" cards: the guide that explains each build (same order as recentWork.cases).
-export const RECENT_WORK_GUIDES: string[] = [LEMLIST_GUIDE, "website-visitor-identification", MIGRATION_GUIDE];
+// Homepage "Recent work" cards: the order they appear in, as indexes into recentWork.cases.
+export const HOME_CASES = [0, 3, 1, 2];
 
-// The case study behind each "Recent work" card, where there is one (same order). The service pages link
-// it from their cards; the homepage cards don't (the menu has a Case studies tab). Case studies are in
-// English, so only English service pages link them.
+// The guide that explains each build, where there is one (same order as recentWork.cases).
+export const RECENT_WORK_GUIDES: (string | undefined)[] = [
+  LEMLIST_GUIDE,
+  "website-visitor-identification",
+  MIGRATION_GUIDE,
+  undefined,
+];
+
+// The case study behind each "Recent work" card, where there is one (same order). Case studies are in
+// English, so only the English homepage and service pages link them.
 export const RECENT_WORK_CASE_STUDIES: (CaseStudySlug | undefined)[] = [
   "crm-call-meeting-reply-logging",
   undefined,
   "crm-call-meeting-reply-logging",
+  "fulfilment-center-dashboard",
 ];
 
 // The service page an article's "packages and prices" link leads to: by category, with exceptions.
